@@ -59,6 +59,7 @@ def prepare():
             'question':'Does dynamic slosh change supply margins, and does bounded state estimation improve readiness on a matched plant?',
             'primary_hypothesis':'Observer reduces false-ready rate by >=0.01 absolute versus fixed rules with delivered-mass loss <=0.02 of demand.',
             'null':'Threshold not met, or model validity insufficient; preserve that outcome.',
+            'numerical':'dynamic 4 internal substeps; reference 16; convergence 4/8/16 against 32; 0.1 s boundary sampling',
             'secondary':'Quasi-static versus dynamic pressure-margin and unmet-flow sensitivity; numerical frequency/damping verification.',
             'cases':len(cases),'scheduled_runs':len(cases)*6,'unit':'complete authored transient case; factorial variants are correlated sensitivity cases',
             'split_policy':'pilot sine family and 0.5 m geometry excluded from main; main holds out pause/resume, demand step and biased/dropout sensing at 0.6 m',

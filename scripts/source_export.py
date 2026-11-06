@@ -13,13 +13,12 @@ from common import ROOT, write
 
 def verify(python):
     commands=[['-m','unittest','discover','-s','tests/unit'],
-              ['scripts/study.py','replay','pilot'],['scripts/study.py','replay','main'],
-              ['scripts/analyze.py','pilot','--check'],['scripts/analyze.py','main','--check'],
-              ['scripts/verify.py','pilot'],['scripts/verify.py','main'],['scripts/export.py','--check'],
+              ['scripts/replay_pilot.py'],['scripts/study.py','replay','main'],
+              ['scripts/analyze.py','main','--check'],['scripts/verify.py','main'],['scripts/deliver.py','--check'],['scripts/export.py','--check'],
               ['-m','propellant_management','examples/case.json','--model','reference','--policy','observer','--output','cli.json']]
     with tempfile.TemporaryDirectory(prefix='ae08-export-') as temp:
         checkout=Path(temp)/'source';checkout.mkdir()
-        for folder in ('src','scripts','tests','experiments','data','results','reports','examples','model_cards','fluid_cards','geometry_cards'):
+        for folder in ('src','scripts','tests','experiments','data','results','reports','examples','model_cards','fluid_cards','geometry_cards','source_exports'):
             shutil.copytree(ROOT/folder,checkout/folder,ignore=shutil.ignore_patterns('__pycache__','tmp'))
         shutil.copy2(ROOT/'environment.json',checkout/'environment.json')
         deny=Path(temp)/'deny';deny.mkdir()

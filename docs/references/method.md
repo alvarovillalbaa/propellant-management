@@ -32,7 +32,8 @@ inertia, cavitation or gas ingestion model. Negative margins are retained.
 `E_next = E + (heat - UA*(T-Tambient))*dt - q*cp*T*dt`.
 Outflow is positive leaving the tank. Each thermal substep removes old-state
 enthalpy and then applies net heat. This first-order thermal discretization is
-checked separately for convergence. Slosh uses RK4. The coarse boundary inputs
+checked separately for convergence. Slosh uses RK4, with four internal substeps
+in the dynamic arm and sixteen in the reference after pilot screening. The coarse boundary inputs
 are zero-order-held identically across all substeps and models. Flow capacity
 and supervisory actions are sampled at each 0.1 s boundary and held for that
 interval; between-boundary constraint events are unresolved. Fine-step

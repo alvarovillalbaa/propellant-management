@@ -18,3 +18,10 @@ Initial T2 unit run: 16 passed, 1 failed. The domain-failure fixture used consta
 acceleration that stayed within the linear limit. Corrected the fixture to
 resonant forcing; model limits were unchanged. This happened before either
 study freeze or study outcomes. No protocol deviations or threshold tuning.
+
+Pilot v1 subsequently failed its 2e-6 m numerical convergence gate. Archived
+the exact frozen source in source_exports/pilot-v1-source.json.gz and the
+failure receipt beside this file. Six pilot convergence sweeps selected four
+dynamic and sixteen reference internal substeps before main was frozen or run.
+Main retains the original tolerances; the original pilot remains a failed
+screening result. Current replay_pilot.py uses the archived source, not v2 logic.

@@ -62,7 +62,7 @@ def verify(stage):
     chosen=[c for c in cases if c['factors']['delay_s']==0 and c['factors']['heat_W']==50 and c['factors']['joint_vertex']==1]
     if stage=='pilot': chosen=cases
     for c in chosen:
-        runs=[simulate(c,'dynamic','always',substeps=n) for n in (1,2,4,8)]
+        runs=[simulate(c,'dynamic','always',substeps=n) for n in (4,8,16,32)]
         assert all(r['status']=='completed' for r in runs),c['case_id']
         reference=runs[-1]; errors=[]
         for r in runs[:-1]:
@@ -72,7 +72,7 @@ def verify(stage):
             errors.append({'eta_m':eta,'temperature_K':temp,'unmet_mass_kg':unmet})
         tol=protocol['tolerances']
         assert errors[0]['eta_m']<tol['eta_convergence_m'] and errors[0]['temperature_K']<tol['temperature_convergence_K'] and errors[0]['unmet_mass_kg']<tol['unmet_mass_convergence_kg'],(c['case_id'],errors)
-        convergence.append({'case_id':c['case_id'],'substeps':[1,2,4],'reference_substeps':8,'errors':errors})
+        convergence.append({'case_id':c['case_id'],'substeps':[4,8,16],'reference_substeps':32,'errors':errors})
     if stage=='main':
         pilot=read('data/pilot-cases.json.gz')
         assert not {c['family'] for c in cases}&{c['family'] for c in pilot}

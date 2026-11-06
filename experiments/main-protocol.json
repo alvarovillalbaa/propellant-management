@@ -33,6 +33,7 @@
   "failure_policy": "Every scheduled slot retained. Invalid/failed simulation is indeterminate and missing demand counts as unmet. No dropping failed traces.",
   "information": "Only released level measurements at or before now, current boundary input, metered mass and temperature; no future samples or reference labels.",
   "null": "Threshold not met, or model validity insufficient; preserve that outcome.",
+  "numerical": "Pilot v1 failed coarse integration tolerance; dynamic uses 4 internal substeps and reference 16, at fixed 0.1 s input/decision sampling. Verify 4/8/16 against 32. Tolerances unchanged; main not yet run.",
   "physical_validation": false,
   "primary_hypothesis": "Observer reduces false-ready rate by >=0.01 absolute versus fixed rules with delivered-mass loss <=0.02 of demand.",
   "protocol_id": "ae08-main-v1",

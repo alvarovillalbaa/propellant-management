@@ -1,0 +1,12 @@
+{
+  "command": [
+    "python3",
+    "scripts/verify.py",
+    "pilot"
+  ],
+  "exit_code": 1,
+  "source_archive": "source_exports/pilot-v1-source.json.gz",
+  "status": "retained failed screening; main not executed",
+  "stderr": "Traceback (most recent call last):\n  File \"./scripts/verify.py\", line 90, in <module>\n    r=verify(a.stage)\n  File \"./scripts/verify.py\", line 74, in verify\n    assert errors[0]['eta_m']<tol['eta_convergence_m'] and errors[0]['temperature_K']<tol['temperature_convergence_K'] and errors[0]['unmet_mass_kg']<tol['unmet_mass_convergence_kg'],(c['case_id'],errors)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ('pilot-0000', [{'eta_m': 2.553766508942663e-06, 'temperature_K': 2.9956481739645824e-11, 'unmet_mass_kg': 0.0}, {'eta_m': 1.580076417714328e-07, 'temperature_K': 4.553157850750722e-11, 'unmet_mass_kg': 0.0}, {'eta_m': 9.089058446739955e-09, 'temperature_K': 2.8762769943568856e-11, 'unmet_mass_kg': 0.0}])\n",
+  "stdout": ""
+}

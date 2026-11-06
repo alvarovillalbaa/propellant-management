@@ -1,0 +1,27 @@
+{
+  "code_revision": "94b2a3d0fe98fe0d3e7116c40846c1b13aaff577",
+  "frozen_at": "2026-11-06T07:31:58.044485+00:00",
+  "sha256": {
+    "data/out-of-domain-cases.json": "68ce90b55fe595e12ddc63f3082f301bb66ce2c59329bc1d9f6739ee3b09977e",
+    "data/pilot-cases.json.gz": "5cc041517200b82982a78d34c13d7a758718cf3d20845f7be6d854a11bdd3559",
+    "environment.json": "fdc8f469281df27fca8bd3203b3766c72bb070afbd9a85e3ee327d0ff87aa5a8",
+    "experiments/pilot-protocol.json": "3bfb0a241cd95b25a3e875edacc0e383171e6553d0d543144e3f9f4bfa73f627",
+    "fluid_cards/water-proxy-v1.json": "6b2352670dc16f9eb1a4e851b6059ea52fd9feee61219ecd10e52c01d6f4baf9",
+    "geometry_cards/rectangular-v1.json": "03a8d78d7dfeebe9608adcd889941aca171875be65e5095949f7d2f785c94039",
+    "scripts/analyze.py": "455c65df5dc4e06067ceefe28463acc58842c7000694dcc19876eac85b342009",
+    "scripts/check_contracts.py": "a2da7f74dc61e3958c191e0fbef324fdc06f3f6c98c6d290ac330f988af925f7",
+    "scripts/common.py": "96baf83156f869e0a0b8f1ab813a273703fdc701d745c9c5c7917f8e128a79b7",
+    "scripts/export.py": "49895c45d4ab33ed325f3538b2d858a3e69c2bab370419cc8ed8545dba3c2a25",
+    "scripts/prepare.py": "b3d6d5567bb279ad9d24c41106cb342d25395d02db9e7c0e5d2be34c26b14cc7",
+    "scripts/source_export.py": "ffab1086f940ec063596960dd8104defbe7d7beaf902fca017a9ceb3030b8803",
+    "scripts/study.py": "9193c4d011cf4e7084d1fdf6e61aaee72d5a709e067ce0b9e20cb595afa584b4",
+    "scripts/verify.py": "43e6d3e64d680f69006aa0887b0ccbe8dd174561f2a574beccfe587d44b19587",
+    "src/propellant_management/__init__.py": "5530eff089368082533eb0b596a8d8f1293ec1325beddcf10af6c17ae19f86c0",
+    "src/propellant_management/__main__.py": "3572345e015dad8e9bb807a2017ef20a62d010a6ffa1178a7a9b3d6bdb10c4f4",
+    "src/propellant_management/contracts.py": "3fe93ffaa821be66aab5a181f569d6a80b44de8de0ed183719b44f43ef7bf6fb",
+    "src/propellant_management/model.py": "3f0892a02ab24a861bae0ca0192ef5181f87f76621523358d4a20429ebd1f3c7",
+    "src/propellant_management/observer.py": "20172d4901e1cef9c85ae7b709b312bb2b86cf17c985a42691060d48133b3380",
+    "src/propellant_management/slosh.py": "42721fdc5026c182075d80ff1e9570e7315e45fd2505256b1591c9af02fa1190"
+  },
+  "stage": "pilot"
+}

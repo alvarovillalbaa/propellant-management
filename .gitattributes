@@ -1,0 +1,2 @@
+# Preserve byte-identical external snapshots, including Markdown hard breaks.
+docs/sources/*.md -whitespace
