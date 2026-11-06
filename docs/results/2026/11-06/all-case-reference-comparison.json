@@ -1,0 +1,97 @@
+{
+  "all_discrete_readiness_labels_equal": true,
+  "comparison": "Post-study diagnostic: dynamic 4 versus reference 16 internal substeps; same equations, not independent physical validation",
+  "failed_tolerance_cases": [
+    {
+      "case_id": "main-0056",
+      "eta_m": 2.550437911365191e-06,
+      "readiness_equal": true,
+      "temperature_K": 3.240074875066057e-12,
+      "unmet_mass_kg": 0.0
+    },
+    {
+      "case_id": "main-0058",
+      "eta_m": 2.550437911365191e-06,
+      "readiness_equal": true,
+      "temperature_K": 2.811646027112147e-09,
+      "unmet_mass_kg": 0.0
+    },
+    {
+      "case_id": "main-0060",
+      "eta_m": 2.550437911365191e-06,
+      "readiness_equal": true,
+      "temperature_K": 3.240074875066057e-12,
+      "unmet_mass_kg": 0.0
+    },
+    {
+      "case_id": "main-0062",
+      "eta_m": 2.550437911365191e-06,
+      "readiness_equal": true,
+      "temperature_K": 2.811646027112147e-09,
+      "unmet_mass_kg": 0.0
+    },
+    {
+      "case_id": "main-0128",
+      "eta_m": 2.550437911365191e-06,
+      "readiness_equal": true,
+      "temperature_K": 2.9046987037872896e-11,
+      "unmet_mass_kg": 0.0
+    },
+    {
+      "case_id": "main-0130",
+      "eta_m": 2.550437911365191e-06,
+      "readiness_equal": true,
+      "temperature_K": 4.1085854718403425e-09,
+      "unmet_mass_kg": 0.0
+    },
+    {
+      "case_id": "main-0132",
+      "eta_m": 2.550437911365191e-06,
+      "readiness_equal": true,
+      "temperature_K": 2.9046987037872896e-11,
+      "unmet_mass_kg": 0.0
+    },
+    {
+      "case_id": "main-0134",
+      "eta_m": 2.550437911365191e-06,
+      "readiness_equal": true,
+      "temperature_K": 4.1085854718403425e-09,
+      "unmet_mass_kg": 0.0
+    },
+    {
+      "case_id": "main-0200",
+      "eta_m": 2.550437911365191e-06,
+      "readiness_equal": true,
+      "temperature_K": 4.035882739117369e-12,
+      "unmet_mass_kg": 0.0
+    },
+    {
+      "case_id": "main-0202",
+      "eta_m": 2.550437911365191e-06,
+      "readiness_equal": true,
+      "temperature_K": 3.367404133314267e-09,
+      "unmet_mass_kg": 0.0
+    },
+    {
+      "case_id": "main-0204",
+      "eta_m": 2.550437911365191e-06,
+      "readiness_equal": true,
+      "temperature_K": 4.035882739117369e-12,
+      "unmet_mass_kg": 0.0
+    },
+    {
+      "case_id": "main-0206",
+      "eta_m": 2.550437911365191e-06,
+      "readiness_equal": true,
+      "temperature_K": 3.367404133314267e-09,
+      "unmet_mass_kg": 0.0
+    }
+  ],
+  "matched_cases": 216,
+  "maximum_differences": {
+    "eta_m": 2.550437911365191e-06,
+    "temperature_K": 5.6352973842876963e-08,
+    "unmet_mass_kg": 6.0910647000375975e-09
+  },
+  "status": "FAIL; retain and restrict claims to converged representatives"
+}

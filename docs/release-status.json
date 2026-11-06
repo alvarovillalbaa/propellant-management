@@ -1,9 +1,12 @@
 {
   "spec": "AE-08",
   "version": "0.1.0",
-  "development_delivery": "verified_awaiting_private_publication",
+  "development_delivery": "complete_and_integrated",
   "repository": "alvarovillalbaa/propellant-management",
   "visibility": "private",
+  "pr_url": "https://github.com/alvarovillalbaa/propellant-management/pull/1",
+  "merge_sha": "d19f607f88c26d8476e413506dc1728fa3a7afaa",
+  "publication_receipt": "docs/publication.json",
   "acceptance_map": "docs/references/acceptance.md",
   "verification": "docs/results/2026/11-06/verification.json",
   "source_export": "docs/results/2026/11-06/source-export.json",
@@ -18,5 +21,5 @@
   "fresh_installation": false,
   "hosted_CI": false,
   "aircraft_or_certification_qualification": false,
-  "required_remaining_development_actions": ["private PR publication and guarded integration"]
+  "required_remaining_development_actions": []
 }

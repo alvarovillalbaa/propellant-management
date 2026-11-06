@@ -1,0 +1,21 @@
+{
+  "observed_at": "2026-11-06T07:46:23.431441+00:00",
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "implementation": "CPython",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "frozen_before_run_at": "2026-11-06T07:34:37.651163+00:00",
+  "ledger_filesystem_mtime": "2026-11-06T07:35:01.552621+00:00",
+  "timing_evidence": "Freeze timestamp precedes ledger write; exact original process start/end, CPU time and energy were not measured. Timing is not an input to decisions or replay.",
+  "purchased_spend_EUR": 0,
+  "provider_calls": 0,
+  "dependency_installations": 0,
+  "input_output_sha256": {
+    "experiments/main-freeze.json": "c46d07bb68024a412f75b8d698ac9084a2310dc760868040949716bdadf2f776",
+    "experiments/main-protocol.json": "e3c23bec7376e31f51829121adc161172bd555089f32e33b349b98bc65c8b64e",
+    "data/main-cases.json.gz": "8c7c550bcafa64cbbbfc351c6dc6159248ddc54a1d6a1000c068d4f1980d01e4",
+    "results/main/ledger.json.gz": "331b80bf8652ed2e6328bd54ec81fcd07aac8aeb0bf6665d499db89d3b3579b9",
+    "reports/main/analysis.json": "eb257a9a53e238b237981e0f7bea0da3ec85b18adad1917085516206a9d7d180",
+    "reports/thesis.md": "01674b3d7c863aa1da7ddd9d97d6f1aa07540ee13647710235c307b5ac41b17a",
+    "examples/transient.json": "651940de02b05732ec696153942d1f3d93f3a913cb8ca61f909a7d13f6f14eda"
+  }
+}
