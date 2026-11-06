@@ -1,0 +1,17 @@
+{
+  "version": "ae08-applicability-v1",
+  "evidence_class": "synthetic_fixture",
+  "intended_use": "Offline comparative numerical storage/feed and readiness research for qualified model users",
+  "fluid": "water-proxy-v1 constant density and heat capacity; no audited property correlation",
+  "vehicle": "hypothetical civilian normal-gravity liquid-system branch, separate from battery-electric aircraft",
+  "domain": "rectangular-v1 card; zero rotation; small lateral acceleration and wave elevation; <2% inventory change",
+  "consumer": "generic-consumer-v1; version and units must match before reuse",
+  "pressure": "all absolute; externally regulated plenum; quadratic feed resistance",
+  "reference": "analytic oscillator and finer integration of identical equations; no higher-fidelity or independent physical reference",
+  "estimator": "causal eta/velocity estimate with assumed covariance, bounded bias and stale-data abstention; no coverage guarantee",
+  "validation": "mathematical fixtures, independent arithmetic and numerical convergence only",
+  "prohibited_claims": ["physical validation", "cryogenic or hydrogen applicability", "two-phase or cavitation prediction", "engine restart authorization", "operational reliability", "flight readiness", "certification"],
+  "later_extension_requires": ["audited thermophysical correlations over claimed phase/pressure/temperature domain", "independent synchronized motion/level/pressure/flow observations", "separate damping and sensor-response identification", "group-held-out geometry and transient physical validation", "facility-specific engineering program for any physical campaign"],
+  "external_dependencies": "No mandatory sibling runtime; file-based FND-01 0.1.0 exports with raw hashes",
+  "human_research_review": "deferred by user"
+}

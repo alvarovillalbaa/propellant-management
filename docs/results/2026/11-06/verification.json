@@ -1,0 +1,756 @@
+{
+  "FND01_source_revision": "0060f9af3a4158136b546f2b8ca195c49182d498",
+  "analytic_benchmarks": [
+    {
+      "analytic_omega_rad_s": 5.348155150480851,
+      "comparison": "closed-form damped oscillator; assumed damping, not observed liquid damping",
+      "damping_relative_error": 0.0001237763865038488,
+      "depth_m": 0.08,
+      "end_eta_error_m": 4.479319754562111e-14,
+      "frequency_relative_error": 3.83783693713724e-09,
+      "length_m": 0.5,
+      "measured_omega_rad_s": 5.348155171006199
+    },
+    {
+      "analytic_omega_rad_s": 6.331487498554631,
+      "comparison": "closed-form damped oscillator; assumed damping, not observed liquid damping",
+      "damping_relative_error": 5.5723408595165225e-06,
+      "depth_m": 0.2,
+      "end_eta_error_m": 1.1758293036483664e-13,
+      "frequency_relative_error": 2.7578126449157025e-09,
+      "length_m": 0.6,
+      "measured_omega_rad_s": 6.331487481093575
+    },
+    {
+      "analytic_omega_rad_s": 6.268921980975522,
+      "comparison": "closed-form damped oscillator; assumed damping, not observed liquid damping",
+      "damping_relative_error": 0.00014495256341073848,
+      "depth_m": 0.32,
+      "end_eta_error_m": 5.87525243315934e-14,
+      "frequency_relative_error": 1.6789636458902635e-08,
+      "length_m": 0.7,
+      "measured_omega_rad_s": 6.268921875722601
+    }
+  ],
+  "convergence_cases": [
+    {
+      "case_id": "main-0003",
+      "errors": [
+        {
+          "eta_m": 4.4299981786198595e-09,
+          "temperature_K": 5.1000711209781e-08,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 2.7428711493922286e-10,
+          "temperature_K": 2.180632918680203e-08,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 1.6076310421775375e-11,
+          "temperature_K": 7.209507657535141e-09,
+          "unmet_mass_kg": 0.0
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0011",
+      "errors": [
+        {
+          "eta_m": 1.0107067304084266e-07,
+          "temperature_K": 5.1000711209781e-08,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 6.2142057763664785e-09,
+          "temperature_K": 2.180632918680203e-08,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 3.658076042599434e-10,
+          "temperature_K": 7.209507657535141e-09,
+          "unmet_mass_kg": 0.0
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0019",
+      "errors": [
+        {
+          "eta_m": 9.379939359412635e-09,
+          "temperature_K": 5.1000711209781e-08,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 5.806784921609173e-10,
+          "temperature_K": 2.180632918680203e-08,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 3.403169293678815e-11,
+          "temperature_K": 7.209507657535141e-09,
+          "unmet_mass_kg": 0.0
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0027",
+      "errors": [
+        {
+          "eta_m": 1.7075953329722532e-08,
+          "temperature_K": 8.270603757409845e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 1.0635327438602432e-09,
+          "temperature_K": 3.5244056562078185e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 6.24657120733979e-11,
+          "temperature_K": 1.1875158634211402e-09,
+          "unmet_mass_kg": 0.0
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0035",
+      "errors": [
+        {
+          "eta_m": 3.96838950509704e-07,
+          "temperature_K": 8.270603757409845e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 2.4340919829040925e-08,
+          "temperature_K": 3.5244056562078185e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 1.419984407618688e-09,
+          "temperature_K": 1.1875158634211402e-09,
+          "unmet_mass_kg": 0.0
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0043",
+      "errors": [
+        {
+          "eta_m": 3.399122663915767e-08,
+          "temperature_K": 8.270603757409845e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 2.1190171175904104e-09,
+          "temperature_K": 3.5244056562078185e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 1.245136808328967e-10,
+          "temperature_K": 1.1875158634211402e-09,
+          "unmet_mass_kg": 0.0
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0051",
+      "errors": [
+        {
+          "eta_m": 2.4463840340212956e-08,
+          "temperature_K": 3.2346179068554193e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 1.5097088433991407e-09,
+          "temperature_K": 1.3959606803837232e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 8.824683280124479e-11,
+          "temperature_K": 4.650928531191312e-10,
+          "unmet_mass_kg": 0.0
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0059",
+      "errors": [
+        {
+          "eta_m": 5.757988933291491e-07,
+          "temperature_K": 3.2346179068554193e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 3.5656762356855824e-08,
+          "temperature_K": 1.3959606803837232e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 2.0877776205985646e-09,
+          "temperature_K": 4.650928531191312e-10,
+          "unmet_mass_kg": 0.0
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0067",
+      "errors": [
+        {
+          "eta_m": 4.756404083094967e-08,
+          "temperature_K": 3.2346179068554193e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 2.9276429744026777e-09,
+          "temperature_K": 1.3959606803837232e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 1.709084439726824e-10,
+          "temperature_K": 4.650928531191312e-10,
+          "unmet_mass_kg": 0.0
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0075",
+      "errors": [
+        {
+          "eta_m": 4.4299981786198595e-09,
+          "temperature_K": 6.219488568603992e-08,
+          "unmet_mass_kg": 1.4068288201052326e-11
+        },
+        {
+          "eta_m": 2.7428711493922286e-10,
+          "temperature_K": 2.6607779091136763e-08,
+          "unmet_mass_kg": 8.496536807456323e-13
+        },
+        {
+          "eta_m": 1.6076310421775375e-11,
+          "temperature_K": 8.8134015641117e-09,
+          "unmet_mass_kg": 4.7378767575878555e-14
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0083",
+      "errors": [
+        {
+          "eta_m": 1.0107067304084266e-07,
+          "temperature_K": 6.220852810656652e-08,
+          "unmet_mass_kg": 6.523228346377863e-10
+        },
+        {
+          "eta_m": 6.2142057763664785e-09,
+          "temperature_K": 2.661249709490221e-08,
+          "unmet_mass_kg": 4.1215038326658515e-11
+        },
+        {
+          "eta_m": 3.658076042599434e-10,
+          "temperature_K": 8.819085905997781e-09,
+          "unmet_mass_kg": 2.4376160812078496e-12
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0091",
+      "errors": [
+        {
+          "eta_m": 9.379939359412635e-09,
+          "temperature_K": 6.222728643479059e-08,
+          "unmet_mass_kg": 9.798131056504289e-12
+        },
+        {
+          "eta_m": 5.806784921609173e-10,
+          "temperature_K": 2.661886355781462e-08,
+          "unmet_mass_kg": 4.507991202551409e-13
+        },
+        {
+          "eta_m": 3.403169293678815e-11,
+          "temperature_K": 8.814936336420942e-09,
+          "unmet_mass_kg": 2.0098506192667287e-14
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0099",
+      "errors": [
+        {
+          "eta_m": 1.7075953329722532e-08,
+          "temperature_K": 1.2089287793060066e-08,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 1.0635327438602432e-09,
+          "temperature_K": 5.149502158019459e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 6.24657120733979e-11,
+          "temperature_K": 1.7136585483967792e-09,
+          "unmet_mass_kg": 0.0
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0107",
+      "errors": [
+        {
+          "eta_m": 3.96838950509704e-07,
+          "temperature_K": 1.2089287793060066e-08,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 2.4340919829040925e-08,
+          "temperature_K": 5.149502158019459e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 1.419984407618688e-09,
+          "temperature_K": 1.7136585483967792e-09,
+          "unmet_mass_kg": 0.0
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0115",
+      "errors": [
+        {
+          "eta_m": 3.399122663915767e-08,
+          "temperature_K": 1.2089287793060066e-08,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 2.1190171175904104e-09,
+          "temperature_K": 5.149502158019459e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 1.245136808328967e-10,
+          "temperature_K": 1.7136585483967792e-09,
+          "unmet_mass_kg": 0.0
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0123",
+      "errors": [
+        {
+          "eta_m": 2.4463840340212956e-08,
+          "temperature_K": 4.726643965113908e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 1.5097088433991407e-09,
+          "temperature_K": 2.0264678823878057e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 8.824683280124479e-11,
+          "temperature_K": 6.796767593186814e-10,
+          "unmet_mass_kg": 0.0
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0131",
+      "errors": [
+        {
+          "eta_m": 5.757988933291491e-07,
+          "temperature_K": 4.726643965113908e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 3.5656762356855824e-08,
+          "temperature_K": 2.0264678823878057e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 2.0877776205985646e-09,
+          "temperature_K": 6.796767593186814e-10,
+          "unmet_mass_kg": 0.0
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0139",
+      "errors": [
+        {
+          "eta_m": 4.756404083094967e-08,
+          "temperature_K": 4.726643965113908e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 2.9276429744026777e-09,
+          "temperature_K": 2.0264678823878057e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 1.709084439726824e-10,
+          "temperature_K": 6.796767593186814e-10,
+          "unmet_mass_kg": 0.0
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0147",
+      "errors": [
+        {
+          "eta_m": 4.4299981786198595e-09,
+          "temperature_K": 6.112890105214319e-08,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 2.7428711493922286e-10,
+          "temperature_K": 2.6135865027754335e-08,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 1.6076310421775375e-11,
+          "temperature_K": 8.639290172141045e-09,
+          "unmet_mass_kg": 0.0
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0155",
+      "errors": [
+        {
+          "eta_m": 1.0107067304084266e-07,
+          "temperature_K": 6.112890105214319e-08,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 6.2142057763664785e-09,
+          "temperature_K": 2.6135865027754335e-08,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 3.658076042599434e-10,
+          "temperature_K": 8.639290172141045e-09,
+          "unmet_mass_kg": 0.0
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0163",
+      "errors": [
+        {
+          "eta_m": 9.379939359412635e-09,
+          "temperature_K": 6.112890105214319e-08,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 5.806784921609173e-10,
+          "temperature_K": 2.6135865027754335e-08,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 3.403169293678815e-11,
+          "temperature_K": 8.639290172141045e-09,
+          "unmet_mass_kg": 0.0
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0171",
+      "errors": [
+        {
+          "eta_m": 1.7075953329722532e-08,
+          "temperature_K": 9.906102604873013e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 1.0635327438602432e-09,
+          "temperature_K": 4.220567006996134e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 6.24657120733979e-11,
+          "temperature_K": 1.42176759254653e-09,
+          "unmet_mass_kg": 0.0
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0179",
+      "errors": [
+        {
+          "eta_m": 3.96838950509704e-07,
+          "temperature_K": 9.906102604873013e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 2.4340919829040925e-08,
+          "temperature_K": 4.220567006996134e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 1.419984407618688e-09,
+          "temperature_K": 1.42176759254653e-09,
+          "unmet_mass_kg": 0.0
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0187",
+      "errors": [
+        {
+          "eta_m": 3.399122663915767e-08,
+          "temperature_K": 9.906102604873013e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 2.1190171175904104e-09,
+          "temperature_K": 4.220567006996134e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 1.245136808328967e-10,
+          "temperature_K": 1.42176759254653e-09,
+          "unmet_mass_kg": 0.0
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0195",
+      "errors": [
+        {
+          "eta_m": 2.4463840340212956e-08,
+          "temperature_K": 3.873651621688623e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 1.5097088433991407e-09,
+          "temperature_K": 1.671708105277503e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 8.824683280124479e-11,
+          "temperature_K": 5.570655048359185e-10,
+          "unmet_mass_kg": 0.0
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0203",
+      "errors": [
+        {
+          "eta_m": 5.757988933291491e-07,
+          "temperature_K": 3.873651621688623e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 3.5656762356855824e-08,
+          "temperature_K": 1.671708105277503e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 2.0877776205985646e-09,
+          "temperature_K": 5.570655048359185e-10,
+          "unmet_mass_kg": 0.0
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    },
+    {
+      "case_id": "main-0211",
+      "errors": [
+        {
+          "eta_m": 4.756404083094967e-08,
+          "temperature_K": 3.873651621688623e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 2.9276429744026777e-09,
+          "temperature_K": 1.671708105277503e-09,
+          "unmet_mass_kg": 0.0
+        },
+        {
+          "eta_m": 1.709084439726824e-10,
+          "temperature_K": 5.570655048359185e-10,
+          "unmet_mass_kg": 0.0
+        }
+      ],
+      "reference_substeps": 32,
+      "substeps": [
+        4,
+        8,
+        16
+      ]
+    }
+  ],
+  "domain_probes": 5,
+  "input_freeze_verified": true,
+  "intervals_independently_accounted": 207360,
+  "maximum_normalized_energy_residual": 1.3755697074060759e-15,
+  "maximum_normalized_mass_residual": 1.2781751920900975e-15,
+  "physical_validation": false,
+  "scheduled_runs": 1296,
+  "split_verified": true,
+  "unit_tests": {
+    "count": 17,
+    "python_versions": [
+      "3.14",
+      "3.11"
+    ],
+    "result": "PASS",
+    "tier": "T2"
+  }
+}

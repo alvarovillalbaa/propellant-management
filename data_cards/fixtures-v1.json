@@ -1,0 +1,25 @@
+{
+  "deduplication": "Unique case IDs and complete parameter/history hashes; families and geometry disjoint across pilot/main.",
+  "limitations": [
+    "No physical validation data",
+    "No probability distribution of operational events",
+    "No public redistribution license assigned"
+  ],
+  "retention": "Versioned immutable inputs; no personal data to erase.",
+  "rights": {
+    "allowed_uses": [
+      "private research",
+      "offline reproduction"
+    ],
+    "basis": "Author-created fixtures for this authorized private study",
+    "redistribution": "requires_review"
+  },
+  "source": "Authored mathematical/synthetic cases; no people, aircraft or measured fluid data.",
+  "splits": {
+    "main": 216,
+    "out_of_domain": 5,
+    "pilot": 6
+  },
+  "tier": "T2",
+  "version": "fixtures-v1"
+}

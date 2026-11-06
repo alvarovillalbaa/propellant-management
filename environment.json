@@ -1,0 +1,8 @@
+{
+  "version": "ae08-environment-v1",
+  "python": ">=3.11",
+  "runtime_dependencies": [],
+  "providers": [],
+  "network": "unnecessary; denied during source-export verification",
+  "external_validation": "FND-01 v0.1.0 validator in an existing compatible environment; no installation"
+}

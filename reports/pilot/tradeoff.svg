@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="390" viewBox="0 0 780 390">
+<rect width="780" height="390" fill="white"/><g font-family="sans-serif" fill="#152536">
+<text x="30" y="30" font-size="20">AE-08 synthetic policy trade-off</text>
+<text x="30" y="55">Bar lengths: delivered fraction (blue), false-ready rate (orange)</text>
+<text x="30" y="90">reference/always</text>
+<rect x="240" y="75" width="399.927" height="18" fill="#246ca6"/>
+<rect x="240" y="98" width="7.500" height="10" fill="#cf6c22"/>
+<text x="650" y="90">1.000 / 0.019</text>
+<text x="30" y="155">reference/fixed</text>
+<rect x="240" y="140" width="392.490" height="18" fill="#246ca6"/>
+<rect x="240" y="163" width="1.667" height="10" fill="#cf6c22"/>
+<text x="650" y="155">0.981 / 0.004</text>
+<text x="30" y="220">reference/observer</text>
+<rect x="240" y="205" width="380.833" height="18" fill="#246ca6"/>
+<rect x="240" y="228" width="0.000" height="10" fill="#cf6c22"/>
+<text x="650" y="220">0.952 / 0.000</text>
+<text x="30" y="285">reference/never</text>
+<rect x="240" y="270" width="0.000" height="18" fill="#246ca6"/>
+<rect x="240" y="293" width="0.000" height="10" fill="#cf6c22"/>
+<text x="650" y="285">0.000 / 0.000</text>
+<text x="30" y="375">Sensitivity fixtures only; no physical or operational qualification.</text></g></svg>

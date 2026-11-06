@@ -1,0 +1,35 @@
+{
+  "artifact_id": "ae08-applicability",
+  "artifact_type": "liquid-system-applicability",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Authored water-surrogate and reduced-order numerical screening only; no independent physical validation.",
+    "Assumed constant properties, damping, forcing and regulated plenum; no cryogenic, phase-change, launch or microgravity applicability.",
+    "Readiness is a modeled consumer constraint assessment, never ignition, flight clearance or hardware authority.",
+    "Sensitivity ranges and observer covariance do not establish statistical coverage or operational reliability."
+  ],
+  "payload_path": "model_cards/applicability-v1.json",
+  "payload_schema": "urn:ae08:applicability:v1",
+  "payload_sha256": "3d71591d551590383c77ea39bef855f707793b87a2cf97658fe8cadf9927d323",
+  "producer_version": "0.1.0",
+  "project_id": "AE-08",
+  "provenance": {
+    "created_at": "2026-11-06T07:34:37.651163+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "53daafb7bfda39fc3ecdcf14d085e10965a32fcd",
+    "source_refs": [
+      "docs/sources/AE-08-propellant-management.md",
+      "docs/references/method.md"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "energy": "J",
+    "flow": "kg/s",
+    "length": "m",
+    "mass": "kg",
+    "pressure": "Pa_abs",
+    "temperature": "K",
+    "time": "s"
+  }
+}

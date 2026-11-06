@@ -1,0 +1,56 @@
+{
+  "analysis": "Matched differences and joint-vertex sensitivity ranges; denominators include all scheduled time boundaries. Never-ready exposes overconservatism.",
+  "arms": [
+    [
+      "quasi-static",
+      "always"
+    ],
+    [
+      "dynamic",
+      "always"
+    ],
+    [
+      "reference",
+      "always"
+    ],
+    [
+      "reference",
+      "fixed"
+    ],
+    [
+      "reference",
+      "observer"
+    ],
+    [
+      "reference",
+      "never"
+    ]
+  ],
+  "calibration": "none; damping and properties are declared synthetic assumptions",
+  "cases": 6,
+  "cryogenic_extension": "deferred; H2 untested",
+  "evidence_class": "synthetic_fixture",
+  "failure_policy": "Every scheduled slot retained. Invalid/failed simulation is indeterminate and missing demand counts as unmet. No dropping failed traces.",
+  "information": "Only released level measurements at or before now, current boundary input, metered mass and temperature; no future samples or reference labels.",
+  "null": "Threshold not met, or model validity insufficient; preserve that outcome.",
+  "physical_validation": false,
+  "primary_hypothesis": "Observer reduces false-ready rate by >=0.01 absolute versus fixed rules with delivered-mass loss <=0.02 of demand.",
+  "protocol_id": "ae08-pilot-v1",
+  "question": "Does dynamic slosh change supply margins, and does bounded state estimation improve readiness on a matched plant?",
+  "sample_size": "Exhaustive bounded screening grid: 3 fills x 3 frequency bands x 2 delays x 2 thermal x 2 joint vertices x 3 held-out families. No population power claim.",
+  "scheduled_runs": 36,
+  "secondary": "Quasi-static versus dynamic pressure-margin and unmet-flow sensitivity; numerical frequency/damping verification.",
+  "split_policy": "pilot sine family and 0.5 m geometry excluded from main; main holds out pause/resume, demand step and biased/dropout sensing at 0.6 m",
+  "stopping": "Run all frozen slots once; no adaptive thresholds or tuning. Hard ceiling 3000 study runs, 0 providers, EUR 0 purchased spend.",
+  "tolerances": {
+    "analytic_mass_energy": 0.001,
+    "damping_relative": 0.05,
+    "eta_convergence_m": 2e-06,
+    "frequency_relative": 0.05,
+    "mass_energy_normalized": 1e-10,
+    "temperature_convergence_K": 1e-05,
+    "unmet_mass_convergence_kg": 2e-06
+  },
+  "uncertainty": "Paired deterministic joint vertices in fill/damping/bias; report ranges, not confidence intervals. Covariance radius is uncalibrated.",
+  "unit": "complete authored transient case; factorial variants are correlated sensitivity cases"
+}

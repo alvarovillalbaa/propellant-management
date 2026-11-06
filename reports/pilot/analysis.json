@@ -1,0 +1,282 @@
+{
+  "arms": {
+    "dynamic/always": {
+      "attempted": 6,
+      "confusion": {
+        "false_not_ready": 0,
+        "false_ready": 18,
+        "indeterminate": 0,
+        "ready": 960
+      },
+      "delivered_fraction": 0.999823713244626,
+      "demand_mass_kg": 0.33600000000000113,
+      "failed": 0,
+      "false_ready_rate": 0.01875,
+      "indeterminate_rate": 0.0,
+      "interruption_s": 1.8000000000000005,
+      "scheduled": 6,
+      "scheduled_intervals": 960,
+      "supply_status_counts": {
+        "feasible": 5,
+        "infeasible": 1
+      },
+      "unmet_mass_kg": 5.9232349805658565e-05
+    },
+    "quasi-static/always": {
+      "attempted": 6,
+      "confusion": {
+        "false_not_ready": 0,
+        "false_ready": 0,
+        "indeterminate": 0,
+        "ready": 960
+      },
+      "delivered_fraction": 1.0,
+      "demand_mass_kg": 0.33600000000000113,
+      "failed": 0,
+      "false_ready_rate": 0.0,
+      "indeterminate_rate": 0.0,
+      "interruption_s": 0.0,
+      "scheduled": 6,
+      "scheduled_intervals": 960,
+      "supply_status_counts": {
+        "feasible": 6
+      },
+      "unmet_mass_kg": 0.0
+    },
+    "reference/always": {
+      "attempted": 6,
+      "confusion": {
+        "false_not_ready": 0,
+        "false_ready": 18,
+        "indeterminate": 0,
+        "ready": 960
+      },
+      "delivered_fraction": 0.9998184137079367,
+      "demand_mass_kg": 0.33600000000000113,
+      "failed": 0,
+      "false_ready_rate": 0.01875,
+      "indeterminate_rate": 0.0,
+      "interruption_s": 1.8000000000000005,
+      "scheduled": 6,
+      "scheduled_intervals": 960,
+      "supply_status_counts": {
+        "feasible": 5,
+        "infeasible": 1
+      },
+      "unmet_mass_kg": 6.101299413327518e-05
+    },
+    "reference/fixed": {
+      "attempted": 6,
+      "confusion": {
+        "false_not_ready": 4,
+        "false_ready": 4,
+        "indeterminate": 0,
+        "ready": 942
+      },
+      "delivered_fraction": 0.9812252848820627,
+      "demand_mass_kg": 0.33600000000000113,
+      "failed": 0,
+      "false_ready_rate": 0.004166666666666667,
+      "indeterminate_rate": 0.0,
+      "interruption_s": 2.2000000000000006,
+      "scheduled": 6,
+      "scheduled_intervals": 960,
+      "supply_status_counts": {
+        "feasible": 5,
+        "infeasible": 1
+      },
+      "unmet_mass_kg": 0.006308304279626951
+    },
+    "reference/never": {
+      "attempted": 6,
+      "confusion": {
+        "false_not_ready": 946,
+        "false_ready": 0,
+        "indeterminate": 0,
+        "ready": 0
+      },
+      "delivered_fraction": 0.0,
+      "demand_mass_kg": 0.33600000000000113,
+      "failed": 0,
+      "false_ready_rate": 0.0,
+      "indeterminate_rate": 0.0,
+      "interruption_s": 95.99999999999976,
+      "scheduled": 6,
+      "scheduled_intervals": 960,
+      "supply_status_counts": {
+        "infeasible": 6
+      },
+      "unmet_mass_kg": 0.33600000000000113
+    },
+    "reference/observer": {
+      "attempted": 6,
+      "confusion": {
+        "false_not_ready": 0,
+        "false_ready": 0,
+        "indeterminate": 46,
+        "ready": 914
+      },
+      "delivered_fraction": 0.9520833333333335,
+      "demand_mass_kg": 0.33600000000000113,
+      "failed": 0,
+      "false_ready_rate": 0.0,
+      "indeterminate_rate": 0.04791666666666667,
+      "interruption_s": 4.6,
+      "scheduled": 6,
+      "scheduled_intervals": 960,
+      "supply_status_counts": {
+        "feasible": 4,
+        "infeasible": 2
+      },
+      "unmet_mass_kg": 0.01609999999999999
+    }
+  },
+  "h2": "Cryogenic thermodynamics deferred, untested",
+  "identifiability": "Damping and sensor filtering are assumed, not identified. Sparse delayed level alone does not establish either. Independent time-synchronized level/velocity and bench damping observations needed.",
+  "model_effect": {
+    "mean_minimum_margin_change_Pa": -27.458330891844525,
+    "range_minimum_margin_change_Pa": [
+      -54.28149009081244,
+      -1.9250470218103146
+    ]
+  },
+  "out_of_domain": [
+    {
+      "case_id": "ood-thermal",
+      "confusion": {
+        "false_not_ready": 0,
+        "false_ready": 0,
+        "indeterminate": 0,
+        "ready": 0
+      },
+      "reasons": [
+        "property_temperature_out_of_domain"
+      ],
+      "status": "failed",
+      "supply_status": "indeterminate"
+    },
+    {
+      "case_id": "ood-acceleration",
+      "confusion": null,
+      "reasons": [
+        "invalid_input: acceleration/rotation domain"
+      ],
+      "status": "failed",
+      "supply_status": "indeterminate"
+    },
+    {
+      "case_id": "ood-phase",
+      "confusion": null,
+      "reasons": [
+        "invalid_input: phase/fluid"
+      ],
+      "status": "failed",
+      "supply_status": "indeterminate"
+    },
+    {
+      "case_id": "ood-frame",
+      "confusion": null,
+      "reasons": [
+        "invalid_input: frame/gravity"
+      ],
+      "status": "failed",
+      "supply_status": "indeterminate"
+    },
+    {
+      "case_id": "ood-stale",
+      "confusion": {
+        "false_not_ready": 0,
+        "false_ready": 0,
+        "indeterminate": 160,
+        "ready": 0
+      },
+      "reasons": [
+        "requested_demand_not_fully_delivered"
+      ],
+      "status": "completed",
+      "supply_status": "infeasible"
+    }
+  ],
+  "paired_model_differences": [
+    {
+      "case_id": "pilot-0000",
+      "minimum_margin_change_Pa": -2.028783968722564,
+      "unmet_mass_change_kg": 0.0
+    },
+    {
+      "case_id": "pilot-0001",
+      "minimum_margin_change_Pa": -54.28149009081244,
+      "unmet_mass_change_kg": 5.9232349805658565e-05
+    },
+    {
+      "case_id": "pilot-0002",
+      "minimum_margin_change_Pa": -2.0685488499730127,
+      "unmet_mass_change_kg": 0.0
+    },
+    {
+      "case_id": "pilot-0003",
+      "minimum_margin_change_Pa": -52.525179322998156,
+      "unmet_mass_change_kg": 0.0
+    },
+    {
+      "case_id": "pilot-0004",
+      "minimum_margin_change_Pa": -1.9250470218103146,
+      "unmet_mass_change_kg": 0.0
+    },
+    {
+      "case_id": "pilot-0005",
+      "minimum_margin_change_Pa": -51.920936096750665,
+      "unmet_mass_change_kg": 0.0
+    }
+  ],
+  "paired_policy_differences": [
+    {
+      "case_id": "pilot-0000",
+      "delivered_fraction_change": -0.0062499999999999795,
+      "false_ready_reduction": 0.0
+    },
+    {
+      "case_id": "pilot-0001",
+      "delivered_fraction_change": -0.16860170929237514,
+      "false_ready_reduction": 0.025
+    },
+    {
+      "case_id": "pilot-0002",
+      "delivered_fraction_change": 0.0,
+      "false_ready_reduction": 0.0
+    },
+    {
+      "case_id": "pilot-0003",
+      "delivered_fraction_change": 0.0,
+      "false_ready_reduction": 0.0
+    },
+    {
+      "case_id": "pilot-0004",
+      "delivered_fraction_change": 0.0,
+      "false_ready_reduction": 0.0
+    },
+    {
+      "case_id": "pilot-0005",
+      "delivered_fraction_change": 0.0,
+      "false_ready_reduction": 0.0
+    }
+  ],
+  "primary": {
+    "conclusion": "Useful observer improvement not demonstrated under the preregistered joint threshold",
+    "delivered_fraction_change": -0.029141951548729228,
+    "false_ready_reduction": 0.004166666666666667,
+    "threshold_met": false
+  },
+  "protocol_id": "ae08-pilot-v1",
+  "sensitivity_ranges": {
+    "delivered_fraction_change": [
+      -0.16860170929237514,
+      0.0
+    ],
+    "false_ready_reduction": [
+      0.0,
+      0.025
+    ]
+  },
+  "uncertainty_kind": "deterministic sensitivity range; no confidence intervals or operational reliability inference"
+}
