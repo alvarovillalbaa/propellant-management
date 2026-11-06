@@ -1,0 +1,39 @@
+{
+  "spec": "AE-08",
+  "study": "ae08-main-v2",
+  "development_complete": true,
+  "scope": "Exactly one ZIP spec; offline synthetic liquid storage/feed and transient readiness simulator",
+  "requirements": {
+    "R1_T1_interpretation": "PASS: selected civilian normal-gravity rectangular-tank water proxy and consumer v1; excluded branches documented in method and applicability card",
+    "R2_T2_balances": "PASS: 17 T2 fixtures; independent Decimal mass/energy audit over 207360 intervals; all 216 cases pass 8/16/32 versus 64 substep convergence",
+    "R3_analytic_benchmark": "PASS for mathematical verification only: three exact oscillator comparisons with unchanged 5 percent screening gates",
+    "R4_readiness": "PASS in declared synthetic domain: versioned consumer, explicit supply outcomes/reasons, stale-data abstention in guarded policies, property/frame/phase rejection probes",
+    "R5_T4_holdout": "PASS: main family and geometry disjoint from pilot; identical paired histories; five separate domain/stale probes retained",
+    "R6_uncertainty_and_failure": "PASS: negative primary finding, sensitivity ranges, identifiability limits, original failed pilot and twelve v1 numerical counterexamples retained",
+    "T3_transients_estimation": "PASS: quasi-static/dynamic/reference models, feed/thermal ledger, causal two-state observer, covariance/bias radius and missing/stale reasons",
+    "T5_artifacts": "PASS: CLI example, fluid/geometry/data/applicability cards, sixteen FND-01 envelopes, thesis, frozen protocols and source snapshots, private PRs and guarded merges",
+    "common_reproduction": "PASS: gitless network-denied original pilot, superseded v1 and corrected v2 replay, analysis/export/thesis/CLI reproduction; three FND-01 tamper rejections",
+    "publication": "PASS: initial PR 1 and corrective PR 2 merged; exact remote tree identity verified against local accepted source; main equals merge before documentation-only receipts"
+  },
+  "evidence": [
+    "docs/references/acceptance.md",
+    "docs/results/2026/11-06/verification-v2.json",
+    "docs/results/2026/11-06/contracts-v2.json",
+    "docs/results/2026/11-06/source-export-v2.json",
+    "docs/results/2026/11-06/execution-v2.json",
+    "docs/results/2026/11-06/all-case-reference-comparison.json",
+    "docs/publication.json",
+    "reports/thesis.md"
+  ],
+  "proof_limits": [
+    "No independent physical observations or validated higher-fidelity plant",
+    "No audited thermophysical property correlation, cryogenic/hydrogen/phase-change or launch/microgravity extension",
+    "No statistical coverage, operational readiness, certification or product qualification",
+    "No fresh installation or hosted CI; reused existing compatible environment",
+    "Exact original process start/end, CPU time and energy not measured; timing is not an input to decisions",
+    "Local source history is preserved separately from connector-created remote commit ancestry",
+    "Human research review deferred by user"
+  ],
+  "temporary_resources": "All task-owned temporary source exports removed by context managers; no environment, provider, database, container or build created",
+  "required_remaining_development_actions": []
+}
