@@ -1,0 +1,7 @@
+{
+  "envelopes": 16,
+  "fresh_installation": false,
+  "linked_bundle": "PASS",
+  "tamper_rejections": 3,
+  "validator": "FND-01 0.1.0 existing environment; read only"
+}
