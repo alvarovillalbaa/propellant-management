@@ -1,0 +1,111 @@
+{
+  "FND01_validator_in_export": false,
+  "commands": [
+    {
+      "command": [
+        "python3.14",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/unit"
+      ],
+      "exit_code": 0,
+      "stderr": ".................\n----------------------------------------------------------------------\nRan 17 tests in 0.091s\n\nOK\n",
+      "stdout": ""
+    },
+    {
+      "command": [
+        "python3.14",
+        "scripts/replay_pilot.py"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "Original pilot ledger, analysis and failed coarse-step convergence reproduced; temporary source removed\n"
+    },
+    {
+      "command": [
+        "python3.14",
+        "scripts/replay_main_v1.py"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "Original main v1 source, ledger and analysis reproduced; superseded for 12 numerical tolerance failures\n"
+    },
+    {
+      "command": [
+        "python3.14",
+        "scripts/study.py",
+        "replay",
+        "main-v2"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "main-v2: 1296 scheduled runs recomputed; 5 deliberate domain/sensor probes\n"
+    },
+    {
+      "command": [
+        "python3.14",
+        "scripts/analyze.py",
+        "main-v2",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "Useful observer improvement not demonstrated under the preregistered joint threshold\n"
+    },
+    {
+      "command": [
+        "python3.14",
+        "scripts/verify.py",
+        "main-v2"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "{'scheduled_runs': 1296, 'intervals_independently_accounted': 207360, 'maximum_normalized_mass_residual': 1.2781751920900975e-15, 'maximum_normalized_energy_residual': 1.3755697074060759e-15, 'domain_probes': 5, 'input_freeze_verified': True, 'split_verified': True, 'physical_validation': False}\n"
+    },
+    {
+      "command": [
+        "python3.14",
+        "scripts/deliver.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "consumer example and thesis reproduced\n"
+    },
+    {
+      "command": [
+        "python3.14",
+        "scripts/export.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "FND-01 envelopes reproduced\n"
+    },
+    {
+      "command": [
+        "python3.14",
+        "-m",
+        "propellant_management",
+        "examples/case.json",
+        "--model",
+        "reference",
+        "--policy",
+        "observer",
+        "--output",
+        "cli.json"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": ""
+    }
+  ],
+  "fresh_installation": false,
+  "gitless": true,
+  "network_probe": "PASS",
+  "python": "python3.14",
+  "temporary_resources_removed": true,
+  "verified_at": "2026-11-06T07:53:28.381423+00:00"
+}

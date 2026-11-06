@@ -14,3 +14,8 @@ FND-01 interchange/tamper checks, gitless network-denied export, diff --check.
 Do not install environments or run large builds while Storage Guard fails.
 Evidence belongs in docs/results/YYYY/MM-DD/. User authorized this one-spec
 implementation, commits, private publication and integration without review.
+
+Current study is main-v2. V1 is superseded because twelve low-damping cases
+missed its numerical budget. Replay original sources with replay_pilot.py and
+replay_main_v1.py; do not use current code to rewrite those original ledgers.
+All 216 corrected cases must pass step convergence; tolerances remain unchanged.

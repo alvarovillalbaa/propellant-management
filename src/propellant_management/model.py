@@ -64,7 +64,7 @@ def simulate(case, model='dynamic', policy='always', substeps=None, uncertainty_
     energy = mass*f['heat_capacity_J_kgK']*temperature
     omega = frequency(g['length_m'], g['height_m']*c['fill_fraction'])
     state = (0., 0.); observer = Observer(); measurements = []; latest = None; previous_target = 0.
-    dt = case['sample_period_s']; nsub = substeps if substeps is not None else (16 if model == 'reference' else 4)
+    dt = case['sample_period_s']; nsub = substeps if substeps is not None else (16 if model == 'reference' else 8)
     if not isinstance(nsub, int) or not 1 <= nsub <= 128: raise ValueError('substeps')
     demand_total = unmet = interruption = 0.; confusion = {'false_ready':0, 'false_not_ready':0, 'indeterminate':0, 'ready':0}
     minimum = math.inf

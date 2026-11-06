@@ -26,6 +26,6 @@ def run(stage, check=False):
 
 
 if __name__ == '__main__':
-    p=argparse.ArgumentParser(); p.add_argument('command',choices=['freeze','run','replay']); p.add_argument('stage',choices=['pilot','main']); a=p.parse_args()
+    p=argparse.ArgumentParser(); p.add_argument('command',choices=['freeze','run','replay']); p.add_argument('stage',choices=['main-v2']); a=p.parse_args()
     if a.command == 'freeze': freeze(a.stage)
     else: run(a.stage,a.command=='replay')

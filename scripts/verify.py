@@ -58,11 +58,10 @@ def verify(stage):
     stale=domain['ood-stale']; validate_result(stale)
     assert all(r['assessment']['status']=='indeterminate' and not r['gate_open'] for r in stale['trace'])
     convergence=[]
-    # A preregistered representative from every held-out family/fill/band combination.
-    chosen=[c for c in cases if c['factors']['delay_s']==0 and c['factors']['heat_W']==50 and c['factors']['joint_vertex']==1]
-    if stage=='pilot': chosen=cases
+    # Full-grid correction after v1 missed the low-damping uncertainty vertex.
+    chosen=cases
     for c in chosen:
-        runs=[simulate(c,'dynamic','always',substeps=n) for n in (4,8,16,32)]
+        runs=[simulate(c,'dynamic','always',substeps=n) for n in (8,16,32,64)]
         assert all(r['status']=='completed' for r in runs),c['case_id']
         reference=runs[-1]; errors=[]
         for r in runs[:-1]:
@@ -72,8 +71,8 @@ def verify(stage):
             errors.append({'eta_m':eta,'temperature_K':temp,'unmet_mass_kg':unmet})
         tol=protocol['tolerances']
         assert errors[0]['eta_m']<tol['eta_convergence_m'] and errors[0]['temperature_K']<tol['temperature_convergence_K'] and errors[0]['unmet_mass_kg']<tol['unmet_mass_convergence_kg'],(c['case_id'],errors)
-        convergence.append({'case_id':c['case_id'],'substeps':[4,8,16],'reference_substeps':32,'errors':errors})
-    if stage=='main':
+        convergence.append({'case_id':c['case_id'],'substeps':[8,16,32],'reference_substeps':64,'errors':errors})
+    if stage=='main-v2':
         pilot=read('data/pilot-cases.json.gz')
         assert not {c['family'] for c in cases}&{c['family'] for c in pilot}
         assert not {c['config']['geometry']['length_m'] for c in cases}&{c['config']['geometry']['length_m'] for c in pilot}
@@ -86,7 +85,7 @@ def verify(stage):
 
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('stage',choices=['pilot','main']);p.add_argument('--output');a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('stage',choices=['main-v2']);p.add_argument('--output');a=p.parse_args()
     r=verify(a.stage)
     if a.output: write(a.output,r)
     print({k:v for k,v in r.items() if k not in ('convergence_cases','analytic_benchmarks')})

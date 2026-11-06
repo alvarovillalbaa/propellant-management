@@ -32,8 +32,10 @@ inertia, cavitation or gas ingestion model. Negative margins are retained.
 `E_next = E + (heat - UA*(T-Tambient))*dt - q*cp*T*dt`.
 Outflow is positive leaving the tank. Each thermal substep removes old-state
 enthalpy and then applies net heat. This first-order thermal discretization is
-checked separately for convergence. Slosh uses RK4, with four internal substeps
-in the dynamic arm and sixteen in the reference after pilot screening. The coarse boundary inputs
+checked separately for convergence. Slosh uses RK4, with eight internal substeps
+in the corrected dynamic arm and sixteen in the reference. The full main-v2
+grid checks 8/16/32 against 64 after twelve low-damping v1 cases failed the
+original 2e-6 m budget. The coarse boundary inputs
 are zero-order-held identically across all substeps and models. Flow capacity
 and supervisory actions are sampled at each 0.1 s boundary and held for that
 interval; between-boundary constraint events are unresolved. Fine-step
@@ -86,7 +88,7 @@ families and 0.6 m geometry. Inputs are paired across models/policies; complete
 factorial cases and their timestamps are not independent operational trials.
 Report deterministic ranges, no population confidence intervals. H2 is untested.
 
-FND-01 v0.1.0 [contracts](../../results/contracts) bind exact raw payload hashes,
+FND-01 v0.1.0 [contracts](../../results/contracts-v2) bind exact raw payload hashes,
 source revision, protocol and environment. Optional AE-03/AE-06/AE-05 consumers
 must check applicability and units before importing; no sibling software is
 required by the simulator. This release uses synthetic demand/acceleration

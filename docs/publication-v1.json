@@ -1,0 +1,34 @@
+{
+  "repository": "alvarovillalbaa/propellant-management",
+  "visibility": "private",
+  "pr_url": "https://github.com/alvarovillalbaa/propellant-management/pull/1",
+  "merged": true,
+  "merged_at": "2026-11-06T07:43:22Z",
+  "expected_and_accepted_head": "88eb8079b60b4f6a69370510d969efcf4946857a",
+  "merge_sha": "d19f607f88c26d8476e413506dc1728fa3a7afaa",
+  "accepted_and_merged_tree": "b95226d0db8a247ae0439df8a58ace1e2bd2d2bf",
+  "merge_tree_evidence": "GitHub comparison from accepted head to merge has zero changed files; merge has one additional ancestry commit. Comparison from merge to main was identical.",
+  "local_verified_release": "e2d74468a411813c56b8b93e64d57be8c8ae9475",
+  "local_tree_equals_remote_release_tree": true,
+  "merge_method": "merge",
+  "remote_gate_observation": {
+    "mergeable": true,
+    "commit_statuses": [],
+    "workflow_runs": [],
+    "check_runs": "not exposed by the queried connector operations; no hosted-CI claim",
+    "branch_protection": "not independently enumerated; server-side merge rules honored",
+    "bypass_used": false
+  },
+  "transport": "Private repository created through signed-in GitHub UI; blobs, trees, purpose-grouped commits, PR and expected-head merge through GitHub connector. Local CLI authentication/DNS unavailable.",
+  "source_revision_mapping": [
+    {"local": "94b2a3d", "remote": "1e0166105798d99dd94e45b92ebdbaa204cc6c1a", "purpose": "workbench and frozen study inputs"},
+    {"local": "53daafb", "remote": "9cc9a38341c47506f985a0d240f9f1ecdb645dfc", "purpose": "preserved pilot failure and pre-main refinement; receipt paths normalized before remote publication"},
+    {"local": "e2d74468a411813c56b8b93e64d57be8c8ae9475", "remote": "88eb8079b60b4f6a69370510d969efcf4946857a", "purpose": "study and verification; byte-identical final tree"}
+  ],
+  "local_history": "Local ae08/offline-workbench retains original source-revision ancestry. Remote Git ancestry was created by connector and has different commit IDs. No reset, rebase or overwrite was used; local main is the original implementation baseline, not a synchronized remote branch.",
+  "followup": "Documentation-only publication and completion receipts; computational source, frozen inputs and study unchanged",
+  "fresh_installation": false,
+  "hosted_CI": false,
+  "physical_validation": false,
+  "human_research_review": "deferred_by_user"
+}

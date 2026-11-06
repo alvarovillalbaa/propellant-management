@@ -1,15 +1,19 @@
 {
   "spec": "AE-08",
-  "version": "0.1.0",
-  "development_delivery": "verified_awaiting_private_publication",
+  "version": "0.1.1",
+  "development_delivery": "verified_correction_awaiting_integration",
   "repository": "alvarovillalbaa/propellant-management",
   "visibility": "private",
+  "pr_url": "https://github.com/alvarovillalbaa/propellant-management/pull/1",
+  "merge_sha": "d19f607f88c26d8476e413506dc1728fa3a7afaa",
+  "publication_receipt": "docs/publication.json",
   "acceptance_map": "docs/references/acceptance.md",
-  "verification": "docs/results/2026/11-06/verification.json",
-  "source_export": "docs/results/2026/11-06/source-export.json",
-  "contracts": "docs/results/2026/11-06/contracts.json",
+  "verification": "docs/results/2026/11-06/verification-v2.json",
+  "source_export": "docs/results/2026/11-06/source-export-v2.json",
+  "contracts": "docs/results/2026/11-06/contracts-v2.json",
   "thesis": "reports/thesis.md",
-  "frozen_study": "ae08-main-v1",
+  "frozen_study": "ae08-main-v2",
+  "superseded": "ae08-main-v1: 12 full-grid numerical tolerance failures retained; corrected on identical inputs with unchanged thresholds",
   "primary_conclusion": "Useful observer improvement not demonstrated under the preregistered joint threshold",
   "pilot": "Original coarse-step convergence failure and its source retained; refinement fixed before main execution",
   "human_research_review": "deferred_by_user",
@@ -18,5 +22,5 @@
   "fresh_installation": false,
   "hosted_CI": false,
   "aircraft_or_certification_qualification": false,
-  "required_remaining_development_actions": ["private PR publication and guarded integration"]
+  "required_remaining_development_actions": ["publish and merge numerical correction PR"]
 }

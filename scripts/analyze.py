@@ -37,7 +37,7 @@ def analyze(stage, check=False):
         a,b=rows['quasi-static/always'],rows['dynamic/always']
         model_effect.append({'case_id':cid,'minimum_margin_change_Pa':b['summary']['minimum_pressure_margin_Pa']-a['summary']['minimum_pressure_margin_Pa'],
                              'unmet_mass_change_kg':b['summary']['unmet_mass_kg']-a['summary']['unmet_mass_kg']})
-    result={'protocol_id':f'ae08-{stage}-v1','arms':summary,'paired_policy_differences':paired,'paired_model_differences':model_effect,
+    result={'protocol_id':read(f'experiments/{stage}-protocol.json')['protocol_id'],'arms':summary,'paired_policy_differences':paired,'paired_model_differences':model_effect,
         'primary':{'false_ready_reduction':improvement,'delivered_fraction_change':delivery,
                    'threshold_met':improvement>=.01 and delivery>=-.02,
                    'conclusion':'Conditional numerical screening threshold met' if improvement>=.01 and delivery>=-.02 else 'Useful observer improvement not demonstrated under the preregistered joint threshold'},
@@ -71,5 +71,5 @@ def analyze(stage, check=False):
 
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser(); p.add_argument('stage',choices=['pilot','main']); p.add_argument('--check',action='store_true'); a=p.parse_args()
+    p=argparse.ArgumentParser(); p.add_argument('stage',choices=['main-v2']); p.add_argument('--check',action='store_true'); a=p.parse_args()
     analyze(a.stage,a.check)

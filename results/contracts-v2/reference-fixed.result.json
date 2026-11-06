@@ -1,0 +1,35 @@
+{
+  "analysis_artifact": {
+    "artifact_id": "ae08-analysis",
+    "hash_scope": "payload",
+    "locator": "reports/main-v2/analysis.json",
+    "sha256": "f81172f87ab421e3c0635fcdea8cbef3162fb8c7f81c68dc6b46956db9982cab"
+  },
+  "arm_id": "reference-fixed",
+  "attempted_count": 216,
+  "estimate": {
+    "method": "ratio of all scheduled mass; failures retain unmet demand",
+    "status": "reported",
+    "unit": "1",
+    "value": 0.43818497940861445
+  },
+  "evidence_class": "synthetic_fixture",
+  "experiment_id": "ae08-main-v2",
+  "failed_count": 0,
+  "failures": [],
+  "independent_unit_count": 3,
+  "limitations": [
+    "Authored water-surrogate and reduced-order numerical screening only; no independent physical validation.",
+    "Assumed constant properties, damping, forcing and regulated plenum; no cryogenic, phase-change, launch or microgravity applicability.",
+    "Readiness is a modeled consumer constraint assessment, never ignition, flight clearance or hardware authority.",
+    "Sensitivity ranges and observer covariance do not establish statistical coverage or operational reliability."
+  ],
+  "metric_id": "delivered-fraction",
+  "project_id": "AE-08",
+  "result_id": "ae08-reference-fixed",
+  "scheduled_count": 216,
+  "schema_version": "0.1.0",
+  "unattempted_count": 0,
+  "unattempted_reasons": [],
+  "valid_count": 216
+}

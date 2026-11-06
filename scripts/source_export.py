@@ -13,8 +13,8 @@ from common import ROOT, write
 
 def verify(python):
     commands=[['-m','unittest','discover','-s','tests/unit'],
-              ['scripts/replay_pilot.py'],['scripts/study.py','replay','main'],
-              ['scripts/analyze.py','main','--check'],['scripts/verify.py','main'],['scripts/deliver.py','--check'],['scripts/export.py','--check'],
+              ['scripts/replay_pilot.py'],['scripts/replay_main_v1.py'],['scripts/study.py','replay','main-v2'],
+              ['scripts/analyze.py','main-v2','--check'],['scripts/verify.py','main-v2'],['scripts/deliver.py','--check'],['scripts/export.py','--check'],
               ['-m','propellant_management','examples/case.json','--model','reference','--policy','observer','--output','cli.json']]
     with tempfile.TemporaryDirectory(prefix='ae08-export-') as temp:
         checkout=Path(temp)/'source';checkout.mkdir()
@@ -37,5 +37,5 @@ def verify(python):
 
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--python',default=sys.executable);p.add_argument('--output',default='docs/results/2026/11-06/source-export.json');a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--python',default=sys.executable);p.add_argument('--output',default='docs/results/2026/11-06/source-export-v2.json');a=p.parse_args()
     write(a.output,verify(a.python));print('gitless network-denied source replay PASS')

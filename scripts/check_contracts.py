@@ -9,16 +9,16 @@ def check(repo):
     sys.path.insert(0,str(repo.resolve()/'src'))
     from research_contracts import validate, validate_bundle
     count=0
-    for p in sorted((ROOT/'results/contracts').glob('*.json')):
+    for p in sorted((ROOT/'results/contracts-v2').glob('*.json')):
         if p.name=='bundle.json':continue
         kind='artifact' if p.name.endswith('.artifact.json') else 'result' if p.name.endswith('.result.json') else p.stem
         errors=validate(read(str(p.relative_to(ROOT))),kind,root=ROOT)
         if errors:raise ValueError((p.name,errors))
         count+=1
-    bundle=read('results/contracts/bundle.json')
+    bundle=read('results/contracts-v2/bundle.json')
     errors=validate_bundle(bundle,root=ROOT)
     if errors:raise ValueError(errors)
-    bad=deepcopy(read('results/contracts/cases.artifact.json'));bad['payload_sha256']='0'*64
+    bad=deepcopy(read('results/contracts-v2/cases.artifact.json'));bad['payload_sha256']='0'*64
     assert validate(bad,'artifact',root=ROOT)
     bad=deepcopy(bad);bad['payload_path']='../outside.json'
     assert validate(bad,'artifact',root=ROOT)
