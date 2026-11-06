@@ -18,7 +18,12 @@ analysis and failure are preserved and recomputed with replay_pilot.py. Pilot
 screening selected four internal substeps for the dynamic arm and sixteen for
 the numerical reference before main execution. The 0.1 s boundary sampling and
 original tolerances were retained. Main source and inputs were frozen together.
-No outcome-driven main tuning occurred.
+The full-grid closure audit found twelve low-damping v1 cases exceeding the
+2e-6 m numerical budget (maximum 2.55044e-6 m). V1 source, ledger, analysis,
+thesis and failed audit remain preserved. Corrected v2 uses eight dynamic
+substeps and the same sixteen-step reference; it reuses every v1 case and
+scientific threshold. Full-grid convergence checks 8/16/32 against 64.
+This is a numerical correction, not independent confirmation or policy tuning.
 
 Main exhaustively screens 216 authored cases: three fills, three frequency
 ratios, two sensor delays, two thermal boundaries, two joint fill/damping/bias
@@ -55,8 +60,8 @@ absolute false-ready reduction with no more than 0.02 lost delivered fraction.
 delivery. Abstention does not count as a correct readiness decision.
 
 Dynamic minus quasi-static minimum pressure-margin change has mean
--24.584207 Pa and deterministic range
-[-105.84002598676307, 1.6540494685759768]. This is a conditional model sensitivity,
+-24.584642 Pa and deterministic range
+[-105.84568811384088, 1.6539672282815445]. This is a conditional model sensitivity,
 not empirical proof of the slosh hypothesis. Full per-case differences, failure
 counts, unmet mass, interruption duration and sensor abstentions are retained
 in analysis.json and the complete compressed ledger.
@@ -72,7 +77,7 @@ The verification receipt independently recomputes mass and thermal energy
 balances using Decimal over every executed interval. Closed-system fixtures
 check conserved mass and heating energy; an exact damped oscillator checks
 frequency/damping implementation. Representative cases from every held-out
-family/fill/frequency combination compare 4/8/16 internal substeps against 32.
+family/fill/frequency/uncertainty combination compare 8/16/32 internal substeps against 64.
 Time-boundary event sampling itself is not refined or validated by that check.
 Invalid thermal, phase, acceleration and frame inputs return indeterminate
 supply with reasons. Stale sensors cannot open a guarded policy gate.

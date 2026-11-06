@@ -1,0 +1,20 @@
+{
+  "dependency_installations": 0,
+  "ledger_written_at": "2026-11-06T07:50:40.777030+00:00",
+  "observed_at": "2026-11-06T07:56:04.556238+00:00",
+  "platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+  "provider_calls": 0,
+  "purchased_spend_EUR": 0,
+  "python": "3.14.7 (main, Aug  5 2026, 10:29:49) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "sha256": {
+    "data/main-v2-cases.json.gz": "8c7c550bcafa64cbbbfc351c6dc6159248ddc54a1d6a1000c068d4f1980d01e4",
+    "experiments/main-v2-freeze.json": "d500450c14e0b61c75e49a0f3997387f5496be9da9ef7313fd4e4b8ade6419a5",
+    "experiments/main-v2-protocol.json": "ed9ace6d511a7a44c08a40a79c44b1d273d821a748722edcf7de24f8ab0266fe",
+    "reports/main-v2/analysis.json": "f81172f87ab421e3c0635fcdea8cbef3162fb8c7f81c68dc6b46956db9982cab",
+    "reports/thesis.md": "0a233d0bb19335daeac688a9b09e5dbe6589f78fc31101f00de99bf5047c3730",
+    "results/main-v2/ledger.json.gz": "67d81e286085dc32528811bbf8ba2b4f8879758fd59825efa8bb68887c36f705"
+  },
+  "source_freeze": "b673ab2bd7b02919ffb76879d2b069f5c26dd67f",
+  "source_frozen_at": "2026-11-06T07:50:14.714859+00:00",
+  "timing_limit": "Original process start/end, CPU time and energy were not measured. Timing never controls the simulation."
+}

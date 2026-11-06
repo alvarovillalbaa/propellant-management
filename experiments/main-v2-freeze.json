@@ -1,0 +1,30 @@
+{
+  "code_revision": "b673ab2bd7b02919ffb76879d2b069f5c26dd67f",
+  "frozen_at": "2026-11-06T07:50:14.714859+00:00",
+  "sha256": {
+    "data/main-v2-cases.json.gz": "8c7c550bcafa64cbbbfc351c6dc6159248ddc54a1d6a1000c068d4f1980d01e4",
+    "data/out-of-domain-cases.json": "68ce90b55fe595e12ddc63f3082f301bb66ce2c59329bc1d9f6739ee3b09977e",
+    "environment.json": "fdc8f469281df27fca8bd3203b3766c72bb070afbd9a85e3ee327d0ff87aa5a8",
+    "experiments/main-v2-protocol.json": "ed9ace6d511a7a44c08a40a79c44b1d273d821a748722edcf7de24f8ab0266fe",
+    "fluid_cards/water-proxy-v1.json": "6b2352670dc16f9eb1a4e851b6059ea52fd9feee61219ecd10e52c01d6f4baf9",
+    "geometry_cards/rectangular-v1.json": "03a8d78d7dfeebe9608adcd889941aca171875be65e5095949f7d2f785c94039",
+    "scripts/analyze.py": "f9c53362837b53311fdaedf43625de499466cbc137df10c5e8126d45a28b1e49",
+    "scripts/check_contracts.py": "235cc4a78e141746a09c683c4163c6d7acdb1c636f61f6e0d46e9e86ef5d2240",
+    "scripts/common.py": "96baf83156f869e0a0b8f1ab813a273703fdc701d745c9c5c7917f8e128a79b7",
+    "scripts/deliver.py": "83db1c3a471c37b22b4d9faefa4a99c58ad7641cb23d86a67266f1fdbe11b23f",
+    "scripts/export.py": "eadd7468e7368ba74109fff88fc31bae7999d0398b87b97304a8005c591a4a19",
+    "scripts/prepare.py": "33ddcbfe02ff42a3b0a14bf39aa4c206d615b65b5d49a824a73d50f25e9c45f9",
+    "scripts/replay_main_v1.py": "28c8450a32a7767830b2f2668d90a071634f1dc1330da00148d619813462cd8c",
+    "scripts/replay_pilot.py": "4c4d71810c15d8f0239cfbe6566cbdc12fa42aeae6d424083d0a48436281ef90",
+    "scripts/source_export.py": "ffdbacceead5917d02df2ff9dcb25f5036cbbebbdcc6f994aced5432cd7b66ee",
+    "scripts/study.py": "20a043a9bf1cedc85e7e1c3b93ae1d20e50eae52ccb9ce87dcac74e79d5af7b6",
+    "scripts/verify.py": "4645304857a4407ae7f7bd77a2323d481e4ed6745a1e3314b80dea865011c96f",
+    "src/propellant_management/__init__.py": "ecf40cfa0d85a2f53b3559366fc6fc4ade1b2cfe78bbc11a5d3a46795482fb79",
+    "src/propellant_management/__main__.py": "3572345e015dad8e9bb807a2017ef20a62d010a6ffa1178a7a9b3d6bdb10c4f4",
+    "src/propellant_management/contracts.py": "3fe93ffaa821be66aab5a181f569d6a80b44de8de0ed183719b44f43ef7bf6fb",
+    "src/propellant_management/model.py": "b5476c36498a9d7346661f0c04d4c7c3a7f30c65ab8dfa02c3b35161e37fe38d",
+    "src/propellant_management/observer.py": "20172d4901e1cef9c85ae7b709b312bb2b86cf17c985a42691060d48133b3380",
+    "src/propellant_management/slosh.py": "42721fdc5026c182075d80ff1e9570e7315e45fd2505256b1591c9af02fa1190"
+  },
+  "stage": "main-v2"
+}
