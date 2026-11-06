@@ -1,0 +1,24 @@
+{
+  "density_kg_m3": 997.0,
+  "evidence_class": "synthetic_fixture",
+  "exclusions": [
+    "boiling",
+    "cavitation",
+    "cryogenics",
+    "hydrogen",
+    "compressible or two-phase flow"
+  ],
+  "heat_capacity_J_kgK": 4180.0,
+  "phase": "single_liquid_incompressible",
+  "pressure_range_Pa_abs": [
+    90000.0,
+    130000.0
+  ],
+  "source": "Authored approximate constant-property proxy, not an audited water property correlation.",
+  "temperature_range_K": [
+    288.0,
+    303.0
+  ],
+  "uncertainty": "No fitted uncertainty distribution; model discrepancy unquantified.",
+  "version": "water-proxy-v1"
+}

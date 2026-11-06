@@ -1,0 +1,31 @@
+{
+  "domain": {
+    "acceleration_x_m_s2": [
+      -0.1,
+      0.1
+    ],
+    "angular_rate_rad_s": 0.0,
+    "fill_fraction": [
+      0.15,
+      0.85
+    ],
+    "height_m": [
+      0.2,
+      0.6
+    ],
+    "length_m": [
+      0.2,
+      1.0
+    ],
+    "max_eta_to_min_depth_freeboard": 0.15,
+    "max_inventory_fraction_change": 0.02,
+    "width_m": [
+      0.1,
+      0.6
+    ]
+  },
+  "evidence_class": "synthetic_fixture",
+  "geometry": "rigid level rectangular tank; width < length; one lateral mode",
+  "source": "First-mode frequency from NASA SP-106 section 2.2; forcing gain, damping and feed pickup coupling are authored assumptions.",
+  "version": "rectangular-v1"
+}
