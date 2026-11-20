@@ -1,5 +1,9 @@
 # propellant-management
 
+<!-- project-family:start -->
+> **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Aerospace
+<!-- project-family:end -->
+
 Last updated: 2026-11-06
 
 AE-08 v0.1.1: offline liquid storage/feed transient and readiness research.
