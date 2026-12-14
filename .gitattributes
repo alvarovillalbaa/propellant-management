@@ -1,2 +1,17 @@
 # Preserve byte-identical external snapshots, including Markdown hard breaks.
 docs/sources/*.md -whitespace
+# Historical CSV files have byte-bound CRLF digests.
+/docs/results/2026/11-18/closing-ramp-cases.csv -text
+/docs/results/2026/11-18/closing-ramp-segments.csv -text
+/docs/results/2026/11-18/guarded-feed-cases.csv -text
+/docs/results/2026/11-18/guarded-feed-segments.csv -text
+/docs/results/2026/11-18/hydraulic-area-tails.csv -text
+/docs/results/2026/11-18/interval-compliance-cases.csv -text
+/docs/results/2026/11-18/interval-compliance-intervals.csv -text
+/docs/results/2026/11-18/interval-compliance-witnesses.csv -text
+/docs/results/2026/11-20/gradient-pressure-cap-strata.csv -text
+/docs/results/2026/11-20/gradient-pressure-caps.csv -text
+/docs/results/2026/11-20/gradient-pressure-cases.csv -text
+/docs/results/2026/11-20/gradient-pressure-comparisons.csv -text
+/docs/results/2026/11-20/gradient-pressure-fields.csv -text
+/docs/results/2026/11-20/gradient-pressure-snapshots.csv -text
