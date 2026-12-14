@@ -1,0 +1,12 @@
+{
+  "schema_version": "closing-ramp-development/1.0.0",
+  "data_tier": "Authored T2 coefficient and response controls;no new source finite-closing matrix before freeze",
+  "controls_per_runtime": 17,
+  "python312": "17PASS",
+  "python311": "17PASS",
+  "new_source_response_outcomes_before_freeze": 0,
+  "source_inventory": "13exposed slots,26guard rows,8commands after admitted positive flow;all other commands never opened or are absent",
+  "implementation_review": "Before controls,added explicit canonical source-row hashes and complete source-command ordering admission. No scientific gate or input changed after a new source result.",
+  "held_out_or_physical_evidence": false,
+  "new_dependencies_or_environments": 0
+}

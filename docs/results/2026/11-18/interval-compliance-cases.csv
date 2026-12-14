@@ -1,0 +1,14 @@
+slot_id,policy,source_sampled_supply_status,conditional_supply_status,continuous_consumer_status,continuous_domain_status,held_tape_delivery_status,source_tape_complete,audited_intervals,held_tape_unmet_mass_kg_exact
+nominal,always,feasible,PASS,PASS,PASS,PASS,True,1,0
+warm-consumer,always,infeasible,FAIL,FAIL,PASS,PASS,True,1,0
+last-temperature-crossing,always,infeasible,FAIL,FAIL,PASS,PASS,True,1,0
+insufficient-pressure,always,infeasible,FAIL,FAIL,PASS,FAIL,True,1,7/20000
+outside-fluid-domain,always,indeterminate,INDETERMINATE,INDETERMINATE,INDETERMINATE,INDETERMINATE,False,0,0
+last-inventory-domain-exit,always,indeterminate,INDETERMINATE,PASS,FAIL,PASS,True,6,0
+zero-delivery-comparator,never,infeasible,FAIL,PASS,PASS,FAIL,True,1,7/20000
+pressure-interior,always,feasible,FAIL,FAIL,PASS,PASS,True,6,0
+pressure-relaxed,always,feasible,PASS,PASS,PASS,PASS,True,6,0
+wetting-interior,always,feasible,FAIL,FAIL,PASS,PASS,True,6,0
+wetting-relaxed,always,feasible,PASS,PASS,PASS,PASS,True,6,0
+linear_slosh-interior,always,feasible,INDETERMINATE,PASS,FAIL,PASS,True,12,0
+linear_slosh-relaxed,always,feasible,PASS,PASS,PASS,PASS,True,12,0

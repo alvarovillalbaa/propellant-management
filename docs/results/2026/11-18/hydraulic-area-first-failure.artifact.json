@@ -1,0 +1,40 @@
+{
+  "artifact_id": "ae08-hydraulic-area-first-failure",
+  "artifact_type": "RetainedNumericalFailure",
+  "evidence_class": "derived",
+  "limitations": [
+    "Same exposed authored T2 cases and commands; no new physical measurement or holdout.",
+    "Constant-density quasi-steady quadratic circuit with inferred open-valve K and imposed generic consumer backpressure; no physical valve identification.",
+    "Twelve closures are horizon-truncated; sampled domain and positive-flow wetting violations remain. No continuous compliance or full-horizon readiness.",
+    "First version retains two failed primary enthalpy-refinement checks; corrected numerical resolution changes no physical equations or thresholds.",
+    "Shared model and binary64 library limit numerical independence. FND checks structure and local integrity, not physical truth or source authenticity.",
+    "No operating authority, installation, new current-source export, publication or recovered-data merge."
+  ],
+  "payload_path": "successors/hydraulic-area-v1/results/study.json",
+  "payload_schema": "ae08/hydraulic-area-study/1.0.0",
+  "payload_sha256": "b229fb712c2893514e9d8b6bfb99806578b50c1348e29dcd734ddfb6d86bf5fd",
+  "producer_version": "1.0.0",
+  "project_id": "AE-08",
+  "provenance": {
+    "created_at": "2026-11-18T16:48:50.554124+00:00",
+    "parent_artifact_ids": [
+      "ae08-closing-ramp-v1-study"
+    ],
+    "producer_revision": "sha256:bd562bc905fc16ab9d208686bdea83f4d374308ce96e80903d7ee85556307973",
+    "source_refs": [
+      "urn:sha256:2320097894421700bf6d2cb7f5c06a6631a118a6ac1a630d3bfa8470da59af54",
+      "https://github.com/nasa/gunns/wiki/Standard_Flow_Equation"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "energy": "J",
+    "flow": "kg/s",
+    "length": "m",
+    "mass": "kg",
+    "pressure": "Pa",
+    "resistance": "Pa s2/kg2",
+    "temperature": "K",
+    "time": "s"
+  }
+}

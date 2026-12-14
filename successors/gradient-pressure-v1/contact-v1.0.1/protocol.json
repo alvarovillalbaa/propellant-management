@@ -1,0 +1,9 @@
+{
+  "version":"ae08/gradient-pressure/contact/1.0.1",
+  "parent_study_sha256":"474a62edcd57b9b89162837899bfd7e4e8dadb84a918c912c030a2d5260fa15b",
+  "parent_audit_sha256":"f3b86aa1f41fe903b1b2a5f73a3b598c4c9b2ff483e61152d65c3c14555e0987",
+  "question":"Which inherited all-time lower and upper pressure bounds touch exactly?",
+  "rule":"For each of all85parent cases,retain step upper-unavailable status. For finite ramps with selected root degree d and radicand R,if L^d=R then L=postclosure pressure supremum. Otherwise retain L<=sup<=R^(1/d) without claiming nonidentifiability.",
+  "exposure":"All parent outputs exposed. Uniform gamma2lower=upper=1was noticed during presentation review. This is a transparent post-capture correction of conservative peak-identification metadata,not independent confirmation or a change to any pressure bound.",
+  "limits":{"new_measurements":0,"physical_validation":false,"preclosure_peak_identified":false,"operating_authority":"none"}
+}

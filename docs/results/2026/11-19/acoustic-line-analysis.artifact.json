@@ -1,0 +1,32 @@
+{
+  "artifact_id": "AE-08:acoustic-line:1.0.0:analysis",
+  "artifact_type": "AcousticLineAnalysis",
+  "evidence_class": "derived",
+  "limitations": [
+    "Ideal lossless linear uniform line with prescribed mass-flow closure and fixed reservoir perturbation pressure;authored dimensionless fixtures,not physical observations.",
+    "Exact rational fields,energy and characteristic meshes verify the stated model only;no coupled old area-closing valve or tank-pressure correction.",
+    "Gauge perturbations are not absolute pressure,cavitation,component ratings or consumer compliance. No geometry,wave-speed,thermal or hardware calibration.",
+    "No new empirical holdout,operating authority or robust valve-control recommendation. Exact cancellations depend on ideal wave timing.",
+    "FND checks metadata and raw integrity,not physics or source authenticity. Source export and fresh installation remain separate storage-gated checks."
+  ],
+  "payload_path": "docs/results/2026/11-19/acoustic-line-analysis.json",
+  "payload_schema": "ae08/acoustic-line-analysis/1.0.0",
+  "payload_sha256": "de3a684f2928989bfbe13c24739d0f678ea64847524a2fb01367759152f7855e",
+  "producer_version": "ae08/acoustic-line/1.0.0",
+  "project_id": "AE-08",
+  "provenance": {
+    "created_at": "2026-11-18T23:34:06.767312+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "sha256:df35b0fb772f9846bdba83dcf399f9cb5b7cad4feeb9cbd18a77b71e5d462ceb",
+    "source_refs": [
+      "urn:sha256:6989167e376ac940424d6ac3e76916245dbdb0b89bb309b2fe2ec09bf18e441b"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "energy_fraction": "1",
+    "normalized_flow": "1",
+    "normalized_pressure": "1",
+    "normalized_time": "1"
+  }
+}

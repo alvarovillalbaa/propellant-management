@@ -1,0 +1,21 @@
+{
+  "version": "ae08/hydraulic-area-source-audit/1.0.0",
+  "accessed_on": "2026-11-18",
+  "method_context": [
+    {
+      "url": "https://github.com/nasa/gunns/wiki/Standard_Flow_Equation",
+      "read": "Incompressible Bernoulli relation, tuning and pipe-flow limitations in official NASA GUNNS wiki.",
+      "used": "Mathematical context for an authored square-root pressure/area law and its laminar limitation.",
+      "not_used": "Compressible and momentum derivations, implementation code, experimental calibration or figure digitization."
+    },
+    {
+      "url": "https://doc.modelica.org/Modelica%204.0.0/Resources/helpWSM/Modelica/Modelica.Fluid.Valves.ValveIncompressible.html",
+      "read": "Official Modelica incompressible valve description, nominal operating point and reverse-flow choices.",
+      "used": "Context only; no Modelica package or standards compliance claim."
+    }
+  ],
+  "physical_data_acquired": false,
+  "code_or_source_payload_copied": false,
+  "remote_raw_byte_authentication": false,
+  "original_source": "Existing hash-bound authored AE-08 water-proxy cases and frozen source ledgers."
+}

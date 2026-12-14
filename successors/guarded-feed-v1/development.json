@@ -1,0 +1,20 @@
+{
+  "version": "ae08/guarded-feed/1.0.0",
+  "stage": "preseal development only",
+  "T2_controls": 25,
+  "runtimes": ["Python 3.12.14", "Python 3.11.16"],
+  "observed_unit_outcomes": "An initial 22-control run passed on 3.12. Three additional nonregistered partial-prefix/resolution/switched-temperature controls then passed in the 25-control suite on both runtimes.",
+  "unit_failures_observed": 0,
+  "registered_study_evaluated_before_seal": false,
+  "preseal_implementation_changes": [
+    "Separated proof-authorized outflow from rejected hypothetical continuation.",
+    "Made permanent closure and zero-flow domain halting explicit; retained the full scheduled mass ledger.",
+    "Required pinned parent validation and always/never policy admission before any trajectory.",
+    "Added rational accounting and independent switched-tape RK4 controls."
+  ],
+  "no_postseal_tolerance_changes_permitted": true,
+  "source_export_and_fresh_install": "not executed; Storage Guard fails",
+  "new_measurements": 0,
+  "independent_holdout": false,
+  "physical_validation": false
+}

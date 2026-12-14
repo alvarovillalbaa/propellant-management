@@ -1,0 +1,19 @@
+{
+  "parent": "../series-resonance-v1/results/study.json",
+  "primary_source_DOI": "10.3390/app14167173",
+  "source_quantities": "Eight already exposed nominal two-section transit and impedance-ratio cards. Method1 is source-conditional;method2 reuses period calibration. Both derive from the same four water-pipe runs.",
+  "normal_order_is_reused_parameter_geometry_not_observed_waveform": true,
+  "reversed_order_and_closures_are_authored": true,
+  "new_downloads_or_measurements": 0,
+  "original_source_capture": "Parent normalized web text and explicit appended-LF correction reused in place;no original publisher-body digest. Source assessor remains one;independent review pending.",
+  "theoretical_sources": [
+    {"url": "https://www.mdpi.com/2076-3417/14/16/7173", "use": "Existing primary model/source context;not a new pressure-trace validation set."},
+    {"url": "https://ascelibrary.org/doi/abs/10.1061/TPEJAN.0000170", "use": "Primary indexed abstract on junction reflection/transmission and physical junction-motion limits,not full article inspection."},
+    {"url": "https://www.hdynamics.ch/Profile/Publications/pdf/EPFL_TH3751.pdf", "use": "Primary indexed Section3.3 excerpt on pressure/flow reflection and superposition,not full thesis inspection."}
+  ],
+  "source_specific_valve_waveforms_pressure_time_series_or_sensor_calibration_acquired": false,
+  "dimensional_pressure_or_fuel_property_claimed": false,
+  "native_model_or_consumer_admission": false,
+  "physical_validation": false,
+  "source_redistribution": "No new source copies or dataset reissue;retain parent attribution and rights limitations. Derived private analysis only;no publication authorized."
+}

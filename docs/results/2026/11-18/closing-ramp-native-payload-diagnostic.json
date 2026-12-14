@@ -1,0 +1,18 @@
+{
+  "checks": [
+    {
+      "compressed_bytes_equal": false,
+      "computed_raw_sha256": "b0a9a155be0c7565893f0e8fc8f177df34a526e5e95c26f96701296155cba6d1",
+      "current_default_compressed_bytes": 24813988,
+      "path": "results/main-v2/ledger.json.gz",
+      "raw_payload_equal": true,
+      "stored_bytes": 24813988,
+      "stored_raw_sha256": "b0a9a155be0c7565893f0e8fc8f177df34a526e5e95c26f96701296155cba6d1"
+    }
+  ],
+  "native_byte_replay_promoted_to_pass": false,
+  "native_compressed_byte_replay_failure_retained": "closing-ramp-native-checks.json",
+  "runtime": "3.12.14 (main, Aug 12 2026, 13:57:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "source_or_threshold_changed": false,
+  "status": "PASS_DECOMPRESSED_PAYLOAD_ONLY"
+}

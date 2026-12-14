@@ -1,0 +1,17 @@
+{
+  "postseal_deviations": [],
+  "preseal_changes": [
+    "Removed an invalid provisional factors assignment during read-through; no registered execution preceded it.",
+    "Set the authored linear-domain fixture pickup to 0.005 m so its designed boundary comparison addresses slosh-domain validity rather than a pre-existing dry pickup. No registered execution preceded the correction."
+  ],
+  "prior_failures_preserved": [
+    "Original pilot coarse numerical failure",
+    "Superseded main-v1 twelve convergence failures",
+    "Main-v2 observer-benefit hypothesis not met",
+    "Original consumer-compliance-v2 first outcomes and source-export/encoding artifacts"
+  ],
+  "registered_cases_executed": 0,
+  "scientific_interpretation": "Numerical defect fixtures are authored and exploratory; none are new confirmation of an old hypothesis.",
+  "stage": "before_first_seal",
+  "version": "ae08/interval-compliance/1.0.0"
+}

@@ -1,0 +1,37 @@
+{
+  "harness_sha256": "5186827360dd89399998753d94d5312b2eac7c7818b51d6b52b3f93691a79537",
+  "legacy_source_or_result_changed": false,
+  "physical_validation": false,
+  "pilot_archive_sha256": "e8ec38ae1a69119b52049d3fa0dc2e817eba804869a37182ffdb195b61819c27",
+  "python_version": "3.12.14",
+  "rows": [
+    {
+      "decoded_json_byte_equality": true,
+      "decoded_json_sha256": "b0a9a155be0c7565893f0e8fc8f177df34a526e5e95c26f96701296155cba6d1",
+      "deliberate_probes": 5,
+      "gzip_byte_equality": false,
+      "gzip_bytes_equal_except_header_os": true,
+      "regenerated_gzip_sha256": "daaa0d9f138c895418f4d986ce1902e3511c70d221d950347874600eb03d318e",
+      "regenerated_header_os": 19,
+      "scheduled_runs": 1296,
+      "stage": "main-v2",
+      "stored_gzip_sha256": "67d81e286085dc32528811bbf8ba2b4f8879758fd59825efa8bb68887c36f705",
+      "stored_header_os": 255
+    },
+    {
+      "decoded_json_byte_equality": true,
+      "decoded_json_sha256": "ba9b95ac2c4b73c72bdbabe6eb8c862ef974763bf984ad138da34a20880c3e13",
+      "deliberate_probes": 5,
+      "gzip_byte_equality": false,
+      "gzip_bytes_equal_except_header_os": true,
+      "regenerated_gzip_sha256": "b6e3157d273a5754fbfab09110d0da2ba3e5c14b4d3a43846ec92e0c40ef5a16",
+      "regenerated_header_os": 19,
+      "scheduled_runs": 36,
+      "stage": "pilot",
+      "stored_gzip_sha256": "6a045db8ff4cc5324c1006ea0f39874d402482dc6d20cb8f172540d775d02c85",
+      "stored_header_os": 255
+    }
+  ],
+  "scope": "Exact decoded serialized scientific records; gzip byte identity remains interpreter-specific",
+  "temporary_resources_removed": true
+}

@@ -1,0 +1,37 @@
+{
+  "artifact_id": "AE-08:series-transient:1.0.0:freeze",
+  "artifact_type": "FiniteTwoSectionAcousticTransient",
+  "evidence_class": "derived",
+  "limitations": [
+    "Local theory/source/code/control freeze before first complete transient matrix;all parent source quantities and outcomes exposed. No external preregistration or untouched holdout.",
+    "closing_time+4total_transits,finite only. A nonuniform line is not assumed to have period4T or to attain its all-time maximum in this window.",
+    "Lossless linear acoustics about steady common volumetric flow Q0,zero initial pressure perturbation. Reservoir pressure perturbation0;valve flow Q0*(1-g(t)) with prescribed step/ramp closure. This is not prescribed area or a physical valve law.",
+    "Total transit T=1 and sum(Zi*ti)=1. Pressure scale is Jv*Q0/T where Jv=sum(Zi*ti) is volumetric-flow inertance including common density. No dimensional surge or fluid density is inferred. Uniform comparator has Z=1,T=1;initial base-flow kinetic energy Jv*Q0^2/2 also matches.",
+    "Eight exposed parent parameter cards from four published water-pipe runs are reused in place;four cards reuse source period calibration. No new dataset,independent specimen,raw pressure trace or empirical holdout.",
+    "Reversed ordering and all closure waveforms are authored mathematical contrasts,not measured configurations or valve laws. Source transcription,metrology and physical parameter authentication remain open.",
+    "Complete affine-cell extrema and independent event scattering check only the ideal finite-horizon linear model. Local scattering flux identity is not a full spatial energy integration or formal proof checker.",
+    "No all-time pressure bound,dimensional surge,friction/cavitation/wall/phase dynamics,physical validation,native valve/tank/consumer admission,hardware procedure or operating authority."
+  ],
+  "payload_path": "successors/series-transient-v1/freeze.json",
+  "payload_schema": "ae08/series-transient/freeze/1.0.0",
+  "payload_sha256": "ea1803b74972e1627b757fc98260ba97f1c102b22499254b721da8ede74ecf30",
+  "producer_version": "sha256:ea1803b74972e1627b757fc98260ba97f1c102b22499254b721da8ede74ecf30",
+  "project_id": "AE-08",
+  "provenance": {
+    "created_at": "2026-11-19T16:04:36.460309+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "sha256:ea1803b74972e1627b757fc98260ba97f1c102b22499254b721da8ede74ecf30",
+    "source_refs": [
+      "urn:sha256:ea1803b74972e1627b757fc98260ba97f1c102b22499254b721da8ede74ecf30",
+      "https://doi.org/10.3390/app14167173"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "impedance_over_inertance_per_transit": "1",
+    "normalized_inertance": "1",
+    "peak_ratio": "1",
+    "pressure_over_inertance_flow_per_transit": "1",
+    "time_over_total_transit": "1"
+  }
+}

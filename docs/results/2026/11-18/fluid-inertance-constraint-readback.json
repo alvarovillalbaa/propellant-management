@@ -1,0 +1,103 @@
+{
+  "audit_sha256": "4521b9b27edd3d84cb5fea0bc6c23d135b08ee751d307fbc06153b7e255e96f8",
+  "by_ratio": [
+    {
+      "inertia_time_over_closing_time_exact": "1/100",
+      "negative_stored_supply_temperature_margin": 8,
+      "negative_stored_wetting_margin": 7,
+      "rows": 32,
+      "sampled_proxy_domain_exits": 8
+    },
+    {
+      "inertia_time_over_closing_time_exact": "1/10",
+      "negative_stored_supply_temperature_margin": 8,
+      "negative_stored_wetting_margin": 7,
+      "rows": 32,
+      "sampled_proxy_domain_exits": 8
+    },
+    {
+      "inertia_time_over_closing_time_exact": "1",
+      "negative_stored_supply_temperature_margin": 8,
+      "negative_stored_wetting_margin": 7,
+      "rows": 32,
+      "sampled_proxy_domain_exits": 14
+    },
+    {
+      "inertia_time_over_closing_time_exact": "10",
+      "negative_stored_supply_temperature_margin": 8,
+      "negative_stored_wetting_margin": 7,
+      "rows": 32,
+      "sampled_proxy_domain_exits": 20
+    }
+  ],
+  "largest_conditional_inlet_pressure_row": {
+    "closing_duration_s_exact": "1/50",
+    "closure_complete_within_known_horizon": true,
+    "conditional_limit_above_proxy_pressure_card": true,
+    "conditional_valve_drop_over_terminal_head": 3616044.564826942,
+    "conditional_valve_inlet_left_limit_Pa_abs": 108626872.77718617,
+    "guard_depth": 12,
+    "historical_supply_status": "FAIL",
+    "inertia_time_over_closing_time_exact": "10",
+    "inertial_cutoff_minus_quasi_kg": 1.0592316383125735e-07,
+    "inertial_cutoff_outflow_kg": 1.9999115287261064e-05,
+    "inertial_cutoff_over_quasi": 1.0053245936184623,
+    "initial_column_kinetic_J": 3.009110265688917e-06,
+    "maximum_sampled_valve_inlet_Pa_abs": 108626871.78285523,
+    "mode": "INERTIAL_COLUMN_TAIL",
+    "numerical_status": "PASS",
+    "remaining_outflow_upper_kg_exact": "201324763294908661906660683903875890194856770476137214263518857989242668529160864157367829338773641483984146010129958455845365971709181561589525790878560814615004484308571102816728984252466312515852888032591078056629080555861985679107090564913867870527987447167189221962136306703287088522781102694856874896452365039032237791268633265436912904602743956683497117410297505557537078857421875/347014754292716896493319075999675684103717775323858959092618379459068759478373865860016184199418257848381735839450778577704828901417929092517990399383018926621487114849791378827962142691169264620976056044440976245467460194885917581778920056726653167394516998112821856001378628082041764419505811677447804052011604352628081753681714178320203059316295090752575557292414722001171578339162507763905074746777546317103104",
+    "retained_quasi_outflow_kg": 1.9893192123429806e-05,
+    "sampled_proxy_domain_exit": true,
+    "slot_id": "pressure-interior",
+    "unresolved_acoustic_applicability": true
+  },
+  "largest_mass_ratio_row": {
+    "closing_duration_s_exact": "1/1000",
+    "closure_complete_within_known_horizon": true,
+    "conditional_limit_above_proxy_pressure_card": false,
+    "conditional_valve_drop_over_terminal_head": 102.17885882620817,
+    "conditional_valve_inlet_left_limit_Pa_abs": 123362.49563826963,
+    "guard_depth": 8,
+    "historical_supply_status": "INDETERMINATE",
+    "inertia_time_over_closing_time_exact": "10",
+    "inertial_cutoff_minus_quasi_kg": 7.190810044403113e-06,
+    "inertial_cutoff_outflow_kg": 1.7195367994918884e-05,
+    "inertial_cutoff_over_quasi": 1.7187534001971974,
+    "initial_column_kinetic_J": 2.1756014454692193e-05,
+    "maximum_sampled_valve_inlet_Pa_abs": 123362.495638254,
+    "mode": "INERTIAL_COLUMN_TAIL",
+    "numerical_status": "PASS",
+    "remaining_outflow_upper_kg_exact": "1633007835325951113732756906285286588819527210438795308933283596765368598042247512752961828322908411644820708745520384530829319358884763495427096883719121467319998350428326629825698012625743568804477867741205002298934371567887438155788568749051663126262543145393241285225370987328936909745500001910455037374593800357274127729053998543292955813723867086739716114607290364801883697509765625/100638012612506332763609193673924616428166314555679395142906829940427210265618124181519361334070149939057932415239471127307609093365220588443134169278738514061207421801105679321929411318891524673007076102125883805044002227640120714536498950696597568038873048433160607207416766340450317719333136690469736599727765398211646085115582004224374095208309002262295334167717565357526213739294410484622100406817822256079082356736",
+    "retained_quasi_outflow_kg": 1.000455795051577e-05,
+    "sampled_proxy_domain_exit": true,
+    "slot_id": "last-inventory-domain-exit",
+    "unresolved_acoustic_applicability": true
+  },
+  "largest_small_inertia_valve_head_amplification_row": {
+    "closing_duration_s_exact": "1/200",
+    "closure_complete_within_known_horizon": true,
+    "conditional_limit_above_proxy_pressure_card": false,
+    "conditional_valve_drop_over_terminal_head": 5.434706539110067,
+    "conditional_valve_inlet_left_limit_Pa_abs": 102114.66551660212,
+    "guard_depth": 12,
+    "historical_supply_status": "FAIL",
+    "inertia_time_over_closing_time_exact": "1/100",
+    "inertial_cutoff_minus_quasi_kg": 7.861255226851641e-09,
+    "inertial_cutoff_outflow_kg": 4.981197100217714e-06,
+    "inertial_cutoff_over_quasi": 1.0015806805475986,
+    "initial_column_kinetic_J": 7.522775664222292e-10,
+    "maximum_sampled_valve_inlet_Pa_abs": 102114.66551660206,
+    "mode": "INERTIAL_COLUMN_TAIL",
+    "numerical_status": "PASS",
+    "remaining_outflow_upper_kg_exact": "61690341427284599444039747544201379847480911459511147879164195462485645120726301493246534341604281716612918403929929439824702324689884872721095483719121262623874370348171883119781865728241696351414351395483817104886288357947460492942054600372907603097273724469638428457930709704475251758195967588228736579014434985014181883901086587284666336132576969220053797471337020397186279296875/347014754292716896493319075999675684103717775323858959092618379459068759478373865860016184199418257848381735839450778577704828901417929092517990399383018926621487114849791378827962142691169264620976056044440976245467460194885917581778920056726653167394516998112821856001378628082041764419505811677447804052011604352628081753681714178320203059316295090752575557292414722001171578339162507763905074746777546317103104",
+    "retained_quasi_outflow_kg": 4.973335844990862e-06,
+    "sampled_proxy_domain_exit": false,
+    "slot_id": "pressure-interior",
+    "unresolved_acoustic_applicability": true
+  },
+  "scope": "Raw signs of stored checkpoint margins only, not continuous constraints, numerical sign enclosure, real consumer temperature or physical readiness. Tank/supply temperature excludes unmodeled line/valve heating.",
+  "status": "PASS_READBACK",
+  "study_sha256": "26818ec821bf1aeae9be36b76bb420f0bf18106343b772f9161de4b790656076",
+  "version": "ae08/fluid-inertance-constraint-readback/1.0.0"
+}

@@ -1,0 +1,13 @@
+{
+  "CSV_cells_matched": 2161,
+  "CSV_rows": 151,
+  "accepted_cover_cells": 377,
+  "exact_rational_predicates": 3903,
+  "fine_outcomes": {
+    "FAIL": 7,
+    "INDETERMINATE": 2,
+    "PASS": 4
+  },
+  "first_crossing_time_or_physical_delivery_proven": false,
+  "status": "PASS"
+}

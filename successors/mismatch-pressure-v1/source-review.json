@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-21",
+  "primary_context": {"url":"https://arxiv.org/html/1303.0957v1#S2.SS3","authors":"Alexei A. Ilyin and Sergey V. Zelik","title":"Green's function asymptotics and sharp point-wise interpolation inequalities","inspected":"arXiv abstract and HTML section2.3,including Lemma2.1 and evaluation identity2.18","use":"General evaluation-kernel context only. Two-section spatial maximum and mismatch transfer are locally derived;no physical inputs or empirical validation imported."},
+  "accepted_owner_sources": ["successors/wave-mismatch-v1/reference.md","successors/wave-mismatch-v1/results/study.json","successors/wave-mismatch-v1/results/audit.json","successors/gradient-pressure-v1/reference.md","successors/green-pressure-v1/reference.md","successors/green-pressure-v1/clarification-v1.0.1/README.md"],
+  "reuse": "All850frozen mismatch closure fields,complete source point/paired cohort and old continuous energy results reused. Complete H1partitions/invariants are newly reopened;old causal wave solvers and source proofs are not globally regenerated.",
+  "new_arithmetic": "Primary hyperbolic-series algebraic spatial maxima and coefficient-product integrals versus independent reduced-exp/reservoir-flux maxima and quadratic-interpolation Boole/Simpson integrals. Fraction arithmetic,record IO,written model and invariants are shared.",
+  "new_empirical_source_body_or_measurement": false,
+  "physical_source_authentication_or_metrology_established": false,
+  "earlier_failures_preserved": true,
+  "pre_freeze_control_correction": "Two analytic-reference controls initially called float on a rational string. Original controls and reproduced failure are preserved outside this freeze;only conversion through Fraction changed,with no tolerance or scientific-arithmetic change."
+}

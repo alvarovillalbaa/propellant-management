@@ -1,0 +1,12 @@
+{
+  "head_over_impedance_flow_exact": ["1/4", "1", "4", "16"],
+  "closure_over_transit_exact": ["0", "1", "2", "4", "8"],
+  "cells_per_transit": [8, 16, 32],
+  "fixed_point_fraction_bits": 40,
+  "postclosure_transits": 4,
+  "positive_residual_tail_max_halvings": 24,
+  "initial_pressure_perturbation_exact": "0",
+  "initial_normalized_mass_flow_exact": "1",
+  "initial_backward_characteristic_exact": "-1",
+  "origin": "Authored dimensionless boundary alternatives,no measured pipe,valve or baseline pressure. Linear effective-area ramp is newly declared;it is not inferred from actuator angle or an old forcing tape."
+}

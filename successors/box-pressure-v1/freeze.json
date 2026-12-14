@@ -1,0 +1,18 @@
+{
+  "before_first_complete_new_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "9066f67869bffbe545fe8f0733a70b1b464197a9088ddc3761f31981e4a5c2d0",
+    "kernel.py": "1dadcb1cd7efd50f383e7661d83d1bfd2c1a9582e9565de52adc7d7edaf4c80a",
+    "protocol.json": "ab0d3d3f6f705a339b0ce2a0b32af7ba269dc727e50172b0e2b7702483cb2ae2",
+    "record.py": "fb7ff032ca142af49a89616dde985171c51adfb313b68c894ea4c8d0b2e2cff8",
+    "reference.md": "1317a3abba1406055fc6fe6ba5c97f2f3a8186eaede6ee8baf0bae4423138b44",
+    "source-binding.json": "4d8fb971fc1cc2cbe57091cbed58de5e5591e66266ee968e96fa9656f2e9d47a",
+    "source-review.md": "1047eed80b7c78989a284f88e6def03ec1b409946cf45f563bfd0a1ce61ee03d",
+    "study.py": "8901de62b95acdc5e6fb9c67970267a5414b7ca33192b38a21b476969fb9f4dd",
+    "tests/unit/test_box_pressure.py": "fbc0ba1fd9313d7bbbc2ea94e921fa4be075d48c51318678ab0b69e1d24a9d90"
+  },
+  "recorded_at": "2026-11-21T16:14:57.894199+00:00",
+  "source_outcomes_and_authored_controls_exposed": true,
+  "version": "ae08/box-pressure/1.0.0"
+}

@@ -1,0 +1,5 @@
+a2_from_printed_passage_m_s,a2_printed_m_s,a2_printed_reduction_difference_m_s,flow_L_h_source,head_m_wc_source,method2_reported_difference_percent_token,no_rounding_or_metrology_reconstruction_claimed,passage_dt_ms_source,resultant_speed_from_printed_period_m_s,resultant_speed_printed_m_s,run_id
+587840/481,1222,58/481,113.7,26.4,0.07%,True,24.05,54100/39,1387,1
+2939200/2377,1236,1228/2377,240.8,51.6,−0.15%,True,23.77,432800/309,1400,2
+2939200/2367,1242,-614/2367,361.1,83.3,0.18%,True,23.67,865600/613,1411,3
+2939200/2349,1251,601/2349,530.1,119.0,0.19%,True,23.49,4328000/3043,1422,4

@@ -1,0 +1,20 @@
+{
+  "version": "ae08/series-resonance/1.0.0",
+  "question": "Does replacing two source-described unequal-diameter water pipes by a uniform line preserving travel time preserve the first closed-valve/reservoir eigenperiod?",
+  "registration": "Local source/code/theory/input/control freeze before first complete eight-card analysis. Published tables and earlier ideal-line outcomes were exposed. No untouched empirical holdout or external preregistration.",
+  "published_runs":4,
+  "source_numeric_table_cells":72,
+  "section_cards":8,
+  "omega_bracket_width_rad_s":"1/10000000000",
+  "maximum_bisections":48,
+  "root": "D(w)=cos(w*t1)cos(w*t2)-r*sin(w*t1)sin(w*t2),r=(a1*D2^2)/(a2*D1^2),ti=Li/ai. The unique first root lies before the first tangent pole. Registered bracket0..(3/2)/max(ti)must have strict positive/negative signs;otherwise retain a phase failure without inventing another branch.",
+  "primary": "Exact rational degree47 sine/degree46 cosine sums with next-term absolute remainders on0<=x<=1.5,dyadic outward intervals and sign bisection. Machin pi bounds convert angular frequency to Hz and seconds. Uniform comparator period4*(t1+t2)is exact.",
+  "audit": "No primary kernel/study/source-extractor import. Independently parse the captured source lines and SI geometry. Use sum/difference cosine characteristic,degree64 cosine with degree66 remainder and another pi identity;rebuild all query signs/brackets,conversions,summaries and reported-token diagnostics.",
+  "calibration_boundary": "Four method1 cards are same-experiment source-conditional comparisons sharing the source constitutive ratio;four method2 cards are explicit period-calibration reuse. No independent specimen,physical uncertainty,raw wave validation or new parameter fitting is claimed. Printed residuals are descriptive and have no authored physical acceptance threshold.",
+  "source_boundary": "Only normalized web text was captured. Direct HTTP body acquisition failed DNS;the original error and first export receipt remain. An explicit1.0.1capture correction records one appended LF per export. No original publisher-body hash or independent transcription review is claimed.",
+  "maximum_report_bytes":4194304,
+  "phase_wall_seconds":180,
+  "new_measurements":0,
+  "physical_validation":false,
+  "operating_authority":"none"
+}

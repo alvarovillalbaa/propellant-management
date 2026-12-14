@@ -1,0 +1,36 @@
+{
+  "rows": [
+    {
+      "exact_margin_box": [
+        "-0.00070911195654230552088041417596290255395872704942668892721132474710149523",
+        "-0.00070911195654230552088041417596290255395872704942668892721132474710149522"
+      ],
+      "exact_time_s": "743/1280",
+      "rounding_is_outward_enclosure": false,
+      "row": "| Pressure | feasible | PASS | 0.58046875 | -0.00070911196 Pa | FAIL |",
+      "slot_id": "pressure-interior"
+    },
+    {
+      "exact_margin_box": [
+        "-7.252687741501701848371811359423853936613949770228521187463771982142275868E-8",
+        "-7.252687741501701848371811359423853936613949770228521187463771982142275863E-8"
+      ],
+      "exact_time_s": "743/1280",
+      "rounding_is_outward_enclosure": false,
+      "row": "| Wetting | feasible | PASS | 0.58046875 | -7.2526877e-08 m | FAIL |",
+      "slot_id": "wetting-interior"
+    },
+    {
+      "exact_margin_box": [
+        "-5.00327520881309680563611467454673805987580332247200735196539260177978436126E-8",
+        "-5.00327520881309680563611467454673805987580332247200735196539260177978435058E-8"
+      ],
+      "exact_time_s": "1413/1280",
+      "rounding_is_outward_enclosure": false,
+      "row": "| Linear slosh domain | feasible | PASS | 1.10390625 | -5.0032752e-08 m | INDETERMINATE |",
+      "slot_id": "linear_slosh-interior"
+    }
+  ],
+  "scope": "Approximate displayed witness margins are nearest decimal presentations,not outward bounds. Exact signed boxes remain canonical.",
+  "status": "PASS"
+}

@@ -1,0 +1,29 @@
+{
+  "version":"ae08/frictional-closure/1.0.0",
+  "question":"What closure-state and all-future pressure bounds follow when the same common linear friction acts during the entire prescribed nonreopening command and its postclosure tail?",
+  "registration":"Before the first complete new matrix. All850old fields,commands,matched-state bounds and source outcomes exposed. Exploratory source reuse,not independent confirmation,external preregistration or a novelty claim.",
+  "cohort":{"source_fields":850,"fixed_commands":34,"state_rate_roles":3400,"pressure_cap_roles":13600,"lossless_cap_parities":3400},
+  "friction_cards":[
+    {"id":"lossless","kappa_interval":["0","0"]},
+    {"id":"rate_0p01_to_0p1","kappa_interval":["1/100","1/10"]},
+    {"id":"rate_0p1_to_1","kappa_interval":["1/10","1"]},
+    {"id":"rate_1_to_10","kappa_interval":["1","10"]}
+  ],
+  "pressure_caps":["0","1/1000","1/100","1/10"],
+  "model":"Retain every fixed nominal closing flow b(t),b(0)=1,b(T)=0,k=-b'>=0,unit density mass,and every old actual two-section geometry normalized to J=1. Begin at p=0,Q=1 at command start. Apply one common constant kappa during and after closing. This precommand field is a declared non-equilibrium initial condition when kappa>0,not an identified frictional steady flow. No old lossless closure field is stipulated as the new closure state.",
+  "boundary_lifting":"With v=(p0,Q1),||v||=1 and flow projection Bv=v,write x_k=b*v+y_k. The homogeneous-boundary generator is A_k=A_0-kappa*B and y_k'=A_k*y_k+(k-kappa*b)*v,y_k(0)=0. Thus actual closed state x_k(T)=integral S_k(T-s)*(k(s)-kappa*b(s))*v ds. Semigroup contraction and bounded perturbation give ||S_k-S_0||<=kappa*t.",
+  "state_bounds":"Lossless nonreopening closure has ||x_0(s)||<=b(s)+integral_0^s k=1. Therefore ||x_k(T)-x_0(T)||<=kappa*T. Also ||x_k(T)||<=1+kappa*I,I=integral b=integral t*k. Combine the reference norm interval with these two uppers and the reverse-triangle lower. This bounds the actual closure state without a new waveform solve.",
+  "graph_bounds":"For f_k=k-kappa*b extended by zero outside[0,T],piecewise-polynomial integration by parts puts x_k(T) in D(A_k) and ||A_k*x_k(T)||<=V(kappa)=TV(f_k). A separate comparison gives ||A_k*x_k(T)-A_0*x_0(T)||<=kappa*(W+2),W=T*|k(0+)|+integral_(0,T)(T-s)|Dk|. TV(f_k) is convex in kappa,so its uniform maximum on each card is at an endpoint. Take the minimum of the two independently uniform graph uppers,not the maximum of a pointwise minimum. Lower bounds use the high rate and reverse triangle.",
+  "pressure_tail":"Use actual closure energy upper Ebar and generator-energy upper Gbar. The accepted postclosure theorem gives rho=min_endpoints2*kappa/[3*(2+kappa^2*D)] and sup_x|p(T+t)|^2<=12*J*(Gbar+kappa_max^2*Ebar)*exp(-rho*t). For positive cap choose the least n>=0with B*2^-n<cap^2;all real t>=n/rho pass. No sharp peak,physical duration or minimum settling claim.",
+  "zero_and_lossless":"At kappa=0 actual closure equals the old lossless process;retain all3400old lossless cap results exactly. At positive rates a strictly positive state- or graph-energy lower proves nonzero closure and therefore no identically zero pressure tail by the source injectivity argument. Otherwise actual extinction is unresolved. In particular old50cancelled lossless states do not become assumed zero damped states.",
+  "root_bits":80,
+  "audit":"No primary kernel,source or study import. Rebuild34complete density partitions by affine interpolation versus primary hinge coefficients,unit mass/nonreopening,flow integrals and weighted variation. Independently integrate absolute derivative areas at all five rate endpoints versus primary quadratic extrema. Reopen850compressed/canonical field identities;old energy/gradient integrals remain pinned premises. Binary112bit versus isqrt80bit roots,3400norm envelopes and13600cap joins are rebuilt. Pure scalar root caches may be reused;source I/O,Fraction,metadata counts and written theory remain shared. No new wave solver,formal or independent human proof review.",
+  "units":{"pressure":"normalized1","energy":"normalized1","generator_energy":"normalized1","time":"normalized1","friction_rate":"normalized1","command_density":"normalized1"},
+  "limits":[
+    "Same declared initial p0,Q1 field at command start and prescribed flow;no calibrated pre-existing frictional steady pressure gradient,wall shear,unsteady memory,turbulence,cavitation,pipe-wall compliance or physical fluid/valve qualification.",
+    "Actual frictional closing state is bounded through lifted semigroup identities,not computed as a pointwise waveform. No pressure cap during closing,exact residual energy,actual extinction when its lower is zero,sharp decay or actual first/last violation time.",
+    "Uniform common constant rates and fixed point geometries only. All old4250continuous geometry boxes/17000lossless box-cap outcomes remain in their original scope;no damped-box transfer. Normalized energy and pressure are not calibrated Joules or Pa.",
+    "All old source fields,lossless cancellation,matched-state counterfactuals,negative findings and first outcomes remain immutable. No new measurement,empirical body,environment,source-field copy,native/consumer admission,hardware,operating authority,publication or recovered-laptop merge. Fresh export/install and archived pilot/main-v1 replay remain storage-gated."
+  ],
+  "failure_policy":"Exclusive first attempts and outcomes. Preserve every state,rate,cap and unresolved actual extinction. Frozen scientific changes require a successor and deviation record."
+}

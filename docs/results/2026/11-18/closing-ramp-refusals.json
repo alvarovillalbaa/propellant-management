@@ -1,0 +1,47 @@
+{
+  "checks": [
+    {
+      "denied": true,
+      "mutation": "matrix_row_removed",
+      "reason": "registered finite-response matrix differs"
+    },
+    {
+      "denied": true,
+      "mutation": "physical_validation_promoted",
+      "reason": "physical or control promotion"
+    },
+    {
+      "denied": true,
+      "mutation": "controller_optimization_invented",
+      "reason": "physical or control promotion"
+    },
+    {
+      "denied": true,
+      "mutation": "inherited_source_hash_forged",
+      "reason": "trajectory,source inheritance,margins or ledger differs"
+    },
+    {
+      "denied": true,
+      "mutation": "inherited_mass_invented",
+      "reason": "trajectory,source inheritance,margins or ledger differs"
+    },
+    {
+      "denied": true,
+      "mutation": "finite_ramp_service_invented",
+      "reason": "trajectory,source inheritance,margins or ledger differs"
+    },
+    {
+      "denied": true,
+      "mutation": "consumer_failure_erased",
+      "reason": "trajectory,source inheritance,margins or ledger differs"
+    },
+    {
+      "denied": true,
+      "mutation": "right_censoring_erased",
+      "reason": "trajectory,source inheritance,margins or ledger differs"
+    }
+  ],
+  "scope": "Eight complete-report admission/shared-reconstruction failures;first full audit separately checks all130 rows and distinct numerical controls. Frozen source bytes unchanged.",
+  "scoped_refusals": 8,
+  "status": "PASS"
+}

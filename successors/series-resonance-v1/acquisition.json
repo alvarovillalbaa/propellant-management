@@ -1,0 +1,11 @@
+{
+  "automatic_retries": 0,
+  "exception": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+  "exception_type": "URLError",
+  "maximum_body_bytes": 2097152,
+  "method": "GET",
+  "new_measurements": 0,
+  "recorded_at": "2026-11-19T09:10:19.419438+00:00",
+  "status": "ACQUISITION_NOT_COMPLETED",
+  "url": "https://www.mdpi.com/2076-3417/14/16/7173"
+}

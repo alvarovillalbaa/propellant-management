@@ -1,0 +1,11 @@
+{
+  "primary_source": "https://ocw.mit.edu/courses/2-141-modeling-and-simulation-of-dynamic-systems-fall-2006/815006fb290589611069f8240ea823dd_hydraulic_ram.pdf",
+  "title": "Hydraulic Ram",
+  "author": "Neville Hogan",
+  "document_copyright_year": 1994,
+  "inspected": "Text on pages1-3, especially equations5.71-5.76 and incompressible/uniform-column assumptions.",
+  "other_context_inspected": "MIT2.151 D.Rowell Energy and Power Flow in State Determined Systems introductory energy/port/spatial-lumping sections.",
+  "source_role": "Primitive inertance/kinetic-energy context, no measured parameter/curve transfer. New log-coordinate, source-case comparisons and terminal budget algebra are own derivations.",
+  "authenticated_local_pdf_copy": false,
+  "measured_data_imported": false
+}

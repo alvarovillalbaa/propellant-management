@@ -1,0 +1,55 @@
+{
+  "absolute_tolerances": {
+    "eta_m": 1e-08,
+    "flow_kg_s": 1e-08,
+    "initial_flow_match_kg_s": 1e-12,
+    "mass_kg": 1e-09,
+    "mechanical_energy_J": 1e-08,
+    "pressure_identity_Pa": 1e-07,
+    "temperature_K": 1e-07,
+    "thermal_energy_J": 0.0001,
+    "velocity_m_s": 1e-07
+  },
+  "active_source_commands": 8,
+  "checkpoint_count_per_segment": 16,
+  "closing_durations_s_exact": [
+    "0",
+    "1/1000",
+    "1/200",
+    "1/50",
+    "1/20"
+  ],
+  "controller_reoptimized": false,
+  "failure_policy": "Preserve version 1.0.0 and both first refinement failures. Freeze this successor before its own capture. Same physical equations, source cases, parameters, thresholds and reference grids. Retain every slot and new failure without further post-outcome tuning.",
+  "flow_model": "Constant-density quasi-steady series quadratic line and valve losses, constant effective discharge coefficient, linear effective-area opening, ideal no-reverse-flow check valve.",
+  "full_horizon_readiness": false,
+  "horizon_policy": "Compute only command-to-min(deadline,known source horizon), splitting exactly at source input boundaries. Do not extrapolate forcing or compute postclosure readiness.",
+  "inherited_rows": 98,
+  "initial_state_policy": "Exact source interval midpoints only when every numerical box width is at most 1e-18 in its SI coordinate; no claim about physical uncertainty.",
+  "margins_policy": "Stage/checkpoint diagnostics only. No continuous compliance PASS; retain sampled violations and all numerical failures. States after a witnessed domain exit are mathematical continuation, not an admitted fluid trajectory.",
+  "matching_policy": "Infer K=H0/q0^2-R using fixed downstream pressure equal to the declared consumer minimum. Retain K<=0 as NO_COMPATIBLE_PASSIVE_OPEN_VALVE, without clipping, alternative tuning or replacing source q0.",
+  "maximum_report_bytes": 8388608,
+  "new_hydraulic_candidates": 32,
+  "new_measurements": 0,
+  "new_untouched_holdout": false,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "primary_reported_substeps_per_segment": 2048,
+  "primary_substeps_per_segment": [
+    512,
+    1024,
+    2048
+  ],
+  "question": "Does a pressure-coupled linear effective-area closure reproduce the earlier prescribed linear-flow tail at the same guard command and initial flow?",
+  "reference_substeps_per_segment": [
+    2048,
+    4096
+  ],
+  "registration": "All previous source outcomes and hydraulic 1.0.0 outcomes are exposed. Version 1.0.0 retains two primary enthalpy-refinement failures. This numerical correction changes only the primary mesh to 512/1024/2048 before its own capture; no new holdout or physical evidence.",
+  "resource_policy": "Existing standard-library runtimes only. No installation, physical operation, infrastructure, source export or publication while storage reserve fails.",
+  "scheduled_rows": 130,
+  "source_closing_rows": 130,
+  "source_guard_rows": 26,
+  "source_slots": 13,
+  "version": "ae08/hydraulic-area/1.0.1"
+}

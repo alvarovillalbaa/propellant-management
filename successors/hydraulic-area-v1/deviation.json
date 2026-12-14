@@ -1,0 +1,10 @@
+{
+  "version": "ae08/hydraulic-area/1.0.0",
+  "parent": "ae08/closing-ramp/1.0.0",
+  "change": "Replace prescribed linear outflow by pressure-coupled flow through a line and a closing effective-area valve, preserving source command times and matching the initial positive flow when a finite passive valve exists.",
+  "new_boundary": "Fixed downstream pressure equals the generic consumer minimum; it is not inferred from a physical consumer.",
+  "unchanged": "Source cases, command times, forcing boundaries, initial fixed slosh frequency, fluid properties, original domain thresholds and all parent outcomes.",
+  "narrower_output_boundary": "Only the positive closing tail to closure or the known horizon. No postclosure trajectory, continuous compliance proof or new full-horizon supply verdict.",
+  "source_exposure": "All prior source results exposed. No fresh-sample or physical confirmation.",
+  "prior_failures_preserved": true
+}

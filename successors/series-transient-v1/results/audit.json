@@ -1,0 +1,26 @@
+{
+  "formal_proof_checker": false,
+  "freeze_sha256": "ea1803b74972e1627b757fc98260ba97f1c102b22499254b721da8ede74ecf30",
+  "independent_event_queue": true,
+  "junction_events_checked": 1331,
+  "junction_exact_identities": 3993,
+  "physical_validation": false,
+  "primary_kernel_imported": false,
+  "shared_theory_and_parent_cards": true,
+  "status": "PASS",
+  "study_sha256": "b3b566767f3fb0452ab8a6008875ca7d41a420843a653b7a0deabe2526fec9ab",
+  "summary": {
+    "above_uniform": 48,
+    "affine_cells": 1627,
+    "below_uniform": 32,
+    "equal_uniform": 0,
+    "new_measurements": 0,
+    "order_pairs": 40,
+    "order_peak_differences": 40,
+    "pressure_impulses": 1402,
+    "series_cases": 80,
+    "source_cards": 8,
+    "uniform_comparators": 5
+  },
+  "version": "ae08/series-transient/1.0.0"
+}
