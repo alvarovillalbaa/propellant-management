@@ -1,0 +1,35 @@
+[
+  {
+    "source": "successors/hydraulic-area-v1.0.1/development.json",
+    "original_sha256": "a5c8d3769255f8bc10fbcb55ef2b3b9825b268cd23b61dc05f12af1fa6060d75",
+    "content": {
+      "controls_per_runtime": 22,
+      "development_receipt_sha256": "d11164d8b9c86f8a4ba52b42f7c03c7e03a2e27c8f1d106839607cd46c169da0",
+      "new_physical_equations_or_tolerances": false,
+      "new_source_outcomes_before_this_freeze": 0,
+      "prior_1_0_0_failed_primary_comparisons": 2,
+      "runtimes": [
+        "{python312}",
+        "{bin}/python3.11"
+      ],
+      "status": "PASS",
+      "version": "ae08/hydraulic-area-development/1.0.1"
+    }
+  },
+  {
+    "source": "successors/hydraulic-area-v1/development.json",
+    "original_sha256": "3fd08acc2ae0333ab81ccf6aac9a279a243e6882b9d344ccc8b02a1de5ad03a5",
+    "content": {
+      "controls_per_runtime": 22,
+      "development_checks_sha256": "0f7bbed5f50f90bcc3da084b7adeb4c1676ac7f56505934cca3635dbf20226e7",
+      "new_dependencies": 0,
+      "runtimes": [
+        "{python312}",
+        "{bin}/python3.11"
+      ],
+      "source_hydraulic_matrix_computed_before_freeze": false,
+      "status": "PASS",
+      "version": "ae08/hydraulic-area-development/1.0.0"
+    }
+  }
+]
