@@ -1,0 +1,26 @@
+{
+  "version": "ae08/gradient-pressure/1.0.0",
+  "question": "Do finite linear closure ramps supply a derivative-energy invariant that bounds absolute pressure at every position and every postclosure time?",
+  "parent": "successors/series-energy-v1/results/study.json",
+  "registration": "Local freeze before the complete85case/340postclosure-state matrix. All parent outcomes exposed; no independent holdout, new source body, measurement or priority claim.",
+  "matrix": {"cases":85,"finite_ramps":68,"instantaneous_steps":17,"postclosure_indices":[2,3,4,5],"postclosure_offsets":["0","1","2","4"],"pressure_caps":["1/2","1","2"]},
+  "pressure_caps": ["1/2","1","2"],
+  "model": "Same normalized lossless two-section p_t+Zi*Q_r=0,Zi*Q_t+p_r=0. Positive impedances, sum ti=1,sum Zi*ti=1;reservoir p=0,valve Q=0 after gamma. Prescribed step or linear flow ramp,not an area-valve law.",
+  "invariants": "E=1/2 integral(p^2/Z+ZQ^2)dr. For gamma>0 finite-ramp spatial p,Q are continuous piecewise H1. Their weak time derivatives solve the same homogeneous postclosure linear system,with zero derivative boundary flux. F=1/2 integral(p_t^2/Z+ZQ_t^2)dr=1/2 integral(p_r^2/Z+ZQ_r^2)dr is constant for all t>=gamma. Derivative fields may have characteristic jumps;their lossless energy jump identity is required,not H2 smoothness.",
+  "pressure_theorem": "For each finite ramp,pressure continuity and reservoir p(0)=0 imply |p|^2<=2JF with J=sum Zi*ti=1. Also p^2=2 integral p*p_r,weighted Cauchy and Z<=Zmax give |p|^4<=16Zmax^2EF. Take the smaller nonnegative bound;this bounds the postclosure supremum,not its exact value or pressure during closure.",
+  "selection": "A=2JF,C=16Zmax^2EF. Choose square-root A if A^2<=C including ties;otherwise fourth-root C. Enclose the selected root in a64bit dyadic bracket. Bounds are numerical model enclosures,not physical uncertainty.",
+  "lower": "Maximum absolute one-sided affine-cell endpoint over four postclosure states is a lower bound on the space-time essential supremum. Every strict cap refutation includes an open-cell rational point with |p|>cap;no isolated discontinuity value is used as a witness.",
+  "step_guard": "Never infer F=0 from the ordinary slopes of a step field. A jump gradient is distributional;all17gamma0cases keep their finite-snapshot lower evidence but receive no H1 upper certificate.",
+  "primary": "Integrate exact affine squared moments about cell midpoints and spatial slopes. Check complete coverage,local PDE,finite-ramp p/Q continuity,interface traces and homogeneous postclosure boundaries. Reopen the85old compressed/canonical bodies in place;do not regenerate histories.",
+  "audit": "No primary kernel import. Rebuild all energies by endpoint-square integration;obtain F from parent stored temporal derivatives,checking both PDE equations against spatial slopes. Independently bisect integers for square/fourth-root brackets,validate every cap and rational interior witness,and reconstruct all40order and80uniform comparisons.",
+  "cap_policy": "L>cap gives REFUTED_BY_FINITE_SNAPSHOT. Else finite ramps with cap^2>=A or cap^4>=C give ALL_TIME_BOUND_WITHIN_CAP. Remaining finite ramps are INCONCLUSIVE_BOUNDS;steps with no refutation are NO_H1_UPPER_BOUND_FOR_STEP. Equality in the upper bound is accepted;inconclusive is not feasibility.",
+  "unit_roles": {"pressure_normalized":"1","total_flow_normalized":"1","time_over_total_transit":"1","travel_coordinate":"1","impedance_normalized":"1","energy_over_JvQ0_squared":"1","derivative_energy_normalized":"1"},
+  "limits": {
+    "physical_validation":false,"new_measurements":0,"new_source_body_acquired":false,"publisher_body_and_transcription_review":"PENDING",
+    "source_parameters_and_written_model_shared":true,"source_method2_reuses_period_calibration":true,"reversals_and_closure_commands_authored":true,
+    "actual_positive_energy_supremum_identified":false,"preclosure_pressure_cap_certified":false,"instantaneous_step_H1_bound_established":false,
+    "dimensional_pressure_or_energy_scale_supplied":false,"physical_valve_law_added":false,"native_valve_tank_consumer_admission":false,
+    "friction_convection_wall_thermal_phase_cavitation_reverse_flow_qualification":false,"formal_proof_checker":false,"operating_authority":"none"
+  },
+  "failure_policy": "Exclusive outputs. Preserve all85cases including17unsupported steps,zero invariants,inconclusive caps and unresolved orders. Any post-matrix scientific correction needs a successor and deviation;do not alter old sources,negative outcomes or field bodies."
+}

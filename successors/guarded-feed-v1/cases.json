@@ -1,0 +1,1530 @@
+{
+  "scope": "Exact already exposed parent inputs, preserved without fixture-formula reevaluation.",
+  "slots": [
+    {
+      "case": {
+        "boundary": [
+          {
+            "acceleration_x_m_s2": 0.0,
+            "ambient_temperature_K": 293.15,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0035,
+            "heat_W": 0.0,
+            "time_s": 0.0
+          }
+        ],
+        "case_id": "ae08-T2-nominal",
+        "config": {
+          "UA_W_K": 2.0,
+          "consumer": {
+            "max_observation_age_s": 0.3,
+            "minimum_pressure_Pa_abs": 101200.0,
+            "temperature_range_K": [
+              290.0,
+              300.0
+            ],
+            "version": "generic-consumer-v1"
+          },
+          "damping_ratio": 0.030000000000000002,
+          "fill_fraction": 0.197,
+          "fluid": {
+            "density_kg_m3": 997.0,
+            "heat_capacity_J_kgK": 4180.0,
+            "phase": "single_liquid_incompressible",
+            "pressure_range_Pa_abs": [
+              90000.0,
+              130000.0
+            ],
+            "property_source": "fluid_cards/water-proxy-v1.json",
+            "temperature_range_K": [
+              288.0,
+              303.0
+            ],
+            "version": "water-proxy-v1"
+          },
+          "frame": "tank:x-forward,z-up",
+          "geometry": {
+            "height_m": 0.4,
+            "length_m": 0.6,
+            "orientation": "level",
+            "pickup_height_m": 0.05,
+            "version": "rectangular-v1",
+            "width_m": 0.25
+          },
+          "gravity_convention": "gravity=(0,0,-9.80665); acceleration excludes gravity",
+          "initial_temperature_K": 293.15,
+          "plenum_pressure_Pa_abs": 101325.0,
+          "resistance_Pa_s2_kg2": 30000000.0,
+          "sensor_bias_bound_m": 0.001,
+          "sensor_bias_m": -0.001,
+          "sensor_delay_s": 0.0,
+          "sensor_dropout": false,
+          "thermal_boundary_label": "nominal",
+          "units": {
+            "acceleration": "m/s2",
+            "angular_rate": "rad/s",
+            "flow": "kg/s",
+            "heat": "W",
+            "length": "m",
+            "mass": "kg",
+            "pressure": "Pa_abs",
+            "temperature": "K",
+            "time": "s"
+          }
+        },
+        "evidence_class": "synthetic_fixture",
+        "factors": {
+          "delay_s": 0.0,
+          "frequency_ratio": 0.5,
+          "heat_W": 0.0,
+          "joint_vertex": -1,
+          "nominal_fill": 0.2
+        },
+        "family": "exploratory-consumer-compliance",
+        "sample_period_s": 0.1,
+        "schema_version": "ae08-case-v1"
+      },
+      "policy": "always",
+      "selection": "Pinned prior exploratory slot,already exposed.",
+      "slot_id": "nominal"
+    },
+    {
+      "case": {
+        "boundary": [
+          {
+            "acceleration_x_m_s2": 0.0,
+            "ambient_temperature_K": 293.15,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0035,
+            "heat_W": 0.0,
+            "time_s": 0.0
+          }
+        ],
+        "case_id": "ae08-T2-consumer_temperature",
+        "config": {
+          "UA_W_K": 2.0,
+          "consumer": {
+            "max_observation_age_s": 0.3,
+            "minimum_pressure_Pa_abs": 101200.0,
+            "temperature_range_K": [
+              290.0,
+              300.0
+            ],
+            "version": "generic-consumer-v1"
+          },
+          "damping_ratio": 0.030000000000000002,
+          "fill_fraction": 0.197,
+          "fluid": {
+            "density_kg_m3": 997.0,
+            "heat_capacity_J_kgK": 4180.0,
+            "phase": "single_liquid_incompressible",
+            "pressure_range_Pa_abs": [
+              90000.0,
+              130000.0
+            ],
+            "property_source": "fluid_cards/water-proxy-v1.json",
+            "temperature_range_K": [
+              288.0,
+              303.0
+            ],
+            "version": "water-proxy-v1"
+          },
+          "frame": "tank:x-forward,z-up",
+          "geometry": {
+            "height_m": 0.4,
+            "length_m": 0.6,
+            "orientation": "level",
+            "pickup_height_m": 0.05,
+            "version": "rectangular-v1",
+            "width_m": 0.25
+          },
+          "gravity_convention": "gravity=(0,0,-9.80665); acceleration excludes gravity",
+          "initial_temperature_K": 301.0,
+          "plenum_pressure_Pa_abs": 101325.0,
+          "resistance_Pa_s2_kg2": 30000000.0,
+          "sensor_bias_bound_m": 0.001,
+          "sensor_bias_m": -0.001,
+          "sensor_delay_s": 0.0,
+          "sensor_dropout": false,
+          "thermal_boundary_label": "nominal",
+          "units": {
+            "acceleration": "m/s2",
+            "angular_rate": "rad/s",
+            "flow": "kg/s",
+            "heat": "W",
+            "length": "m",
+            "mass": "kg",
+            "pressure": "Pa_abs",
+            "temperature": "K",
+            "time": "s"
+          }
+        },
+        "evidence_class": "synthetic_fixture",
+        "factors": {
+          "delay_s": 0.0,
+          "frequency_ratio": 0.5,
+          "heat_W": 0.0,
+          "joint_vertex": -1,
+          "nominal_fill": 0.2
+        },
+        "family": "exploratory-consumer-compliance",
+        "sample_period_s": 0.1,
+        "schema_version": "ae08-case-v1"
+      },
+      "policy": "always",
+      "selection": "Pinned prior exploratory slot,already exposed.",
+      "slot_id": "warm-consumer"
+    },
+    {
+      "case": {
+        "boundary": [
+          {
+            "acceleration_x_m_s2": 0.0,
+            "ambient_temperature_K": 293.15,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0035,
+            "heat_W": 100.0,
+            "time_s": 0.0
+          }
+        ],
+        "case_id": "ae08-T2-last_temperature_crossing",
+        "config": {
+          "UA_W_K": 2.0,
+          "consumer": {
+            "max_observation_age_s": 0.3,
+            "minimum_pressure_Pa_abs": 101200.0,
+            "temperature_range_K": [
+              290.0,
+              300.0
+            ],
+            "version": "generic-consumer-v1"
+          },
+          "damping_ratio": 0.030000000000000002,
+          "fill_fraction": 0.197,
+          "fluid": {
+            "density_kg_m3": 997.0,
+            "heat_capacity_J_kgK": 4180.0,
+            "phase": "single_liquid_incompressible",
+            "pressure_range_Pa_abs": [
+              90000.0,
+              130000.0
+            ],
+            "property_source": "fluid_cards/water-proxy-v1.json",
+            "temperature_range_K": [
+              288.0,
+              303.0
+            ],
+            "version": "water-proxy-v1"
+          },
+          "frame": "tank:x-forward,z-up",
+          "geometry": {
+            "height_m": 0.4,
+            "length_m": 0.6,
+            "orientation": "level",
+            "pickup_height_m": 0.05,
+            "version": "rectangular-v1",
+            "width_m": 0.25
+          },
+          "gravity_convention": "gravity=(0,0,-9.80665); acceleration excludes gravity",
+          "initial_temperature_K": 299.9999,
+          "plenum_pressure_Pa_abs": 101325.0,
+          "resistance_Pa_s2_kg2": 30000000.0,
+          "sensor_bias_bound_m": 0.001,
+          "sensor_bias_m": -0.001,
+          "sensor_delay_s": 0.0,
+          "sensor_dropout": false,
+          "thermal_boundary_label": "perturbed",
+          "units": {
+            "acceleration": "m/s2",
+            "angular_rate": "rad/s",
+            "flow": "kg/s",
+            "heat": "W",
+            "length": "m",
+            "mass": "kg",
+            "pressure": "Pa_abs",
+            "temperature": "K",
+            "time": "s"
+          }
+        },
+        "evidence_class": "synthetic_fixture",
+        "factors": {
+          "delay_s": 0.0,
+          "frequency_ratio": 0.5,
+          "heat_W": 100.0,
+          "joint_vertex": -1,
+          "nominal_fill": 0.2
+        },
+        "family": "exploratory-consumer-compliance",
+        "sample_period_s": 0.1,
+        "schema_version": "ae08-case-v1"
+      },
+      "policy": "always",
+      "selection": "Pinned prior exploratory slot,already exposed.",
+      "slot_id": "last-temperature-crossing"
+    },
+    {
+      "case": {
+        "boundary": [
+          {
+            "acceleration_x_m_s2": 0.0,
+            "ambient_temperature_K": 293.15,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0035,
+            "heat_W": 0.0,
+            "time_s": 0.0
+          }
+        ],
+        "case_id": "ae08-T2-insufficient_pressure",
+        "config": {
+          "UA_W_K": 2.0,
+          "consumer": {
+            "max_observation_age_s": 0.3,
+            "minimum_pressure_Pa_abs": 101200.0,
+            "temperature_range_K": [
+              290.0,
+              300.0
+            ],
+            "version": "generic-consumer-v1"
+          },
+          "damping_ratio": 0.030000000000000002,
+          "fill_fraction": 0.197,
+          "fluid": {
+            "density_kg_m3": 997.0,
+            "heat_capacity_J_kgK": 4180.0,
+            "phase": "single_liquid_incompressible",
+            "pressure_range_Pa_abs": [
+              90000.0,
+              130000.0
+            ],
+            "property_source": "fluid_cards/water-proxy-v1.json",
+            "temperature_range_K": [
+              288.0,
+              303.0
+            ],
+            "version": "water-proxy-v1"
+          },
+          "frame": "tank:x-forward,z-up",
+          "geometry": {
+            "height_m": 0.4,
+            "length_m": 0.6,
+            "orientation": "level",
+            "pickup_height_m": 0.05,
+            "version": "rectangular-v1",
+            "width_m": 0.25
+          },
+          "gravity_convention": "gravity=(0,0,-9.80665); acceleration excludes gravity",
+          "initial_temperature_K": 293.15,
+          "plenum_pressure_Pa_abs": 100000.0,
+          "resistance_Pa_s2_kg2": 30000000.0,
+          "sensor_bias_bound_m": 0.001,
+          "sensor_bias_m": -0.001,
+          "sensor_delay_s": 0.0,
+          "sensor_dropout": false,
+          "thermal_boundary_label": "nominal",
+          "units": {
+            "acceleration": "m/s2",
+            "angular_rate": "rad/s",
+            "flow": "kg/s",
+            "heat": "W",
+            "length": "m",
+            "mass": "kg",
+            "pressure": "Pa_abs",
+            "temperature": "K",
+            "time": "s"
+          }
+        },
+        "evidence_class": "synthetic_fixture",
+        "factors": {
+          "delay_s": 0.0,
+          "frequency_ratio": 0.5,
+          "heat_W": 0.0,
+          "joint_vertex": -1,
+          "nominal_fill": 0.2
+        },
+        "family": "exploratory-consumer-compliance",
+        "sample_period_s": 0.1,
+        "schema_version": "ae08-case-v1"
+      },
+      "policy": "always",
+      "selection": "Pinned prior exploratory slot,already exposed.",
+      "slot_id": "insufficient-pressure"
+    },
+    {
+      "case": {
+        "boundary": [
+          {
+            "acceleration_x_m_s2": 0.0,
+            "ambient_temperature_K": 293.15,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0035,
+            "heat_W": 0.0,
+            "time_s": 0.0
+          }
+        ],
+        "case_id": "ae08-T2-outside_fluid_domain",
+        "config": {
+          "UA_W_K": 2.0,
+          "consumer": {
+            "max_observation_age_s": 0.3,
+            "minimum_pressure_Pa_abs": 101200.0,
+            "temperature_range_K": [
+              290.0,
+              300.0
+            ],
+            "version": "generic-consumer-v1"
+          },
+          "damping_ratio": 0.030000000000000002,
+          "fill_fraction": 0.197,
+          "fluid": {
+            "density_kg_m3": 997.0,
+            "heat_capacity_J_kgK": 4180.0,
+            "phase": "single_liquid_incompressible",
+            "pressure_range_Pa_abs": [
+              90000.0,
+              130000.0
+            ],
+            "property_source": "fluid_cards/water-proxy-v1.json",
+            "temperature_range_K": [
+              288.0,
+              303.0
+            ],
+            "version": "water-proxy-v1"
+          },
+          "frame": "tank:x-forward,z-up",
+          "geometry": {
+            "height_m": 0.4,
+            "length_m": 0.6,
+            "orientation": "level",
+            "pickup_height_m": 0.05,
+            "version": "rectangular-v1",
+            "width_m": 0.25
+          },
+          "gravity_convention": "gravity=(0,0,-9.80665); acceleration excludes gravity",
+          "initial_temperature_K": 330.0,
+          "plenum_pressure_Pa_abs": 101325.0,
+          "resistance_Pa_s2_kg2": 30000000.0,
+          "sensor_bias_bound_m": 0.001,
+          "sensor_bias_m": -0.001,
+          "sensor_delay_s": 0.0,
+          "sensor_dropout": false,
+          "thermal_boundary_label": "nominal",
+          "units": {
+            "acceleration": "m/s2",
+            "angular_rate": "rad/s",
+            "flow": "kg/s",
+            "heat": "W",
+            "length": "m",
+            "mass": "kg",
+            "pressure": "Pa_abs",
+            "temperature": "K",
+            "time": "s"
+          }
+        },
+        "evidence_class": "synthetic_fixture",
+        "factors": {
+          "delay_s": 0.0,
+          "frequency_ratio": 0.5,
+          "heat_W": 0.0,
+          "joint_vertex": -1,
+          "nominal_fill": 0.2
+        },
+        "family": "exploratory-consumer-compliance",
+        "sample_period_s": 0.1,
+        "schema_version": "ae08-case-v1"
+      },
+      "policy": "always",
+      "selection": "Pinned prior exploratory slot,already exposed.",
+      "slot_id": "outside-fluid-domain"
+    },
+    {
+      "case": {
+        "boundary": [
+          {
+            "acceleration_x_m_s2": 0.0,
+            "ambient_temperature_K": 293.15,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.02,
+            "heat_W": 0.0,
+            "time_s": 0.0
+          },
+          {
+            "acceleration_x_m_s2": 0.0,
+            "ambient_temperature_K": 293.15,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.02,
+            "heat_W": 0.0,
+            "time_s": 0.1
+          },
+          {
+            "acceleration_x_m_s2": 0.0,
+            "ambient_temperature_K": 293.15,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.02,
+            "heat_W": 0.0,
+            "time_s": 0.2
+          },
+          {
+            "acceleration_x_m_s2": 0.0,
+            "ambient_temperature_K": 293.15,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.02,
+            "heat_W": 0.0,
+            "time_s": 0.30000000000000004
+          },
+          {
+            "acceleration_x_m_s2": 0.0,
+            "ambient_temperature_K": 293.15,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.02,
+            "heat_W": 0.0,
+            "time_s": 0.4
+          },
+          {
+            "acceleration_x_m_s2": 0.0,
+            "ambient_temperature_K": 293.15,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.02,
+            "heat_W": 0.0,
+            "time_s": 0.5
+          }
+        ],
+        "case_id": "ae08-T2-last_inventory_domain_exit",
+        "config": {
+          "UA_W_K": 0.0,
+          "consumer": {
+            "max_observation_age_s": 0.3,
+            "minimum_pressure_Pa_abs": 101200.0,
+            "temperature_range_K": [
+              290.0,
+              300.0
+            ],
+            "version": "generic-consumer-v1"
+          },
+          "damping_ratio": 0.030000000000000002,
+          "fill_fraction": 0.15,
+          "fluid": {
+            "density_kg_m3": 997.0,
+            "heat_capacity_J_kgK": 4180.0,
+            "phase": "single_liquid_incompressible",
+            "pressure_range_Pa_abs": [
+              90000.0,
+              130000.0
+            ],
+            "property_source": "fluid_cards/water-proxy-v1.json",
+            "temperature_range_K": [
+              288.0,
+              303.0
+            ],
+            "version": "water-proxy-v1"
+          },
+          "frame": "tank:x-forward,z-up",
+          "geometry": {
+            "height_m": 0.2,
+            "length_m": 0.2,
+            "orientation": "level",
+            "pickup_height_m": 0.02,
+            "version": "rectangular-v1",
+            "width_m": 0.1
+          },
+          "gravity_convention": "gravity=(0,0,-9.80665); acceleration excludes gravity",
+          "initial_temperature_K": 293.15,
+          "plenum_pressure_Pa_abs": 101325.0,
+          "resistance_Pa_s2_kg2": 1000.0,
+          "sensor_bias_bound_m": 0.001,
+          "sensor_bias_m": -0.001,
+          "sensor_delay_s": 0.0,
+          "sensor_dropout": false,
+          "thermal_boundary_label": "nominal",
+          "units": {
+            "acceleration": "m/s2",
+            "angular_rate": "rad/s",
+            "flow": "kg/s",
+            "heat": "W",
+            "length": "m",
+            "mass": "kg",
+            "pressure": "Pa_abs",
+            "temperature": "K",
+            "time": "s"
+          }
+        },
+        "evidence_class": "synthetic_fixture",
+        "factors": {
+          "delay_s": 0.0,
+          "frequency_ratio": 0.5,
+          "heat_W": 0.0,
+          "joint_vertex": 0,
+          "nominal_fill": 0.15
+        },
+        "family": "exploratory-consumer-compliance",
+        "sample_period_s": 0.1,
+        "schema_version": "ae08-case-v1"
+      },
+      "policy": "always",
+      "selection": "Pinned prior exploratory slot,already exposed.",
+      "slot_id": "last-inventory-domain-exit"
+    },
+    {
+      "case": {
+        "boundary": [
+          {
+            "acceleration_x_m_s2": 0.0,
+            "ambient_temperature_K": 293.15,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0035,
+            "heat_W": 0.0,
+            "time_s": 0.0
+          }
+        ],
+        "case_id": "ae08-T2-nominal",
+        "config": {
+          "UA_W_K": 2.0,
+          "consumer": {
+            "max_observation_age_s": 0.3,
+            "minimum_pressure_Pa_abs": 101200.0,
+            "temperature_range_K": [
+              290.0,
+              300.0
+            ],
+            "version": "generic-consumer-v1"
+          },
+          "damping_ratio": 0.030000000000000002,
+          "fill_fraction": 0.197,
+          "fluid": {
+            "density_kg_m3": 997.0,
+            "heat_capacity_J_kgK": 4180.0,
+            "phase": "single_liquid_incompressible",
+            "pressure_range_Pa_abs": [
+              90000.0,
+              130000.0
+            ],
+            "property_source": "fluid_cards/water-proxy-v1.json",
+            "temperature_range_K": [
+              288.0,
+              303.0
+            ],
+            "version": "water-proxy-v1"
+          },
+          "frame": "tank:x-forward,z-up",
+          "geometry": {
+            "height_m": 0.4,
+            "length_m": 0.6,
+            "orientation": "level",
+            "pickup_height_m": 0.05,
+            "version": "rectangular-v1",
+            "width_m": 0.25
+          },
+          "gravity_convention": "gravity=(0,0,-9.80665); acceleration excludes gravity",
+          "initial_temperature_K": 293.15,
+          "plenum_pressure_Pa_abs": 101325.0,
+          "resistance_Pa_s2_kg2": 30000000.0,
+          "sensor_bias_bound_m": 0.001,
+          "sensor_bias_m": -0.001,
+          "sensor_delay_s": 0.0,
+          "sensor_dropout": false,
+          "thermal_boundary_label": "nominal",
+          "units": {
+            "acceleration": "m/s2",
+            "angular_rate": "rad/s",
+            "flow": "kg/s",
+            "heat": "W",
+            "length": "m",
+            "mass": "kg",
+            "pressure": "Pa_abs",
+            "temperature": "K",
+            "time": "s"
+          }
+        },
+        "evidence_class": "synthetic_fixture",
+        "factors": {
+          "delay_s": 0.0,
+          "frequency_ratio": 0.5,
+          "heat_W": 0.0,
+          "joint_vertex": -1,
+          "nominal_fill": 0.2
+        },
+        "family": "exploratory-consumer-compliance",
+        "sample_period_s": 0.1,
+        "schema_version": "ae08-case-v1"
+      },
+      "policy": "never",
+      "selection": "Pinned prior exploratory slot,already exposed.",
+      "slot_id": "zero-delivery-comparator"
+    },
+    {
+      "case": {
+        "boundary": [
+          {
+            "acceleration_x_m_s2": 0.05,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.0
+          },
+          {
+            "acceleration_x_m_s2": 0.05,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.1
+          },
+          {
+            "acceleration_x_m_s2": 0.05,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.2
+          },
+          {
+            "acceleration_x_m_s2": 0.05,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.30000000000000004
+          },
+          {
+            "acceleration_x_m_s2": 0.05,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.4
+          },
+          {
+            "acceleration_x_m_s2": 0.05,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.001,
+            "heat_W": 0.0,
+            "time_s": 0.5
+          }
+        ],
+        "case_id": "ae08-interval-pressure",
+        "config": {
+          "UA_W_K": 0.0,
+          "consumer": {
+            "max_observation_age_s": 0.3,
+            "minimum_pressure_Pa_abs": 101951.679005815,
+            "temperature_range_K": [
+              290.0,
+              300.0
+            ],
+            "version": "generic-consumer-v1"
+          },
+          "damping_ratio": 0.05,
+          "fill_fraction": 0.3,
+          "fluid": {
+            "density_kg_m3": 997.0,
+            "heat_capacity_J_kgK": 4180.0,
+            "phase": "single_liquid_incompressible",
+            "pressure_range_Pa_abs": [
+              90000.0,
+              130000.0
+            ],
+            "property_source": "fluid_cards/water-proxy-v1.json",
+            "temperature_range_K": [
+              288.0,
+              303.0
+            ],
+            "version": "water-proxy-v1"
+          },
+          "frame": "tank:x-forward,z-up",
+          "geometry": {
+            "height_m": 0.4,
+            "length_m": 0.6,
+            "orientation": "level",
+            "pickup_height_m": 0.05,
+            "version": "rectangular-v1",
+            "width_m": 0.25
+          },
+          "gravity_convention": "gravity=(0,0,-9.80665); acceleration excludes gravity",
+          "initial_temperature_K": 295.0,
+          "plenum_pressure_Pa_abs": 101325.0,
+          "resistance_Pa_s2_kg2": 30000000.0,
+          "sensor_bias_bound_m": 0.0,
+          "sensor_bias_m": 0.0,
+          "sensor_delay_s": 0.0,
+          "sensor_dropout": false,
+          "thermal_boundary_label": "nominal",
+          "units": {
+            "acceleration": "m/s2",
+            "angular_rate": "rad/s",
+            "flow": "kg/s",
+            "heat": "W",
+            "length": "m",
+            "mass": "kg",
+            "pressure": "Pa_abs",
+            "temperature": "K",
+            "time": "s"
+          }
+        },
+        "evidence_class": "synthetic_fixture",
+        "factors": {
+          "authored_peak_time_s": 0.5882308160170058,
+          "construction": "pressure",
+          "critical_interval_index": 5,
+          "delay_s": 0.0,
+          "frequency_ratio": 0.5,
+          "heat_W": 0.0,
+          "joint_vertex": 0,
+          "nominal_fill": 0.3
+        },
+        "family": "analytic-continuous-counterexample",
+        "sample_period_s": 0.1,
+        "schema_version": "ae08-case-v1"
+      },
+      "policy": "always",
+      "selection": "Analytically constructed defect fixture;not a holdout or physical sample.",
+      "slot_id": "pressure-interior"
+    },
+    {
+      "case": {
+        "boundary": [
+          {
+            "acceleration_x_m_s2": 0.05,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.0
+          },
+          {
+            "acceleration_x_m_s2": 0.05,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.1
+          },
+          {
+            "acceleration_x_m_s2": 0.05,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.2
+          },
+          {
+            "acceleration_x_m_s2": 0.05,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.30000000000000004
+          },
+          {
+            "acceleration_x_m_s2": 0.05,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.4
+          },
+          {
+            "acceleration_x_m_s2": 0.05,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.001,
+            "heat_W": 0.0,
+            "time_s": 0.5
+          }
+        ],
+        "case_id": "ae08-interval-pressure-relaxed",
+        "config": {
+          "UA_W_K": 0.0,
+          "consumer": {
+            "max_observation_age_s": 0.3,
+            "minimum_pressure_Pa_abs": 101950.679005815,
+            "temperature_range_K": [
+              290.0,
+              300.0
+            ],
+            "version": "generic-consumer-v1"
+          },
+          "damping_ratio": 0.05,
+          "fill_fraction": 0.3,
+          "fluid": {
+            "density_kg_m3": 997.0,
+            "heat_capacity_J_kgK": 4180.0,
+            "phase": "single_liquid_incompressible",
+            "pressure_range_Pa_abs": [
+              90000.0,
+              130000.0
+            ],
+            "property_source": "fluid_cards/water-proxy-v1.json",
+            "temperature_range_K": [
+              288.0,
+              303.0
+            ],
+            "version": "water-proxy-v1"
+          },
+          "frame": "tank:x-forward,z-up",
+          "geometry": {
+            "height_m": 0.4,
+            "length_m": 0.6,
+            "orientation": "level",
+            "pickup_height_m": 0.05,
+            "version": "rectangular-v1",
+            "width_m": 0.25
+          },
+          "gravity_convention": "gravity=(0,0,-9.80665); acceleration excludes gravity",
+          "initial_temperature_K": 295.0,
+          "plenum_pressure_Pa_abs": 101325.0,
+          "resistance_Pa_s2_kg2": 30000000.0,
+          "sensor_bias_bound_m": 0.0,
+          "sensor_bias_m": 0.0,
+          "sensor_delay_s": 0.0,
+          "sensor_dropout": false,
+          "thermal_boundary_label": "nominal",
+          "units": {
+            "acceleration": "m/s2",
+            "angular_rate": "rad/s",
+            "flow": "kg/s",
+            "heat": "W",
+            "length": "m",
+            "mass": "kg",
+            "pressure": "Pa_abs",
+            "temperature": "K",
+            "time": "s"
+          }
+        },
+        "evidence_class": "synthetic_fixture",
+        "factors": {
+          "authored_peak_time_s": 0.5882308160170058,
+          "construction": "pressure",
+          "critical_interval_index": 5,
+          "delay_s": 0.0,
+          "frequency_ratio": 0.5,
+          "heat_W": 0.0,
+          "joint_vertex": 0,
+          "nominal_fill": 0.3
+        },
+        "family": "analytic-continuous-counterexample",
+        "sample_period_s": 0.1,
+        "schema_version": "ae08-case-v1"
+      },
+      "policy": "always",
+      "selection": "Matched authored control;not an independent asset or observation.",
+      "slot_id": "pressure-relaxed"
+    },
+    {
+      "case": {
+        "boundary": [
+          {
+            "acceleration_x_m_s2": 0.05,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.0
+          },
+          {
+            "acceleration_x_m_s2": 0.05,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.1
+          },
+          {
+            "acceleration_x_m_s2": 0.05,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.2
+          },
+          {
+            "acceleration_x_m_s2": 0.05,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.30000000000000004
+          },
+          {
+            "acceleration_x_m_s2": 0.05,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.4
+          },
+          {
+            "acceleration_x_m_s2": 0.05,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.001,
+            "heat_W": 0.0,
+            "time_s": 0.5
+          }
+        ],
+        "case_id": "ae08-interval-wetting",
+        "config": {
+          "UA_W_K": 0.0,
+          "consumer": {
+            "max_observation_age_s": 0.3,
+            "minimum_pressure_Pa_abs": 101195.0,
+            "temperature_range_K": [
+              290.0,
+              300.0
+            ],
+            "version": "generic-consumer-v1"
+          },
+          "damping_ratio": 0.05,
+          "fill_fraction": 0.3,
+          "fluid": {
+            "density_kg_m3": 997.0,
+            "heat_capacity_J_kgK": 4180.0,
+            "phase": "single_liquid_incompressible",
+            "pressure_range_Pa_abs": [
+              90000.0,
+              130000.0
+            ],
+            "property_source": "fluid_cards/water-proxy-v1.json",
+            "temperature_range_K": [
+              288.0,
+              303.0
+            ],
+            "version": "water-proxy-v1"
+          },
+          "frame": "tank:x-forward,z-up",
+          "geometry": {
+            "height_m": 0.4,
+            "length_m": 0.6,
+            "orientation": "level",
+            "pickup_height_m": 0.11716411524090187,
+            "version": "rectangular-v1",
+            "width_m": 0.25
+          },
+          "gravity_convention": "gravity=(0,0,-9.80665); acceleration excludes gravity",
+          "initial_temperature_K": 295.0,
+          "plenum_pressure_Pa_abs": 101325.0,
+          "resistance_Pa_s2_kg2": 30000000.0,
+          "sensor_bias_bound_m": 0.0,
+          "sensor_bias_m": 0.0,
+          "sensor_delay_s": 0.0,
+          "sensor_dropout": false,
+          "thermal_boundary_label": "nominal",
+          "units": {
+            "acceleration": "m/s2",
+            "angular_rate": "rad/s",
+            "flow": "kg/s",
+            "heat": "W",
+            "length": "m",
+            "mass": "kg",
+            "pressure": "Pa_abs",
+            "temperature": "K",
+            "time": "s"
+          }
+        },
+        "evidence_class": "synthetic_fixture",
+        "factors": {
+          "authored_peak_time_s": 0.5882308160170058,
+          "construction": "wetting",
+          "critical_interval_index": 5,
+          "delay_s": 0.0,
+          "frequency_ratio": 0.5,
+          "heat_W": 0.0,
+          "joint_vertex": 0,
+          "nominal_fill": 0.3
+        },
+        "family": "analytic-continuous-counterexample",
+        "sample_period_s": 0.1,
+        "schema_version": "ae08-case-v1"
+      },
+      "policy": "always",
+      "selection": "Analytically constructed defect fixture;not a holdout or physical sample.",
+      "slot_id": "wetting-interior"
+    },
+    {
+      "case": {
+        "boundary": [
+          {
+            "acceleration_x_m_s2": 0.05,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.0
+          },
+          {
+            "acceleration_x_m_s2": 0.05,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.1
+          },
+          {
+            "acceleration_x_m_s2": 0.05,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.2
+          },
+          {
+            "acceleration_x_m_s2": 0.05,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.30000000000000004
+          },
+          {
+            "acceleration_x_m_s2": 0.05,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.4
+          },
+          {
+            "acceleration_x_m_s2": 0.05,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.001,
+            "heat_W": 0.0,
+            "time_s": 0.5
+          }
+        ],
+        "case_id": "ae08-interval-wetting-relaxed",
+        "config": {
+          "UA_W_K": 0.0,
+          "consumer": {
+            "max_observation_age_s": 0.3,
+            "minimum_pressure_Pa_abs": 101195.0,
+            "temperature_range_K": [
+              290.0,
+              300.0
+            ],
+            "version": "generic-consumer-v1"
+          },
+          "damping_ratio": 0.05,
+          "fill_fraction": 0.3,
+          "fluid": {
+            "density_kg_m3": 997.0,
+            "heat_capacity_J_kgK": 4180.0,
+            "phase": "single_liquid_incompressible",
+            "pressure_range_Pa_abs": [
+              90000.0,
+              130000.0
+            ],
+            "property_source": "fluid_cards/water-proxy-v1.json",
+            "temperature_range_K": [
+              288.0,
+              303.0
+            ],
+            "version": "water-proxy-v1"
+          },
+          "frame": "tank:x-forward,z-up",
+          "geometry": {
+            "height_m": 0.4,
+            "length_m": 0.6,
+            "orientation": "level",
+            "pickup_height_m": 0.11616411524090187,
+            "version": "rectangular-v1",
+            "width_m": 0.25
+          },
+          "gravity_convention": "gravity=(0,0,-9.80665); acceleration excludes gravity",
+          "initial_temperature_K": 295.0,
+          "plenum_pressure_Pa_abs": 101325.0,
+          "resistance_Pa_s2_kg2": 30000000.0,
+          "sensor_bias_bound_m": 0.0,
+          "sensor_bias_m": 0.0,
+          "sensor_delay_s": 0.0,
+          "sensor_dropout": false,
+          "thermal_boundary_label": "nominal",
+          "units": {
+            "acceleration": "m/s2",
+            "angular_rate": "rad/s",
+            "flow": "kg/s",
+            "heat": "W",
+            "length": "m",
+            "mass": "kg",
+            "pressure": "Pa_abs",
+            "temperature": "K",
+            "time": "s"
+          }
+        },
+        "evidence_class": "synthetic_fixture",
+        "factors": {
+          "authored_peak_time_s": 0.5882308160170058,
+          "construction": "wetting",
+          "critical_interval_index": 5,
+          "delay_s": 0.0,
+          "frequency_ratio": 0.5,
+          "heat_W": 0.0,
+          "joint_vertex": 0,
+          "nominal_fill": 0.3
+        },
+        "family": "analytic-continuous-counterexample",
+        "sample_period_s": 0.1,
+        "schema_version": "ae08-case-v1"
+      },
+      "policy": "always",
+      "selection": "Matched authored control;not an independent asset or observation.",
+      "slot_id": "wetting-relaxed"
+    },
+    {
+      "case": {
+        "boundary": [
+          {
+            "acceleration_x_m_s2": 0.0793325508451063,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.0
+          },
+          {
+            "acceleration_x_m_s2": 0.0793325508451063,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.1
+          },
+          {
+            "acceleration_x_m_s2": 0.0793325508451063,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.2
+          },
+          {
+            "acceleration_x_m_s2": 0.0793325508451063,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.30000000000000004
+          },
+          {
+            "acceleration_x_m_s2": 0.0793325508451063,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.4
+          },
+          {
+            "acceleration_x_m_s2": 0.0793325508451063,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.5
+          },
+          {
+            "acceleration_x_m_s2": 0.0793325508451063,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.6000000000000001
+          },
+          {
+            "acceleration_x_m_s2": 0.0793325508451063,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.7000000000000001
+          },
+          {
+            "acceleration_x_m_s2": 0.0793325508451063,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.8
+          },
+          {
+            "acceleration_x_m_s2": 0.0793325508451063,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.9
+          },
+          {
+            "acceleration_x_m_s2": 0.0793325508451063,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 1.0
+          },
+          {
+            "acceleration_x_m_s2": 0.0793325508451063,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 1.1
+          }
+        ],
+        "case_id": "ae08-interval-linear_slosh",
+        "config": {
+          "UA_W_K": 0.0,
+          "consumer": {
+            "max_observation_age_s": 0.3,
+            "minimum_pressure_Pa_abs": 100000.0,
+            "temperature_range_K": [
+              290.0,
+              300.0
+            ],
+            "version": "generic-consumer-v1"
+          },
+          "damping_ratio": 0.05,
+          "fill_fraction": 0.15,
+          "fluid": {
+            "density_kg_m3": 997.0,
+            "heat_capacity_J_kgK": 4180.0,
+            "phase": "single_liquid_incompressible",
+            "pressure_range_Pa_abs": [
+              90000.0,
+              130000.0
+            ],
+            "property_source": "fluid_cards/water-proxy-v1.json",
+            "temperature_range_K": [
+              288.0,
+              303.0
+            ],
+            "version": "water-proxy-v1"
+          },
+          "frame": "tank:x-forward,z-up",
+          "geometry": {
+            "height_m": 0.2,
+            "length_m": 0.6,
+            "orientation": "level",
+            "pickup_height_m": 0.005,
+            "version": "rectangular-v1",
+            "width_m": 0.25
+          },
+          "gravity_convention": "gravity=(0,0,-9.80665); acceleration excludes gravity",
+          "initial_temperature_K": 295.0,
+          "plenum_pressure_Pa_abs": 101325.0,
+          "resistance_Pa_s2_kg2": 30000000.0,
+          "sensor_bias_bound_m": 0.0,
+          "sensor_bias_m": 0.0,
+          "sensor_delay_s": 0.0,
+          "sensor_dropout": false,
+          "thermal_boundary_label": "nominal",
+          "units": {
+            "acceleration": "m/s2",
+            "angular_rate": "rad/s",
+            "flow": "kg/s",
+            "heat": "W",
+            "length": "m",
+            "mass": "kg",
+            "pressure": "Pa_abs",
+            "temperature": "K",
+            "time": "s"
+          }
+        },
+        "evidence_class": "synthetic_fixture",
+        "factors": {
+          "authored_peak_time_s": 1.112114712112823,
+          "construction": "linear_slosh",
+          "critical_interval_index": 11,
+          "delay_s": 0.0,
+          "frequency_ratio": 0.5,
+          "heat_W": 0.0,
+          "joint_vertex": 0,
+          "nominal_fill": 0.15
+        },
+        "family": "analytic-continuous-counterexample",
+        "sample_period_s": 0.1,
+        "schema_version": "ae08-case-v1"
+      },
+      "policy": "always",
+      "selection": "Analytically constructed defect fixture;not a holdout or physical sample.",
+      "slot_id": "linear_slosh-interior"
+    },
+    {
+      "case": {
+        "boundary": [
+          {
+            "acceleration_x_m_s2": 0.07139929576059567,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.0
+          },
+          {
+            "acceleration_x_m_s2": 0.07139929576059567,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.1
+          },
+          {
+            "acceleration_x_m_s2": 0.07139929576059567,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.2
+          },
+          {
+            "acceleration_x_m_s2": 0.07139929576059567,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.30000000000000004
+          },
+          {
+            "acceleration_x_m_s2": 0.07139929576059567,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.4
+          },
+          {
+            "acceleration_x_m_s2": 0.07139929576059567,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.5
+          },
+          {
+            "acceleration_x_m_s2": 0.07139929576059567,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.6000000000000001
+          },
+          {
+            "acceleration_x_m_s2": 0.07139929576059567,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.7000000000000001
+          },
+          {
+            "acceleration_x_m_s2": 0.07139929576059567,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.8
+          },
+          {
+            "acceleration_x_m_s2": 0.07139929576059567,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 0.9
+          },
+          {
+            "acceleration_x_m_s2": 0.07139929576059567,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 1.0
+          },
+          {
+            "acceleration_x_m_s2": 0.07139929576059567,
+            "ambient_temperature_K": 295.0,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0,
+            "heat_W": 0.0,
+            "time_s": 1.1
+          }
+        ],
+        "case_id": "ae08-interval-linear_slosh-relaxed",
+        "config": {
+          "UA_W_K": 0.0,
+          "consumer": {
+            "max_observation_age_s": 0.3,
+            "minimum_pressure_Pa_abs": 100000.0,
+            "temperature_range_K": [
+              290.0,
+              300.0
+            ],
+            "version": "generic-consumer-v1"
+          },
+          "damping_ratio": 0.05,
+          "fill_fraction": 0.15,
+          "fluid": {
+            "density_kg_m3": 997.0,
+            "heat_capacity_J_kgK": 4180.0,
+            "phase": "single_liquid_incompressible",
+            "pressure_range_Pa_abs": [
+              90000.0,
+              130000.0
+            ],
+            "property_source": "fluid_cards/water-proxy-v1.json",
+            "temperature_range_K": [
+              288.0,
+              303.0
+            ],
+            "version": "water-proxy-v1"
+          },
+          "frame": "tank:x-forward,z-up",
+          "geometry": {
+            "height_m": 0.2,
+            "length_m": 0.6,
+            "orientation": "level",
+            "pickup_height_m": 0.005,
+            "version": "rectangular-v1",
+            "width_m": 0.25
+          },
+          "gravity_convention": "gravity=(0,0,-9.80665); acceleration excludes gravity",
+          "initial_temperature_K": 295.0,
+          "plenum_pressure_Pa_abs": 101325.0,
+          "resistance_Pa_s2_kg2": 30000000.0,
+          "sensor_bias_bound_m": 0.0,
+          "sensor_bias_m": 0.0,
+          "sensor_delay_s": 0.0,
+          "sensor_dropout": false,
+          "thermal_boundary_label": "nominal",
+          "units": {
+            "acceleration": "m/s2",
+            "angular_rate": "rad/s",
+            "flow": "kg/s",
+            "heat": "W",
+            "length": "m",
+            "mass": "kg",
+            "pressure": "Pa_abs",
+            "temperature": "K",
+            "time": "s"
+          }
+        },
+        "evidence_class": "synthetic_fixture",
+        "factors": {
+          "authored_peak_time_s": 1.112114712112823,
+          "construction": "linear_slosh",
+          "critical_interval_index": 11,
+          "delay_s": 0.0,
+          "frequency_ratio": 0.5,
+          "heat_W": 0.0,
+          "joint_vertex": 0,
+          "nominal_fill": 0.15
+        },
+        "family": "analytic-continuous-counterexample",
+        "sample_period_s": 0.1,
+        "schema_version": "ae08-case-v1"
+      },
+      "policy": "always",
+      "selection": "Matched authored control;not an independent asset or observation.",
+      "slot_id": "linear_slosh-relaxed"
+    }
+  ]
+}

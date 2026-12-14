@@ -1,0 +1,10 @@
+{
+  "version": "ae08/guarded-feed/1.0.0",
+  "predecessor": "ae08/interval-compliance/1.0.0",
+  "reason": "The predecessor conditions on an unchanged held-flow tape that may violate constraints internally; its mass is not constructive admitted delivery.",
+  "new_scope": "Recompute full requested flow with a predictive prefix proof and permanent zero-flow closure. Recompute mass and thermal state after closure; preserve unmet demand and domain-limited continuation.",
+  "changes_to_predecessor": false,
+  "predecessor_first_outcomes_preserved": true,
+  "new_observations_or_holdout": false,
+  "postseal_corrections": []
+}

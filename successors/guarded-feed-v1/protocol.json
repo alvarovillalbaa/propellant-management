@@ -1,0 +1,36 @@
+{
+  "version": "ae08/guarded-feed/1.0.0",
+  "status": "predeclared_exploratory_protocol",
+  "question": "Can an ideal predictive latching guard construct an admitted continuous water-proxy outflow trajectory, and what scheduled demand remains unmet?",
+  "case_selection": "Exact thirteen already exposed parent inputs. No new observation, fitted parameter, holdout or prevalence estimate.",
+  "registered_slots": ["nominal", "warm-consumer", "last-temperature-crossing", "insufficient-pressure", "outside-fluid-domain", "last-inventory-domain-exit", "zero-delivery-comparator", "pressure-interior", "pressure-relaxed", "wetting-interior", "wetting-relaxed", "linear_slosh-interior", "linear_slosh-relaxed"],
+  "guard_depths": [8, 12],
+  "maximum_intervals": 256,
+  "maximum_report_bytes": 8388608,
+  "delivery_tolerance_kg": "1e-12",
+  "energy_balance_absolute_cap_J": "1e-40",
+  "independent_RK4_substeps": [64, 128],
+  "independent_RK4_tolerances": {
+    "mass": "1e-11",
+    "temperature": "1e-7",
+    "eta": "1e-8",
+    "velocity": "1e-8",
+    "heat": "1e-5",
+    "outflow": "1e-5"
+  },
+  "delivery_resolution_comparison": "Record both policy variants separately, all closure/halt times, exact mass changes and unchanged/changed service labels. No monotonicity, optimality or universal impossibility hypothesis is imposed.",
+  "physical_validation": false,
+  "operational_readiness": "not_established",
+  "hardware_or_operating_authority": "none",
+  "limits": [
+    "Conditional inherited rigid rectangular-tank, constant-property water-proxy equations, fixed initial slosh frequency and exact parameters/state. No physical delivery or readiness validation.",
+    "Perfect model and held current-interval inputs permit predictive prefix proofs. No qualified observer, sensing delay, closing delay, actuator dynamics, throttling, restart or control optimum.",
+    "Flow executes only over proved closed prefix covers. An unproved leaf triggers conservative latching at its left endpoint; its interval is not a first physical-event enclosure.",
+    "Rejected point witnesses are hypothetical continuation under proposed flow, never executed flow or physical measurements. Interval dependency can produce an early closure.",
+    "Consumer constraints apply while positive flow is proposed. Domain constraints always apply; an unproved zero-flow prefix stops model continuation. All remaining scheduled demand is retained as unmet.",
+    "Two depth variants are different policies. RK4 64/128 controls check the executed switched equations, not physical waveform validity or formal interval correctness.",
+    "Independent rational accounting and floating equation controls coexist with shared directed interval arithmetic, analytic derivation and policy reconstruction. No independent formal checker.",
+    "All thirteen inputs and prior failures are exposed and preserved. No new holdout, measurements, fuel, hydrogen, phase change, ignition, hardware or operating authority.",
+    "No new installation, dependency, copied source export, fresh-install proof, publication or recovered-laptop merge; Storage Guard remains binding."
+  ]
+}

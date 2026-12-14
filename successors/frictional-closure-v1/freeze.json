@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "fea4dcd642be2304abd2d6e72918c7ca8423b2f9c4d23b2fb4992d3b9d526005",
+    "independent.py": "9590141760381be701c8ec82b3779611d69875cd76da7a5bdc15a4ec06846e95",
+    "kernel.py": "015feca1a0f4c2387b49a31dde3c8cf90d3a18c763383889e9e2a0f144762195",
+    "protocol.json": "64fd18b5f60387bdfa2892a85c74209854d0164084cf94f257972ed3e446dd27",
+    "record.py": "afdd706869eb63fe969fc9f232fa0eaae82830a3d3eb759bed4a61bd3a1bbcd4",
+    "reference.md": "277729537cc185c7335124c845daa02cd202b5f4ea2937ee84a570f9b310777f",
+    "source-binding.json": "7f013a3cc7d5f21b8df0e9e2a7d9b26c7077b04e98f1c7e98424f52bfbbd4ac4",
+    "source.py": "8d5cd222705dd8fa72e695bd65e2bc4b05619be230c6bb37a02dbe27546e39c8",
+    "study.py": "fee96affcde087ed9aeae0bb240154314033c5558c6fea559f0fc7eecd2b2a4b",
+    "tests/unit/test_frictional_closure.py": "e34a0c46194615187e6c9ef39785fa4035d5a9b56339ad31de8891a2dfcc7441"
+  },
+  "recorded_at": "2026-11-22T11:44:24.868569+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "ae08/frictional-closure/1.0.0"
+}

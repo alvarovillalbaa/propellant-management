@@ -1,0 +1,18 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "fd707005cdb890a17a4d71944eb035cbb3b758e9f377f530e0efe54eadd744f7",
+    "kernel.py": "cfab2a8f4b327b86602615c56334b0dadd193639be1718f625b0cdbbe37f528c",
+    "protocol.json": "c0d032460a2a06b4e18ce9759d39e621618215c234f299f8c30bb94a9b78436d",
+    "record.py": "905f0cb16c9a37662eb2b0f23b3084e1bd2e066e654d53e1f1ee519816b0fc7f",
+    "reference.md": "e4653c85753a92bad64e5fee291fed7267f8b281cc27a02086bcc79c5e6c1a8f",
+    "source-binding.json": "114266b82bfcdd836b104d8dc418e501a0cfd01271c4774f7855e21ce6afd635",
+    "source.py": "4fc3be8dd726223573e22d7e717c85a7961e0d443900e8c631b712020da22cff",
+    "study.py": "682695f270dfbe8ce2f05a5e7993754eaace4f26c56d7f580187bf4926880f7f",
+    "tests/unit/test_damped.py": "01b234c67b2adbbce427899397cd898b119206c7a46951c3ebf7c4063d83cc48"
+  },
+  "recorded_at": "2026-11-22T00:09:30.772542+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "ae08/damped-tail/1.0.0"
+}

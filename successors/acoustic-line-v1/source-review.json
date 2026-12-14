@@ -1,0 +1,14 @@
+{
+  "reviewed_at": "2026-11-19",
+  "title": "Transient pressure response in a fluid system as a vibrating valve closes",
+  "author": "Cecil A. Ponder Jr.",
+  "report": "NASA TM X-53206",
+  "published": "1965-02-05",
+  "metadata_url": "https://ntrs.nasa.gov/citations/19650009673",
+  "pdf_url": "https://ntrs.nasa.gov/api/citations/19650009673/downloads/19650009673.pdf",
+  "inspected_scope": "Official NTRS metadata,PDF title/abstract,history and analysis on uniform-line equations and reservoir/valve boundary characteristics,printed pages3..9.",
+  "rights_metadata_observed": "Public;work of US government,public use permitted according to NTRS metadata. No experimental records were acquired or imported.",
+  "use": "Context only. New equations are an explicitly lossless linear mass-flow idealization;no geometry,property,measurement,vibration law or historical unit coefficient is copied.",
+  "downloaded_source_archive_bytes": 0,
+  "novel_general_theorem_claim": false
+}

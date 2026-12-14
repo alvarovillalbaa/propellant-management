@@ -1,0 +1,23 @@
+{
+  "version": "ae08/box-pressure/1.0.0",
+  "question": "What normalized pressure upper bounds hold everywhere and for all time after each unchanged nominal closure over all4250registered continuous geometry-error boxes?",
+  "cohort": "Same34nominal BOX/TRIANGLE profiles,17geometries,850accepted point fields,425point pairs,85older roles and4250continuous T/theta/rboxes. Retain all17000old energy decisions. No new field or future wave trajectory is computed.",
+  "registration": "Local theory,code,inputs and authored controls frozen before complete new pressure matrix. All old source and outcomes exposed. No external preregistration,independent empirical holdout,measurement or new source body.",
+  "pressure_caps": ["0", "1/1000", "1/100", "1/10"],
+  "closing_density": "Use the unchanged pulse-weighted BOX uniform[0,L] or TRIANGLE convolution of two uniforms,L=2. Compute exact extended-density variation,including endpoint atoms for BOX. Accepted nominal densities have unit mass and are nonnegative.",
+  "gradient_theorem": "For the actual lossless unitary group and instantaneous-stop state norm sqrt(J),convolution with compact BV density f belongs to the generator domain;its generator norm is bounded by sqrt(J)*TV(Df). Compare with the actual-geometry cancelling density from the same base. F/E0<=min(Vnominal^2,D1^2),where D1bounds TV(Dk0-Dk1). This also covers signed algebraic cancelling densities;they are not commands.",
+  "derivative_translation": "For positive shift d,BOX derivative-measure distance is4/L,with exact0atd=0. TRIANGLE derivative L1distance is4min(d,L)/L^2. Coefficient-change contribution is r0*er*(2/L). Delay deviations are inherited da=theta0*eT+eTheta*(1+eT),db=(1-theta0)*eT+eTheta*(1+eT),dT=eT. D1=r0*er*2/L+abs(1-r0)/4*(S1(2da)+S1(2db))+(1+r0)/4*S1(2dT).",
+  "ordinary_energy": "Reuse and independently recompute unchanged parent E/E0<=min(1,D0^2),including the correlated total-transit delay. No point sample replaces a continuous bound.",
+  "geometry": "Actual J=1,Qinitial=1,nominal total transit=1. Whole-box Zmax is the exact maximum of max(r,1)/(T*(r*theta+1-theta));eight rational corners attain it. Audit uses separate r<=1/r>=1 monotonic branches.",
+  "pressure_theorem": "With e=E/E0upper,v=F/E0upper and actual J=1,E0=1/2,pressure^4<=min(v^2,4*Zmax^2*e*v). This combines the inherited continuous-position invariant inequalities. Compare against the coarser Vnominal-only derivative bound;do not claim a sharp trajectory maximum or continuous-k optimum.",
+  "decisions": "At every unchanged cap: CERTIFIED_CONTINUOUS_BOX_ALL_TIME if upper4<=cap^4;else REFUTED_AT_REGISTERED_CLOSURE if any accepted exact point inside the box has closure pressure>cap;else UNRESOLVED. Preserve every role. Old point pressure uppers do not certify boxes.",
+  "point_controls": "Check every eligible membership against all850accepted exact point energies,gradient energies and closure-pressure lower witnesses in place. This is finite consistency checking of the new universal derivation,not independent physical evidence or numerical regeneration of old fields.",
+  "smoothing": "Same source pulse weights and L. TRIANGLE is BOX convolved with uniform[0,L],so actual E,F and all-time postclosure pressure supremum are nonincreasing at every actual geometry. New analytic upper bounds are compared separately;no strict actual pressure reduction is claimed. Nominal duration increases4to6.",
+  "arithmetic": "Exact rational arithmetic. Primary density jump/slope sweep and corner impedance extrema;independent audit uses direct piecewise base evaluation,absolute derivative translation integration,branch monotonicity and complete source/decision reconstruction. Shared Fraction/strict JSON and written theory disclosed.",
+  "units": "Normalized model values only:time in nominal total-transit units,actual J=1 and initial total flow=1. Pressure reference is actual inertance times initial flow divided by nominal total transit. No dimensional Pa,Joules or measured tolerance follows.",
+  "limits": "No pressure during command,sharp positive trajectory peak,calibrated uncertainty,physical geometry/valve/material qualification,friction,cavitation,phase/wall effects,native consumer admission,hardware action or operating authority.",
+  "resources": {"phase_wall_seconds": 300,"maximum_report_bytes": 12582912,"maximum_new_evidence_bytes": 25165824},
+  "physical_validation": false,
+  "new_measurements": 0,
+  "operating_authority": "none"
+}

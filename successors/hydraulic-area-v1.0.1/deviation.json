@@ -1,0 +1,10 @@
+{
+  "change": "Primary grids 128/256/512 become 512/1024/2048, a fourfold resolution increase. All physical code, cases, K matching, references, tolerances, source horizons and exclusions remain unchanged.",
+  "first_independent_sha256": "3cf8b4f857c2cfd2cd2a0ba52735f5377b8fd2203c93f2975abf0d747d5c4d94",
+  "first_primary_sha256": "b229fb712c2893514e9d8b6bfb99806578b50c1348e29dcd734ddfb6d86bf5fd",
+  "interpretation": "Numerical correction on reused exposed inputs; no new physical or independent confirmation.",
+  "parent": "ae08/hydraulic-area/1.0.0",
+  "post_outcome_model_or_tolerance_change": false,
+  "reason": "Two primary 128-vs-512 enthalpy comparisons exceed the frozen 1e-4 J threshold in pressure-interior depth12 at 5 and 20 ms. The 256-vs-512 comparisons pass, as does the separate midpoint audit.",
+  "version": "ae08/hydraulic-area/1.0.1"
+}

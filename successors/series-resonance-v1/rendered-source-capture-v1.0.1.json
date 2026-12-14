@@ -1,0 +1,32 @@
+{
+  "all_selected_tables_exposed_before_freeze": true,
+  "corrects": "rendered-source-capture.json",
+  "corrects_sha256": "09b436e7ea51744b84787d0e2e40641ae400799332e44e71a6b524126d20a5a0",
+  "deviation": "The first receipt said exactly as returned. apply_patch appended one LF to each export. Both first stored files/receipt remain unchanged;this correction explicitly records that serialization difference before any scientific freeze or matrix.",
+  "independent_transcription_review": false,
+  "new_measurements": 0,
+  "original_publisher_body_acquired": false,
+  "primary_time_series_acquired": false,
+  "publisher_body_digest_authenticated": false,
+  "recorded_at": "2026-11-19T09:14:04.616686+00:00",
+  "rows": [
+    {
+      "path": "source/tables-web-export.txt",
+      "serialization_change": "one appended LF;exact string comparison against retained web tool return verified separately",
+      "stored_bytes": 25538,
+      "stored_sha256": "2ae5b69ea742dabc56cde295cd5c1e28b127152aea9905ff4d65283bf71fc340",
+      "tool_output_bytes": 25537,
+      "tool_output_sha256": "b71c6176173d91e9a20f47454eca5847bfb0d8a4e1af5ca123180c91402d935a"
+    },
+    {
+      "path": "source/context-web-export.txt",
+      "serialization_change": "one appended LF;exact string comparison against retained web tool return verified separately",
+      "stored_bytes": 34582,
+      "stored_sha256": "1fd9d62ef45635f21f4e0dcb377a032a61d8c610489862410043a73542a9d128",
+      "tool_output_bytes": 34581,
+      "tool_output_sha256": "8a0e504a39f3e9e4183ef035121c8daebe4df71870ae0d8b4e9ace9dfa1cfdd0"
+    }
+  ],
+  "status": "NORMALIZED_WEB_EXPORT_CAPTURED",
+  "version": "1.0.1"
+}

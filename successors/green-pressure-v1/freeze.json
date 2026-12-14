@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "0196b6ba05f420d0584a6d45dbeedb85cbcf4a171bf8ad482ceac41fbb77d679",
+    "audit.py": "8922b8c4348310501179118176ea6a2da35a6648bf88df8196337749f4c24ad6",
+    "kernel.py": "c10ee24fd6bece7961ec59a0a2903eb44b9578ea8474405f2825ce40481ec389",
+    "protocol.json": "16fce80f31061ef85dfc9d3f40fad6893593fe181b9533713a7dd956c6633bab",
+    "record.py": "f7575ece9ec1801370a7533b7325495a6690f4e439d810c5ab7e485127389f94",
+    "reference.md": "8dc249aedc4ae4dd17857f265116778d4415a4eaf8375c173ee283c498ed2b3f",
+    "source-binding.json": "11c23deb32dcb2740eb65809b0a670a1cb481506b294cf8d13edd2ceb44626ee",
+    "source-review.json": "21590f404ae1f6464e2a73997b979f0be06defde7d208bae59db731d051a9290",
+    "study.py": "a5848754f7691f754d144ac0959dc840977c0631fce19bb53dd982457ba78c1b",
+    "tests/unit/test_green.py": "642ee8614c71c43d1b82fa0135667db9ab8dac595e6588d4fa300b834e799633"
+  },
+  "parent_outcomes_exposed": true,
+  "recorded_at": "2026-11-20T19:33:00.725357+00:00",
+  "version": "ae08/green-pressure/1.0.0"
+}

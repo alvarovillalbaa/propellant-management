@@ -1,0 +1,18 @@
+{
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "25ee2a3c2bd954cc93e6ba96344a838febd2b5dbe94baafa412b45ca1c13b451",
+    "audit.py": "5228ce9595e189df3d0bb0811a84d344fb10ebc000af888cd1e699cf21d12727",
+    "common.py": "2cc58a976784ce502a23ad57a15f1d42863d2e1633d0dd77fcc0e104d5d71b34",
+    "line.py": "71cdbf327bdae704b74b921944324b301a925ac73a156f255af8ef994e9981f3",
+    "protocol.json": "d4e432f0ac432bb8438bcd92574380b7c01a7d66e875d140ff5fb9b465b7d5cd",
+    "reference.md": "fda7c769208df62e38a7099b554ec263de200b7720db73039575ccadd8e57bff",
+    "source-binding.json": "6989167e376ac940424d6ac3e76916245dbdb0b89bb309b2fe2ec09bf18e441b",
+    "source-review.json": "e7bd009f7b633ec218fd9c73226cdd3d0a3efa543dbe9c61032c15283cb84a79",
+    "study.py": "a168705fef26632079c246a9a62970ed96a3d4c45d06f685db84978511ccba56",
+    "tests/test_line.py": "e2a3a41c284927013e37bdadea68029ee0e0c026f357af3cf762f5688b9238d1"
+  },
+  "local_freeze_before_first_capture": true,
+  "recorded_at": "2026-11-18T23:32:18.895256+00:00",
+  "version": "ae08/acoustic-line/1.0.0"
+}

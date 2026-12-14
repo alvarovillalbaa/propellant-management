@@ -1,0 +1,20 @@
+{
+  "all_prior_results_exposed": true,
+  "before_first_complete_cancellation_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "da1888873a8b2d309d4c16f13a7901a82767892f94160de7ecab251dc60fe067",
+    "audit.py": "4ffc59d4af357e66227d882e14453155bac263a15045aed9f63fdad55ad06676",
+    "kernel.py": "1bd74b6482d943a6aaa51015032784f7d2ffe57b12e9ac7321d1d39eae45608d",
+    "protocol.json": "d7203b86d7d1662e24aab4feda7025a452d6f85d593889b03fe35ef991e688f6",
+    "record.py": "b18083f9f29c21d5488606cbc725e0e56b53fe75c9695339d702aa9a139fb425",
+    "reference.md": "78a8c47e396c1bdcf78524913d85f84d0fb81001681fa894fd081434cc955b38",
+    "source-binding.json": "129d1fbee4e7c7fb5d4004839b0087359eea40a37a79b0ae827ddd5e76e5da3d",
+    "source-review.md": "5fb6ca8ec1adf7ad29d6983d664c225dd80fc1a48aa272f1aa334aa3406a11c8",
+    "sources.py": "b5d477cff83c2c83861306ad9e2fcd821bf35b6e1d92d7b5b773786baa354754",
+    "study.py": "f37f8680b1a11d595e2c764f20fa1ea480b245ad4b2b9d1bdf53e32bb01f6ec0",
+    "tests/unit/test_cancel.py": "210498e36596a659c293581bb0a36a8ae76fe117c327cb509128c7ab3e92f9ae"
+  },
+  "recorded_at": "2026-11-20T23:23:20.488050+00:00",
+  "version": "ae08/wave-cancel/1.0.0"
+}

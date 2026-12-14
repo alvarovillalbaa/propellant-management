@@ -1,0 +1,15 @@
+{
+  "owner_files": {
+    "AGENTS.md": "f64b9de1292a3220be78b054c0202fe35626f95b6c34be509c8e47c26a7b88d8",
+    "docs/references/method.md": "27f71307afb49fce1a8f6623bb7185207aef6391d38131d2cf51a547f7656dd8",
+    "docs/results/2026/11-19/area-valve-findings.md": "2a66e64a7faa127694b186a83ad6b8b8cc28464c3ba67add85ff0d3977157e69",
+    "experiments/main-v2-protocol.json": "ed9ace6d511a7a44c08a40a79c44b1d273d821a748722edcf7de24f8ab0266fe",
+    "successors/acoustic-line-v1/freeze.json": "df35b0fb772f9846bdba83dcf399f9cb5b7cad4feeb9cbd18a77b71e5d462ceb",
+    "successors/acoustic-line-v1/reference.md": "fda7c769208df62e38a7099b554ec263de200b7720db73039575ccadd8e57bff",
+    "successors/acoustic-line-v1/results/study.json": "4ba41f6f6ad34e0daa45c611b77f024274d83750c572eb60eec9a86dfb3cda41",
+    "successors/area-valve-line-v1/freeze.json": "0318f8ac659aee295c644c5a828da2d27f7f370f78734ef2f1fa33f006724be5",
+    "successors/area-valve-line-v1/protocol.json": "e9cbcd0d3e8cc8d425be74afa4d8cdf6bfe990ca0ab126d65f9b6d5a0e0ee0de",
+    "successors/area-valve-line-v1/results/study.json": "4f03bde429eff1af77b137ec03385d0c08821167c09b3a1da0eecbb2cb02197a"
+  },
+  "scope": "Prior uniform-line/valve/tank models and negative observer remain unchanged. New two-section first-mode model consumes normalized printed source quantities only;no raw time-series,physical parameter fit or native admission."
+}
