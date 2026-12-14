@@ -1,0 +1,142 @@
+{
+  "CSV_rows": {
+    "green-pressure-candidates.csv": 612,
+    "green-pressure-caps.csv": 255,
+    "green-pressure-cases.csv": 85,
+    "green-pressure-contrasts.csv": 120,
+    "green-pressure-kernels.csv": 153
+  },
+  "CSV_sha256": {
+    "green-pressure-candidates.csv": "ae14b836836179465752738039e01ec3a8bce3574c3b0287d04f262045d001fc",
+    "green-pressure-caps.csv": "850219b08ca5e68130cc558c8a9770436496dfc9b90bca2ee7e0e799c19dca40",
+    "green-pressure-cases.csv": "04f2791cf05357d98061f43678bb6ffcaf867eb7b0dd9722267b54532edee69c",
+    "green-pressure-contrasts.csv": "b6b49756210c77115fc89463c76bfa5200f90b2abbd5f15714e140e9f491954f",
+    "green-pressure-kernels.csv": "363c1e0af289d3d43a894b6853c118b8072ea9ba1039fabbff2b724658488a83"
+  },
+  "audit_sha256": "6217043311cdc265601864be9f89b53671c4b364c6b2fb4cdaa3b1a663718d6d",
+  "counts": {
+    "candidate_bounds": 612,
+    "cap_decisions": 255,
+    "cap_statuses": {
+      "ALL_TIME_BOUND_WITHIN_CAP": 110,
+      "INCONCLUSIVE_BOUNDS": 11,
+      "NO_H1_UPPER_BOUND_FOR_STEP": 18,
+      "REFUTED_BY_FINITE_SNAPSHOT": 116
+    },
+    "cases": 85,
+    "continuous_kernel_cover_cells": 39168,
+    "field_bodies_reopened_in_place": 85,
+    "finite_ramps": 68,
+    "geometries": 17,
+    "kernel_cards": 153,
+    "new_Green_cap_certificates": 8,
+    "new_Green_order_certificates": 0,
+    "order_relations": {
+      "LEFT_STRICTLY_ABOVE_RIGHT": 8,
+      "ORDER_UNRESOLVED": 24,
+      "UPPER_UNAVAILABLE_FOR_STEP": 8
+    },
+    "steps": 17,
+    "strictly_improved_pressure_upper_bounds": 32,
+    "uniform_relations": {
+      "LEFT_STRICTLY_ABOVE_RIGHT": 24,
+      "ORDER_UNRESOLVED": 24,
+      "RIGHT_STRICTLY_ABOVE_LEFT": 16,
+      "UPPER_UNAVAILABLE_FOR_STEP": 16
+    }
+  },
+  "freeze_sha256": "04a5d77df829e3a5537e459b75846a556d078381b130af5c2575bddce92c2c7d",
+  "limits": {
+    "actual_all_time_pressure_supremum_identified": false,
+    "continuous_k_optimization": false,
+    "dimensional_surge_or_Joules": false,
+    "formal_proof_checker": false,
+    "native_tank_consumer_admission": false,
+    "new_PDE_trajectory_generated": false,
+    "new_measurements": 0,
+    "operating_authority": "none",
+    "parent_PDE_invariants_reused": true,
+    "physical_validation": false,
+    "physical_valve_or_noise_calibrated": false,
+    "preclosure_pressure_bound": false,
+    "source_body_authenticated": false,
+    "step_H1_upper_bound": false
+  },
+  "new_caps": [
+    {
+      "Green_root_outward": [
+        "1.959206813662",
+        "1.959206813663"
+      ],
+      "cap": "2",
+      "case_id": "run1:method1:REVERSED_AUTHORED:1/4",
+      "selected_k": "2"
+    },
+    {
+      "Green_root_outward": [
+        "1.958586379565",
+        "1.958586379566"
+      ],
+      "cap": "2",
+      "case_id": "run1:method2:REVERSED_AUTHORED:1/4",
+      "selected_k": "2"
+    },
+    {
+      "Green_root_outward": [
+        "1.959423083295",
+        "1.959423083296"
+      ],
+      "cap": "2",
+      "case_id": "run2:method1:REVERSED_AUTHORED:1/4",
+      "selected_k": "2"
+    },
+    {
+      "Green_root_outward": [
+        "1.959392489346",
+        "1.959392489347"
+      ],
+      "cap": "2",
+      "case_id": "run2:method2:REVERSED_AUTHORED:1/4",
+      "selected_k": "2"
+    },
+    {
+      "Green_root_outward": [
+        "1.958888037821",
+        "1.958888037822"
+      ],
+      "cap": "2",
+      "case_id": "run3:method1:REVERSED_AUTHORED:1/4",
+      "selected_k": "2"
+    },
+    {
+      "Green_root_outward": [
+        "1.958919252970",
+        "1.958919252971"
+      ],
+      "cap": "2",
+      "case_id": "run3:method2:REVERSED_AUTHORED:1/4",
+      "selected_k": "2"
+    },
+    {
+      "Green_root_outward": [
+        "1.959649406838",
+        "1.959649406839"
+      ],
+      "cap": "2",
+      "case_id": "run4:method1:REVERSED_AUTHORED:1/4",
+      "selected_k": "2"
+    },
+    {
+      "Green_root_outward": [
+        "1.959073828756",
+        "1.959073828757"
+      ],
+      "cap": "2",
+      "case_id": "run4:method2:REVERSED_AUTHORED:1/4",
+      "selected_k": "2"
+    }
+  ],
+  "status": "PASS",
+  "study_sha256": "64c02151f8a77252562ff7178d68f84e8dd4d8c389dfd4eb723cbbadb42e8865",
+  "version": "ae08/green-pressure/1.0.0"
+}

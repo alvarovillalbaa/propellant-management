@@ -1,0 +1,51 @@
+{
+  "artifact": {
+    "path": "green-pressure-clarification.artifact.json",
+    "sha256": "0f6c1a3a2b2f308636761d09229dec9ad31b38beb77133ef2cc43eeac8d05f80"
+  },
+  "checks": [
+    {
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        },
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "tamper": "hash"
+    },
+    {
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "version.mutable",
+          "message": "Mutable aliases do not identify an immutable version",
+          "path": "/producer_version"
+        }
+      ],
+      "tamper": "producer"
+    },
+    {
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Green_enclosure_units",
+          "path": "units"
+        }
+      ],
+      "tamper": "units"
+    }
+  ],
+  "clarification_freeze_sha256": "8e8d1cd35b10403f3054d7a2cba5e973834898e30f188ca8975c4eec23d895ab",
+  "created_at": "2026-11-20T19:38:12.885058+00:00",
+  "kernel_inclusion_readbacks": 153,
+  "scientific_bytes_or_decisions_changed": false,
+  "status": "PASS",
+  "structured_tamper_refusals": 3
+}

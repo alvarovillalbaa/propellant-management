@@ -1,0 +1,44 @@
+{
+  "computed_gzip_header": [
+    31,
+    139,
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    19
+  ],
+  "computed_payload_sha256": "b0a9a155be0c7565893f0e8fc8f177df34a526e5e95c26f96701296155cba6d1",
+  "computed_runs": 1296,
+  "decoded_payload_sha256": "b0a9a155be0c7565893f0e8fc8f177df34a526e5e95c26f96701296155cba6d1",
+  "diagnostic_source_sha256": "78e9bb35e26fce60a23be1d372e8829d0c61510e84821d3e1827bc84490d15ee",
+  "different_byte_offsets": [
+    9
+  ],
+  "frozen_raw_ledger_sha256": "67d81e286085dc32528811bbf8ba2b4f8879758fd59825efa8bb68887c36f705",
+  "new_physical_evidence": false,
+  "original_runner_or_byte_guard_changed": false,
+  "out_of_domain_probes": 5,
+  "python_version": "3.12.14",
+  "raw_gzip_equal": false,
+  "schema_version": "ae08/native-ledger-payload-diagnostic/1.0.0",
+  "scope": "New read-only diagnostic;does not relabel the original Python3.12compressed-byte replay refusal as a pass.",
+  "source_or_old_payload_written": false,
+  "status": "PASS_payload_comparison_only",
+  "stored_gzip_header": [
+    31,
+    139,
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    255
+  ],
+  "uncompressed_bytes": 279834810
+}

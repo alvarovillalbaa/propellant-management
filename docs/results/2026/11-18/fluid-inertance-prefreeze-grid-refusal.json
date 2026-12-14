@@ -1,0 +1,72 @@
+{
+  "change": "Before freeze, use512/1024/2048 primary log steps per unit. No numerical tolerance, forcing, parameter, source row or physical result changes.",
+  "failed_control_receipt": "docs/results/2026/11-18/fluid-inertance-development-coefficient-checks.json",
+  "prior_protocol": {
+    "absolute_tolerances": {
+      "eta_m": 1e-09,
+      "flow_kg_s": 1e-09,
+      "mass_kg": 1e-09,
+      "mechanical_energy_J": 1e-08,
+      "outflow_kg": 1e-11,
+      "pressure_Pa": 0.0001,
+      "temperature_K": 1e-07,
+      "thermal_energy_J": 0.0001
+    },
+    "checks": "Authored constant-head closed-form flow and endpoint-pressure controls; full mesh refinement; distinct dimensional-q 3/8-rule RK4 with separate motion equations and independently reconstructed parameters; Decimal80 mass/thermal/kinetic-work accounting and scalar endpoint/root checks; complete source-row and digest validation; FND integrity/tamper controls; exact phase replay on existing 3.11/3.12 runtimes.",
+    "coordinates": "s=-log(u), z=q/(q0*u). z'=z+(h-(kl*u^2+kv)*z^2)/r, h=H/H0. Other inventory and energy derivatives include dt/ds=tau*u. Source primitive binary64 values are interpreted as reals; r/tau are authored rationals. Derived coefficient algebra is exact in the conditional comparison certificates; numerical stages use nearest binary64 approximations. Head uses the same initial anchored affine source law. Remainder bounds do not enclose cumulative ODE or coefficient-rounding error.",
+    "explicit_scalar_inheritances": 98,
+    "failure_policy": "Freeze source, settings and tests before full capture. Retain every scheduled error, negative and out-of-domain continuation. Any correction needs a successor and deviation; do not alter old models or thresholds after outcomes.",
+    "flow_domain": "Prove a positive all-tail head lower comparison using the source analytic motion bound and a passive-flow barrier. Retain any failure of that admission as NOT_IN_POSITIVE_HEAD_MODEL; never silently clip flow or omit a scheduled row.",
+    "horizon_policy": "Stop at the known horizon for truncated closures. For complete closures integrate to s=32 and retain conditional algebraic remainder bounds for mass, time and kinetic/work ledgers. Those bounds do not enclose accumulated ODE error; separate numerical refinement/reference checks own that question. Report the analytic zero-flow/full-closure limit and valve-inlet left limit separately from the finite cutoff samples.",
+    "inertia_time_over_closing_time_exact": [
+      "1/100",
+      "1/10",
+      "1",
+      "10"
+    ],
+    "initial_resource": "Every positive J adds explicitly reported initial column kinetic energy J*q0^2/(2*rho). Comparisons are model-mechanism sensitivities, not free-energy savings or matched-asset control improvements.",
+    "log_checkpoint_divisions": 16,
+    "log_cutoff": 32,
+    "maximum_primary_report_bytes": 8388608,
+    "mechanical_relative_tolerance": 1e-08,
+    "mechanical_roundoff_floor_J": 1e-14,
+    "model": "Constant-density uniform rigid-column mass-flow inertance J=L/A. J*dq/dt=H-(R+K/u^2)*q^2, with linear area opening u=1-(t-command)/tau and source q0 at the same command. J=r*tau*H0/q0 is an authored effective line card, not an identified geometry. All source tank, thermal, slosh, line/valve loss, service, forcing and known-horizon values remain fixed.",
+    "new_inertial_tails": 128,
+    "new_measurements": 0,
+    "operating_authority": "none",
+    "outflow_relative_tolerance": 1e-08,
+    "paired_mass_descriptive_guard_kg": 1e-09,
+    "phase_wall_limit_s": 900,
+    "physical_boundary": "No line length, area or acoustic wave speed is identified. Rigid-column versus acoustic applicability is unresolved for every row. Valve-inlet pressure is not downstream consumer pressure; there is no distributed water-hammer, cavitation, compressibility, component rating, line thermal response or physical readiness claim. Mathematical continuation outside the proxy fluid/tank domain remains flagged.",
+    "physical_checkpoint_divisions": 16,
+    "physical_validation": false,
+    "pressure_relative_tolerance": 1e-07,
+    "primary_log_steps_per_unit": [
+      128,
+      256,
+      512
+    ],
+    "question": "Does a small initial fluid-inertia time relative to the same valve-area closure time justify the quasi-steady tail approximation, including discharge, stored kinetic energy and valve-inlet pressure?",
+    "reference_log_steps_per_unit": [
+      512,
+      1024
+    ],
+    "registration": "Exploratory mechanism study after all hydraulic-area-v1.0.1 outcomes are exposed. Identical eight command seeds and 32 positive closing tails; no new observations or untouched confirmation.",
+    "resources": "Existing standard-library runtimes only; no installation, large build, source-tree copy, scientific payload duplication, physical operation, deployment or publication. Source export and archived-source extraction remain storage-gated.",
+    "retained_quasi_steady_tails": 32,
+    "scheduled_rows": 258,
+    "source_contract": "source-binding.json",
+    "version": "ae08/fluid-inertance/1.0.0"
+  },
+  "prior_protocol_sha256": "6d94160d30bbf21bbe21a1fd896d464fddfec63ce94ad0aa5cf1d4f9a77e150d",
+  "reason": "Authored constant-head r=0.01 control: original128/256/512 mesh misses fixed flow, enthalpy and outflow budgets. No full source-matrix outcome has been computed.",
+  "source_sha256": {
+    "admission.py": "de0f9bfc3dee09f1d57ff053204dc2d20c5a8b5ea2d2bf3b29fd0e3e18bd9b88",
+    "column.py": "453e2f021812a06aeb5c15e1ab37b5aee15e62683f7459e131a11bd191c36f67",
+    "reference.py": "a4d23024c7c36ad75b99a7777bc717ca432e84dd1c1b80b8e1cda77115bc125d",
+    "remainder.py": "c2ec234799332ede26591310c1f135aecb51050160d834a130f10da90028f926",
+    "study.py": "62ac31f70233a54269ab36dc4c4e611b7c1ae94eba40673501f2aa5001a54b4f",
+    "tests/test_column.py": "ad599d4db4ef678155c3cd9e924771164c0914e85b5f75ab546f3582232df371"
+  },
+  "status": "PRESERVED_PREFREEZE_GRID_REFUSAL"
+}

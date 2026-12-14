@@ -1,0 +1,17 @@
+{
+  "conditional_outcomes": {
+    "FAIL": 6,
+    "INDETERMINATE": 3,
+    "PASS": 4
+  },
+  "endpoint_records": 354,
+  "exact_rational_predicates": 5883,
+  "interior_defect_slots": [
+    "linear_slosh-interior",
+    "pressure-interior",
+    "wetting-interior"
+  ],
+  "scope": "Exact serialized ledger,time,ordered bound and signed witness readback;full equation reconstruction and separate numerical controls belong to frozen independent.json. No formal checker or physical validity.",
+  "status": "PASS",
+  "strict_witnesses": 21
+}

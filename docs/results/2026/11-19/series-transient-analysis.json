@@ -1,0 +1,209 @@
+{
+  "CSV_rows": {
+    "series-transient-cases.csv": 85,
+    "series-transient-cells.csv": 1627,
+    "series-transient-comparisons.csv": 80,
+    "series-transient-groups.csv": 10,
+    "series-transient-impulses.csv": 1402,
+    "series-transient-order-pairs.csv": 40
+  },
+  "CSV_sha256": {
+    "series-transient-cases.csv": "f40654273012bc0d9b56ba112ef87299773d5a04d0b6fe6d9c155d22f0fc6add",
+    "series-transient-cells.csv": "f8da41620067763286ba839e40b6b994b4f5282fad03fbd9c0968875b0b168a1",
+    "series-transient-comparisons.csv": "d60119a484b681570faebd519b50a52b3904d09db327e544e9c539435cac8243",
+    "series-transient-groups.csv": "3e3044cc8f0c79d4795d1b597ea90d92794d103f1f31e016f57dde7d85e90efc",
+    "series-transient-impulses.csv": "cae314a6878523c2651e81277c2f1b96de2c2ddefed0c43ec5652e32bc2acbb8",
+    "series-transient-order-pairs.csv": "5e29eb3573537f1cd2a4cb90e501a19c692f0c5340e6647bc8b665c539c1b704"
+  },
+  "all_source_order_peaks_above_reversed": true,
+  "all_time_peak_certified": false,
+  "audit_sha256": "8cd9b9bc02e65d0d0eb671672c7bb6496cd648243e3707a3b9e53777f4ad9ca2",
+  "freeze_sha256": "ea1803b74972e1627b757fc98260ba97f1c102b22499254b721da8ede74ecf30",
+  "groups": [
+    {
+      "above_uniform": 8,
+      "below_uniform": 0,
+      "cases": 8,
+      "equal_uniform": 0,
+      "gamma": "0",
+      "orientation": "SOURCE_ORDER",
+      "ratio_hi_outward": "1.849760",
+      "ratio_lo_outward": "1.848294",
+      "ratio_max_exact": "33657303693644906729912525/18195499045458420614275464",
+      "ratio_min_exact": "1399811827896638262000200/757353334833025663550851"
+    },
+    {
+      "above_uniform": 8,
+      "below_uniform": 0,
+      "cases": 8,
+      "equal_uniform": 0,
+      "gamma": "1/4",
+      "orientation": "SOURCE_ORDER",
+      "ratio_hi_outward": "1.706515",
+      "ratio_lo_outward": "1.705062",
+      "ratio_max_exact": "1292434192443234426480200/757353334833025663550851",
+      "ratio_min_exact": "93073405683616791290537575/54586497136375261842826392"
+    },
+    {
+      "above_uniform": 8,
+      "below_uniform": 0,
+      "cases": 8,
+      "equal_uniform": 0,
+      "gamma": "1",
+      "orientation": "SOURCE_ORDER",
+      "ratio_hi_outward": "1.490786",
+      "ratio_lo_outward": "1.489502",
+      "ratio_max_exact": "4917321985354128437575/3298477076341486606008",
+      "ratio_min_exact": "66604451863120313600/44715908061228414923"
+    },
+    {
+      "above_uniform": 0,
+      "below_uniform": 8,
+      "cases": 8,
+      "equal_uniform": 0,
+      "gamma": "2",
+      "orientation": "SOURCE_ORDER",
+      "ratio_hi_outward": "0.951575",
+      "ratio_lo_outward": "0.951253",
+      "ratio_max_exact": "148330923550/155879527067",
+      "ratio_min_exact": "1272986520875/1338219792312"
+    },
+    {
+      "above_uniform": 0,
+      "below_uniform": 8,
+      "cases": 8,
+      "equal_uniform": 0,
+      "gamma": "4",
+      "orientation": "SOURCE_ORDER",
+      "ratio_hi_outward": "0.951575",
+      "ratio_lo_outward": "0.951253",
+      "ratio_max_exact": "148330923550/155879527067",
+      "ratio_min_exact": "1272986520875/1338219792312"
+    },
+    {
+      "above_uniform": 8,
+      "below_uniform": 0,
+      "cases": 8,
+      "equal_uniform": 0,
+      "gamma": "0",
+      "orientation": "REVERSED_AUTHORED",
+      "ratio_hi_outward": "1.443277",
+      "ratio_lo_outward": "1.442739",
+      "ratio_max_exact": "26944094169792351811778512/18668704138083597660452091",
+      "ratio_min_exact": "1119510158030618337287296/775961524878063149141781"
+    },
+    {
+      "above_uniform": 8,
+      "below_uniform": 0,
+      "cases": 8,
+      "equal_uniform": 0,
+      "gamma": "1/4",
+      "orientation": "REVERSED_AUTHORED",
+      "ratio_hi_outward": "1.354176",
+      "ratio_lo_outward": "1.353017",
+      "ratio_max_exact": "1050788471340439882554496/775961524878063149141781",
+      "ratio_min_exact": "5829018388853352379988272/4308162493403907152412021"
+    },
+    {
+      "above_uniform": 8,
+      "below_uniform": 0,
+      "cases": 8,
+      "equal_uniform": 0,
+      "gamma": "1",
+      "orientation": "REVERSED_AUTHORED",
+      "ratio_hi_outward": "1.226446",
+      "ratio_lo_outward": "1.225986",
+      "ratio_max_exact": "951674648299548252400768/775961524878063149141781",
+      "ratio_min_exact": "205988252688441376776077360/168018337242752378944068819"
+    },
+    {
+      "above_uniform": 0,
+      "below_uniform": 8,
+      "cases": 8,
+      "equal_uniform": 0,
+      "gamma": "2",
+      "orientation": "REVERSED_AUTHORED",
+      "ratio_hi_outward": "0.949717",
+      "ratio_lo_outward": "0.949396",
+      "ratio_max_exact": "2568981635819168/2704999646983749",
+      "ratio_min_exact": "64716981548187856/68166447474296691"
+    },
+    {
+      "above_uniform": 0,
+      "below_uniform": 8,
+      "cases": 8,
+      "equal_uniform": 0,
+      "gamma": "4",
+      "orientation": "REVERSED_AUTHORED",
+      "ratio_hi_outward": "0.949717",
+      "ratio_lo_outward": "0.949396",
+      "ratio_max_exact": "2568981635819168/2704999646983749",
+      "ratio_min_exact": "64716981548187856/68166447474296691"
+    }
+  ],
+  "legacy_uniform_peak_checks": [
+    {
+      "equal": true,
+      "gamma": "0",
+      "new_peak": "1",
+      "parent_peak": "1"
+    },
+    {
+      "equal": true,
+      "gamma": "1/4",
+      "new_peak": "1",
+      "parent_peak": "1"
+    },
+    {
+      "equal": true,
+      "gamma": "1",
+      "new_peak": "1",
+      "parent_peak": "1"
+    },
+    {
+      "equal": true,
+      "gamma": "2",
+      "new_peak": "1",
+      "parent_peak": "1"
+    },
+    {
+      "equal": true,
+      "gamma": "4",
+      "new_peak": "1/2",
+      "parent_peak": "1/2"
+    }
+  ],
+  "limits": {
+    "all_time_peak_certified": false,
+    "closure_waveforms_are_authored_not_measured": true,
+    "friction_reverse_flow_cavitation_thermal_phase_or_wall_dynamics": false,
+    "full_spatial_energy_integrated": false,
+    "independent_transcription_review": "PENDING",
+    "native_valve_tank_consumer_admission": false,
+    "new_measurements": 0,
+    "new_source_downloads": 0,
+    "operating_authority": "none",
+    "physical_uncertainty_or_metrology": false,
+    "physical_validation": false,
+    "reversed_order_is_authored_not_observed": true,
+    "source_cards_exposed": true,
+    "source_parameter_method2_reuses_period_calibration": true
+  },
+  "physical_validation": false,
+  "status": "PASS",
+  "study_sha256": "b3b566767f3fb0452ab8a6008875ca7d41a420843a653b7a0deabe2526fec9ab",
+  "summary": {
+    "above_uniform": 48,
+    "affine_cells": 1627,
+    "below_uniform": 32,
+    "equal_uniform": 0,
+    "new_measurements": 0,
+    "order_pairs": 40,
+    "order_peak_differences": 40,
+    "pressure_impulses": 1402,
+    "series_cases": 80,
+    "source_cards": 8,
+    "uniform_comparators": 5
+  },
+  "version": "ae08/series-transient/1.0.0"
+}

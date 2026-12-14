@@ -1,0 +1,135 @@
+{
+  "CSV_tables": {
+    "closing-ramp-cases.csv": {
+      "cells_reopened": 1950,
+      "rows": 130,
+      "sha256": "dfede68cb645bc2c7e4e4234e867d322805679fcec6eb0a45abe5f100f4bb536"
+    },
+    "closing-ramp-segments.csv": {
+      "cells_reopened": 1508,
+      "rows": 52,
+      "sha256": "fd488ae20cb79e8e8bcad5af0494171f97a197eca1b3106d3b350a39b0c68ddb"
+    }
+  },
+  "all_energy_widths_resolved": true,
+  "all_uncredited_outflow_zero_in_these_inputs": true,
+  "closing_response_identified": false,
+  "complete_new_tail_segments": 52,
+  "display_rows": [
+    {
+      "all_supply_status": {
+        "FAIL": 14,
+        "INDETERMINATE": 4,
+        "PASS": 8
+      },
+      "closing_duration_s_exact": "0",
+      "new_consumer_status": {},
+      "new_domain_status": {},
+      "new_tail_rows": 0,
+      "right_censored_rows": 0,
+      "scheduled_rows": 26
+    },
+    {
+      "all_supply_status": {
+        "FAIL": 12,
+        "INDETERMINATE": 6,
+        "PASS": 8
+      },
+      "closing_duration_s_exact": "1/1000",
+      "new_consumer_status": {
+        "FAIL": 3,
+        "PASS": 5
+      },
+      "new_domain_status": {
+        "FAIL": 2,
+        "PASS": 6
+      },
+      "new_tail_rows": 8,
+      "right_censored_rows": 0,
+      "scheduled_rows": 26
+    },
+    {
+      "all_supply_status": {
+        "FAIL": 12,
+        "INDETERMINATE": 6,
+        "PASS": 8
+      },
+      "closing_duration_s_exact": "1/200",
+      "new_consumer_status": {
+        "FAIL": 4,
+        "PASS": 4
+      },
+      "new_domain_status": {
+        "FAIL": 2,
+        "PASS": 6
+      },
+      "new_tail_rows": 8,
+      "right_censored_rows": 2,
+      "scheduled_rows": 26
+    },
+    {
+      "all_supply_status": {
+        "FAIL": 12,
+        "INDETERMINATE": 6,
+        "PASS": 8
+      },
+      "closing_duration_s_exact": "1/50",
+      "new_consumer_status": {
+        "FAIL": 4,
+        "INDETERMINATE": 1,
+        "PASS": 3
+      },
+      "new_domain_status": {
+        "FAIL": 2,
+        "PASS": 6
+      },
+      "new_tail_rows": 8,
+      "right_censored_rows": 2,
+      "scheduled_rows": 26
+    },
+    {
+      "all_supply_status": {
+        "FAIL": 12,
+        "INDETERMINATE": 6,
+        "PASS": 8
+      },
+      "closing_duration_s_exact": "1/20",
+      "new_consumer_status": {
+        "FAIL": 4,
+        "INDETERMINATE": 1,
+        "PASS": 3
+      },
+      "new_domain_status": {
+        "FAIL": 2,
+        "PASS": 6
+      },
+      "new_tail_rows": 8,
+      "right_censored_rows": 8,
+      "scheduled_rows": 26
+    }
+  ],
+  "independent_sha256": "b28614f182289b3ebe9fc3aba92143dd2b9efcad6dd3741e2299892b894427c6",
+  "maximum_energy_residual_width_J_display": 2.613971189629009e-07,
+  "maximum_energy_residual_width_J_exact": "653492797407252280700006736761209243275605562673021541454061196017679/2500000000000000000000000000000000000000000000000000000000000000000000000000",
+  "modes": {
+    "INHERITED_INSTANTANEOUS": 8,
+    "INHERITED_NO_ACTIVE_CLOSURE": 90,
+    "PRESCRIBED_FINITE_RAMP": 32
+  },
+  "new_holdout": false,
+  "new_measurements": 0,
+  "new_tail_consumer_status": {
+    "FAIL": 15,
+    "INDETERMINATE": 2,
+    "PASS": 15
+  },
+  "new_tail_domain_status": {
+    "FAIL": 8,
+    "PASS": 24
+  },
+  "physical_validation": false,
+  "right_censored_rows": 12,
+  "source_row_hashes_reopened": 130,
+  "status": "PASS",
+  "study_sha256": "c05e37cc806b45707555849e59776048b1b363da12c152299ea6e6ebacf9a855"
+}

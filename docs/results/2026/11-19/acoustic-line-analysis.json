@@ -1,0 +1,263 @@
+{
+  "CSV": {
+    "acoustic-line-cases.csv": {
+      "rows": 9,
+      "sha256": "744788f3df3939482df2e395cbfe51d11477bb7675ed481775dc79441cf40183"
+    },
+    "acoustic-line-same-inertance.csv": {
+      "rows": 3,
+      "sha256": "67c1823fb6fbf524a05cdf13040a98885d492e50d2b56d55d99f3b1af590d99d"
+    }
+  },
+  "all_time_valve_peak_scope": "Complete affine cells through gamma+4 and the ideal closed-boundary recurrence;no physical forcing extension",
+  "cases": [
+    {
+      "boundary_cells": 2,
+      "closing_time_over_transit_exact": {
+        "$q": "0"
+      },
+      "peak_abs_pressure_over_Zq0_exact": {
+        "$q": "1"
+      },
+      "peak_abs_pressure_rounded6": "1.000000",
+      "removed_energy_fraction_exact": {
+        "$q": "0"
+      },
+      "residual_energy_fraction_rounded6": "1.000000",
+      "residual_energy_over_initial_exact": {
+        "$q": "1"
+      },
+      "spatial_snapshots": 9
+    },
+    {
+      "boundary_cells": 5,
+      "closing_time_over_transit_exact": {
+        "$q": "1/4"
+      },
+      "peak_abs_pressure_over_Zq0_exact": {
+        "$q": "1"
+      },
+      "peak_abs_pressure_rounded6": "1.000000",
+      "removed_energy_fraction_exact": {
+        "$q": "1/12"
+      },
+      "residual_energy_fraction_rounded6": "0.916667",
+      "residual_energy_over_initial_exact": {
+        "$q": "11/12"
+      },
+      "spatial_snapshots": 21
+    },
+    {
+      "boundary_cells": 5,
+      "closing_time_over_transit_exact": {
+        "$q": "1"
+      },
+      "peak_abs_pressure_over_Zq0_exact": {
+        "$q": "1"
+      },
+      "peak_abs_pressure_rounded6": "1.000000",
+      "removed_energy_fraction_exact": {
+        "$q": "1/3"
+      },
+      "residual_energy_fraction_rounded6": "0.666667",
+      "residual_energy_over_initial_exact": {
+        "$q": "2/3"
+      },
+      "spatial_snapshots": 21
+    },
+    {
+      "boundary_cells": 3,
+      "closing_time_over_transit_exact": {
+        "$q": "2"
+      },
+      "peak_abs_pressure_over_Zq0_exact": {
+        "$q": "1"
+      },
+      "peak_abs_pressure_rounded6": "1.000000",
+      "removed_energy_fraction_exact": {
+        "$q": "2/3"
+      },
+      "residual_energy_fraction_rounded6": "0.333333",
+      "residual_energy_over_initial_exact": {
+        "$q": "1/3"
+      },
+      "spatial_snapshots": 13
+    },
+    {
+      "boundary_cells": 6,
+      "closing_time_over_transit_exact": {
+        "$q": "3"
+      },
+      "peak_abs_pressure_over_Zq0_exact": {
+        "$q": "2/3"
+      },
+      "peak_abs_pressure_rounded6": "0.666667",
+      "removed_energy_fraction_exact": {
+        "$q": "25/27"
+      },
+      "residual_energy_fraction_rounded6": "0.074074",
+      "residual_energy_over_initial_exact": {
+        "$q": "2/27"
+      },
+      "spatial_snapshots": 25
+    },
+    {
+      "boundary_cells": 4,
+      "closing_time_over_transit_exact": {
+        "$q": "4"
+      },
+      "peak_abs_pressure_over_Zq0_exact": {
+        "$q": "1/2"
+      },
+      "peak_abs_pressure_rounded6": "0.500000",
+      "removed_energy_fraction_exact": {
+        "$q": "1"
+      },
+      "residual_energy_fraction_rounded6": "0.000000",
+      "residual_energy_over_initial_exact": {
+        "$q": "0"
+      },
+      "spatial_snapshots": 17
+    },
+    {
+      "boundary_cells": 7,
+      "closing_time_over_transit_exact": {
+        "$q": "5"
+      },
+      "peak_abs_pressure_over_Zq0_exact": {
+        "$q": "2/5"
+      },
+      "peak_abs_pressure_rounded6": "0.400000",
+      "removed_energy_fraction_exact": {
+        "$q": "73/75"
+      },
+      "residual_energy_fraction_rounded6": "0.026667",
+      "residual_energy_over_initial_exact": {
+        "$q": "2/75"
+      },
+      "spatial_snapshots": 29
+    },
+    {
+      "boundary_cells": 6,
+      "closing_time_over_transit_exact": {
+        "$q": "8"
+      },
+      "peak_abs_pressure_over_Zq0_exact": {
+        "$q": "1/4"
+      },
+      "peak_abs_pressure_rounded6": "0.250000",
+      "removed_energy_fraction_exact": {
+        "$q": "1"
+      },
+      "residual_energy_fraction_rounded6": "0.000000",
+      "residual_energy_over_initial_exact": {
+        "$q": "0"
+      },
+      "spatial_snapshots": 25
+    },
+    {
+      "boundary_cells": 10,
+      "closing_time_over_transit_exact": {
+        "$q": "16"
+      },
+      "peak_abs_pressure_over_Zq0_exact": {
+        "$q": "1/8"
+      },
+      "peak_abs_pressure_rounded6": "0.125000",
+      "removed_energy_fraction_exact": {
+        "$q": "1"
+      },
+      "residual_energy_fraction_rounded6": "0.000000",
+      "residual_energy_over_initial_exact": {
+        "$q": "0"
+      },
+      "spatial_snapshots": 41
+    }
+  ],
+  "counts": {
+    "Decimal80_balances": 201,
+    "boundary_time_cells": 48,
+    "characteristic_meshes": 27,
+    "dimensionless_cases": 9,
+    "mesh_field_scalar_equalities": 211762,
+    "same_inertance_witnesses": 3,
+    "spatial_affine_cells": 354,
+    "spatial_snapshots": 201
+  },
+  "new_measurements": 0,
+  "old_area_closure_or_consumer_pressure_corrected": false,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "pins": {
+    "freeze.json": "df35b0fb772f9846bdba83dcf399f9cb5b7cad4feeb9cbd18a77b71e5d462ceb",
+    "results/audit.json": "3c44f7f0868fe1a9b89eefec25e0bfc1c8c68669beb39e8fd19ca4d8e53dc4b9",
+    "results/study.json": "4ba41f6f6ad34e0daa45c611b77f024274d83750c572eb60eec9a86dfb3cda41"
+  },
+  "pressure_is_normalized_gauge_perturbation": true,
+  "same_inertance_witnesses": [
+    {
+      "gamma_at_same_closing_time": {
+        "$q": "4"
+      },
+      "instantaneous_peak_pressure_relative": {
+        "$q": "4"
+      },
+      "linear_closure_peak_pressure_relative": {
+        "$q": "2"
+      },
+      "linear_closure_residual_energy_fraction": {
+        "$q": "0"
+      },
+      "transit_over_reference": {
+        "$q": "1/4"
+      }
+    },
+    {
+      "gamma_at_same_closing_time": {
+        "$q": "1"
+      },
+      "instantaneous_peak_pressure_relative": {
+        "$q": "1"
+      },
+      "linear_closure_peak_pressure_relative": {
+        "$q": "1"
+      },
+      "linear_closure_residual_energy_fraction": {
+        "$q": "2/3"
+      },
+      "transit_over_reference": {
+        "$q": "1"
+      }
+    },
+    {
+      "gamma_at_same_closing_time": {
+        "$q": "1/4"
+      },
+      "instantaneous_peak_pressure_relative": {
+        "$q": "1/4"
+      },
+      "linear_closure_peak_pressure_relative": {
+        "$q": "1/4"
+      },
+      "linear_closure_residual_energy_fraction": {
+        "$q": "11/12"
+      },
+      "transit_over_reference": {
+        "$q": "4"
+      }
+    }
+  ],
+  "status": "PASS",
+  "version": "ae08/acoustic-line/1.0.0",
+  "zero_residual_registered_ratios_exact": [
+    {
+      "$q": "4"
+    },
+    {
+      "$q": "8"
+    },
+    {
+      "$q": "16"
+    }
+  ]
+}

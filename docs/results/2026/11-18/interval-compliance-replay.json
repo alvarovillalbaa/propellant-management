@@ -1,0 +1,42 @@
+{
+  "checks": [
+    {
+      "action": "replay",
+      "exit_code": 0,
+      "expected_output_sha256": "0d2d646763e59f3dffe4320494eb9a594d32693a511718193d7fc11135e03f8e",
+      "runtime": "Python 3.12.14",
+      "stderr": "nominal PASS\nwarm-consumer FAIL\nlast-temperature-crossing FAIL\ninsufficient-pressure FAIL\noutside-fluid-domain INDETERMINATE\nlast-inventory-domain-exit INDETERMINATE\nzero-delivery-comparator FAIL\npressure-interior FAIL\npressure-relaxed PASS\nwetting-interior FAIL\nwetting-relaxed PASS\nlinear_slosh-interior INDETERMINATE\nlinear_slosh-relaxed PASS\n",
+      "stdout": "PASS exact replay 0d2d646763e59f3dffe4320494eb9a594d32693a511718193d7fc11135e03f8e\n"
+    },
+    {
+      "action": "audit-replay",
+      "exit_code": 0,
+      "expected_output_sha256": "15c5e15139bd684f81564c2a5bfa36a8adcc3cea8ffc68020d3162f7d56dedd2",
+      "runtime": "Python 3.12.14",
+      "stderr": "",
+      "stdout": "PASS exact audit-replay 15c5e15139bd684f81564c2a5bfa36a8adcc3cea8ffc68020d3162f7d56dedd2\n"
+    },
+    {
+      "action": "replay",
+      "exit_code": 0,
+      "expected_output_sha256": "0d2d646763e59f3dffe4320494eb9a594d32693a511718193d7fc11135e03f8e",
+      "runtime": "Python 3.11.16",
+      "stderr": "nominal PASS\nwarm-consumer FAIL\nlast-temperature-crossing FAIL\ninsufficient-pressure FAIL\noutside-fluid-domain INDETERMINATE\nlast-inventory-domain-exit INDETERMINATE\nzero-delivery-comparator FAIL\npressure-interior FAIL\npressure-relaxed PASS\nwetting-interior FAIL\nwetting-relaxed PASS\nlinear_slosh-interior INDETERMINATE\nlinear_slosh-relaxed PASS\n",
+      "stdout": "PASS exact replay 0d2d646763e59f3dffe4320494eb9a594d32693a511718193d7fc11135e03f8e\n"
+    },
+    {
+      "action": "audit-replay",
+      "exit_code": 0,
+      "expected_output_sha256": "15c5e15139bd684f81564c2a5bfa36a8adcc3cea8ffc68020d3162f7d56dedd2",
+      "runtime": "Python 3.11.16",
+      "stderr": "",
+      "stdout": "PASS exact audit-replay 15c5e15139bd684f81564c2a5bfa36a8adcc3cea8ffc68020d3162f7d56dedd2\n"
+    }
+  ],
+  "exact_replays": 4,
+  "new_dependencies_or_environments": 0,
+  "new_source_export_or_fresh_install": false,
+  "physical_validation": false,
+  "stage_files_preserved_hash_bytes_string_ns": 19,
+  "status": "PASS"
+}

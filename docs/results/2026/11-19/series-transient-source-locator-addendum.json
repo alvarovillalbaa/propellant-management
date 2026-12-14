@@ -1,0 +1,18 @@
+{
+  "code_inputs_first_outcomes_or_scientific_scope_changed": false,
+  "correction": "The frozen reference and review call the indexed thesis excerpt Section3.3. The returned indexed excerpt identifies Figure3.3 and equations3.36-3.43;the subsection number was not verified. Use that figure/equation locator and Chapter3 context rather than asserting Section3.3. Original frozen files remain intact.",
+  "frozen_reference_sha256": "86c09607b9a6665dc01b87a735a93894c27ef1f4033213e52886d4dcc758fdcb",
+  "frozen_source_review_sha256": "1dd38ed125f1047cde2118ef394b14903bd96341344d1b4cf1b513f13623089a",
+  "full_body_attempt": {
+    "URL": "https://www.hdynamics.ch/Profile/Publications/pdf/EPFL_TH3751.pdf",
+    "original_body_bytes_acquired": false,
+    "reported_content_length_bytes": 24109417,
+    "status": "REFUSED_CONTENT_TOO_LARGE",
+    "transport": "web_open"
+  },
+  "new_physical_evidence": false,
+  "primary_indexed_followup": "Same-thesis indexed primary excerpt shows Section3.2.3,dAlembert equation3.31;this does not verify a Section3.3 location for the reflection passage.",
+  "source_equations_implemented_as_local_derivation": true,
+  "status": "LOCATOR_QUALIFIED_WITHOUT_SCIENTIFIC_CHANGE",
+  "version": "1.0.1"
+}

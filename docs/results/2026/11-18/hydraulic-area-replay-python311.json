@@ -1,0 +1,71 @@
+{
+  "OS_syscall_network_namespace": false,
+  "checks": [
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "docs/results/2026/11-18/hydraulic-area-replay-helper.py",
+        "successors/hydraulic-area-v1",
+        "replay",
+        "bd562bc905fc16ab9d208686bdea83f4d374308ce96e80903d7ee85556307973",
+        "b229fb712c2893514e9d8b6bfb99806578b50c1348e29dcd734ddfb6d86bf5fd",
+        "3cf8b4f857c2cfd2cd2a0ba52735f5377b8fd2203c93f2975abf0d747d5c4d94"
+      ],
+      "elapsed_s": 0.938468666994595,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "{\"status\": \"FAIL\", \"sha256\": \"b229fb712c2893514e9d8b6bfb99806578b50c1348e29dcd734ddfb6d86bf5fd\", \"bytes\": 453142}\nPython socket/DNS denial probes passed: 3; no OS syscall sandbox claimed\n"
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "docs/results/2026/11-18/hydraulic-area-replay-helper.py",
+        "successors/hydraulic-area-v1",
+        "audit-replay",
+        "bd562bc905fc16ab9d208686bdea83f4d374308ce96e80903d7ee85556307973",
+        "b229fb712c2893514e9d8b6bfb99806578b50c1348e29dcd734ddfb6d86bf5fd",
+        "3cf8b4f857c2cfd2cd2a0ba52735f5377b8fd2203c93f2975abf0d747d5c4d94"
+      ],
+      "elapsed_s": 3.324820667010499,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "{\"status\": \"PASS\", \"sha256\": \"3cf8b4f857c2cfd2cd2a0ba52735f5377b8fd2203c93f2975abf0d747d5c4d94\", \"bytes\": 82544}\nPython socket/DNS denial probes passed: 3; no OS syscall sandbox claimed\n"
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "docs/results/2026/11-18/hydraulic-area-replay-helper.py",
+        "successors/hydraulic-area-v1.0.1",
+        "replay",
+        "a73b2755588dcc7a239ad2412854f9ef444e70af4cfb6e0abc3d1faca43ef1f5",
+        "f2cf96b8c5f32c0171aa0f08eef3fdbd262f09317cd4d0f0a9ee44a6ad8e51f4",
+        "4db18b4328e386d81693813b50fef7df5a7915c5b6e3f30c7d21ab1b1498203a"
+      ],
+      "elapsed_s": 3.3763342080055736,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "{\"status\": \"PASS\", \"sha256\": \"f2cf96b8c5f32c0171aa0f08eef3fdbd262f09317cd4d0f0a9ee44a6ad8e51f4\", \"bytes\": 453257}\nPython socket/DNS denial probes passed: 3; no OS syscall sandbox claimed\n"
+    },
+    {
+      "command": [
+        "/opt/homebrew/bin/python3.11",
+        "-B",
+        "docs/results/2026/11-18/hydraulic-area-replay-helper.py",
+        "successors/hydraulic-area-v1.0.1",
+        "audit-replay",
+        "a73b2755588dcc7a239ad2412854f9ef444e70af4cfb6e0abc3d1faca43ef1f5",
+        "f2cf96b8c5f32c0171aa0f08eef3fdbd262f09317cd4d0f0a9ee44a6ad8e51f4",
+        "4db18b4328e386d81693813b50fef7df5a7915c5b6e3f30c7d21ab1b1498203a"
+      ],
+      "elapsed_s": 5.011798958003055,
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "{\"status\": \"PASS\", \"sha256\": \"4db18b4328e386d81693813b50fef7df5a7915c5b6e3f30c7d21ab1b1498203a\", \"bytes\": 82613}\nPython socket/DNS denial probes passed: 3; no OS syscall sandbox claimed\n"
+    }
+  ],
+  "socket_and_DNS_denial_probes_per_phase": 3,
+  "status": "PASS"
+}

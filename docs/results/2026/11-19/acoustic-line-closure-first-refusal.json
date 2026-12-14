@@ -1,0 +1,9 @@
+{
+  "status": "FAIL",
+  "phase": "Outer presentation-table closure before final receipts",
+  "reason": "Substring counting treated a three-column row as a second match inside a four-column row with the same suffix.",
+  "requested_row": "| 1 | 1 | 2/3 |",
+  "correction": "Compare complete Markdown lines for each separately reconstructed table row.",
+  "scientific_source_or_outcomes_changed": false,
+  "final_receipt_written_before_refusal": false
+}

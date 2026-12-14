@@ -1,0 +1,27 @@
+nominal 8
+nominal 12
+warm-consumer 8
+warm-consumer 12
+last-temperature-crossing 8
+last-temperature-crossing 12
+insufficient-pressure 8
+insufficient-pressure 12
+outside-fluid-domain 8
+outside-fluid-domain 12
+last-inventory-domain-exit 8
+last-inventory-domain-exit 12
+zero-delivery-comparator 8
+zero-delivery-comparator 12
+pressure-interior 8
+pressure-interior 12
+pressure-relaxed 8
+pressure-relaxed 12
+wetting-interior 8
+wetting-interior 12
+wetting-relaxed 8
+wetting-relaxed 12
+linear_slosh-interior 8
+linear_slosh-interior 12
+linear_slosh-relaxed 8
+linear_slosh-relaxed 12
+{"status": "PASS", "sha256": "c05e37cc806b45707555849e59776048b1b363da12c152299ea6e6ebacf9a855", "bytes": 227205}

@@ -1,0 +1,110 @@
+{
+  "audit_sha256": "6217043311cdc265601864be9f89b53671c4b364c6b2fb4cdaa3b1a663718d6d",
+  "checker_sha256": "76dd027c65f84085d2057ec74996b66e34e2350b50af24d062184231b9ee4e48",
+  "checks": [
+    {
+      "case": "missing-case",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Green_pressure_bound_refused",
+          "message": "complete denominator"
+        }
+      ]
+    },
+    {
+      "case": "dimensional-surge-promotion",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Green_pressure_bound_refused",
+          "message": "units/limits"
+        }
+      ]
+    },
+    {
+      "case": "wrong-pressure-unit",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Green_pressure_bound_refused",
+          "message": "units/limits"
+        }
+      ]
+    },
+    {
+      "case": "kernel-erased",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Green_pressure_bound_refused",
+          "message": "finer Green continuous enclosure"
+        }
+      ]
+    },
+    {
+      "case": "wrong-spectral-weight",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Green_pressure_bound_refused",
+          "message": "kernel identity/weight"
+        }
+      ]
+    },
+    {
+      "case": "point-grid-promoted-to-upper",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Green_pressure_bound_refused",
+          "message": "continuous cover semantics"
+        }
+      ]
+    },
+    {
+      "case": "invalid-lower-witness",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Green_pressure_bound_refused",
+          "message": "kernel lower witness"
+        }
+      ]
+    },
+    {
+      "case": "step-gradient-promoted",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Green_pressure_bound_refused",
+          "message": "case source field:gradient_energy"
+        }
+      ]
+    },
+    {
+      "case": "zero-pressure-upper",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Green_pressure_bound_refused",
+          "message": "finite catalogue selection"
+        }
+      ]
+    },
+    {
+      "case": "unsupported-step-cap-approved",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "Green_pressure_bound_refused",
+          "message": "cap/witness disposition"
+        }
+      ]
+    }
+  ],
+  "complete_report_corruptions_refused": 10,
+  "positive_complete_independent_audit": true,
+  "status": "PASS",
+  "study_sha256": "64c02151f8a77252562ff7178d68f84e8dd4d8c389dfd4eb723cbbadb42e8865"
+}

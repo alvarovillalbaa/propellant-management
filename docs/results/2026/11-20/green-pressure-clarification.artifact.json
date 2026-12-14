@@ -1,0 +1,29 @@
+{
+  "artifact_id": "AE-08:green-pressure-presentation:1.0.1:clarification",
+  "artifact_type": "DerivedDocumentationClarification",
+  "evidence_class": "derived",
+  "limitations": [
+    "Documentation-only correction after outcomes. The audit enclosure is contained in the primary enclosure;both cover the same global Green diagonal supremum.",
+    "All original scientific code,input,first study/audit bytes,cap/order decisions and physical limitations remain unchanged. No new independent confirmation,physical validation or operating authority."
+  ],
+  "payload_path": "successors/green-pressure-v1/clarification-v1.0.1/deviation.json",
+  "payload_schema": "ae08/green-pressure-presentation/clarification/1.0.1",
+  "payload_sha256": "924903b8aebff7a46c334a7e6ed02d781388a199f6aa4796f4c624869815f484",
+  "producer_version": "sha256:8e8d1cd35b10403f3054d7a2cba5e973834898e30f188ca8975c4eec23d895ab",
+  "project_id": "AE-08",
+  "provenance": {
+    "created_at": "2026-11-20T19:38:12.885058+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "sha256:8e8d1cd35b10403f3054d7a2cba5e973834898e30f188ca8975c4eec23d895ab",
+    "source_refs": [
+      "urn:sha256:8e8d1cd35b10403f3054d7a2cba5e973834898e30f188ca8975c4eec23d895ab",
+      "urn:sha256:04a5d77df829e3a5537e459b75846a556d078381b130af5c2575bddce92c2c7d",
+      "urn:sha256:64c02151f8a77252562ff7178d68f84e8dd4d8c389dfd4eb723cbbadb42e8865",
+      "urn:sha256:6217043311cdc265601864be9f89b53671c4b364c6b2fb4cdaa3b1a663718d6d"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "dimensionless_Green_evaluation_enclosure": "1"
+  }
+}

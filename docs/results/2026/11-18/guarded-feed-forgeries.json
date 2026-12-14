@@ -1,0 +1,106 @@
+{
+  "checks": [
+    {
+      "denied": true,
+      "forgery": "delivered_mass_forged",
+      "structured_errors": [
+        "nominal/8/delivered_mass_kg_exact",
+        "nominal/8:full scheduled service"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "registered_variant_removed",
+      "structured_errors": [
+        "complete case/depth order"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "admitted_prefix_cover_erased",
+      "structured_errors": [
+        "nominal/8/segments/0/proof/accepted_cells:length",
+        "nominal/8:complete accepted cover"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "strict_wetting_weakened",
+      "structured_errors": [
+        "nominal/8/segments/0/proof/accepted_cells/0/margins/consumer/wetting/0",
+        "nominal/8/segments/0/proof/accepted_cells/0/margins/consumer/wetting/1",
+        "nominal/8:consumer:wetting"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "positive_outflow_after_closure",
+      "structured_errors": [
+        "warm-consumer/8/segments/0/flow_kg_s_exact",
+        "warm-consumer/8:permanent closure",
+        "warm-consumer/8:segment mass",
+        "warm-consumer/8:consumer:temperature_high",
+        "warm-consumer/8:closed tank mass",
+        "warm-consumer/8:full scheduled service"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "energy_residual_excludes_zero",
+      "structured_errors": [
+        "nominal/8/segments/0/energy_residual_J/0",
+        "nominal/8/segments/0/energy_residual_J/1",
+        "nominal/8:directed energy residual"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "state_continuity_forged",
+      "structured_errors": [
+        "nominal/8/segments/0/temperature_after_K/0",
+        "nominal/8/segments/0/temperature_after_K/1",
+        "nominal/8:separate rational endpoint energy"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "outside_domain_promoted",
+      "structured_errors": [
+        "outside-fluid-domain/8/supply_status",
+        "outside-fluid-domain/8:separate domain/service verdicts"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "closure_time_forged",
+      "structured_errors": [
+        "pressure-interior/8/closure/time_exact",
+        "pressure-interior/8:permanent closure"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "holdout_promoted",
+      "structured_errors": [
+        "independent_holdout"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "physical_delivery_promoted",
+      "structured_errors": [
+        "physical_delivery_validated"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "formal_proof_promoted",
+      "structured_errors": [
+        "formal_proof_checker"
+      ]
+    }
+  ],
+  "negative_payloads": 12,
+  "scope": "Complete 26-row frozen audit reconstruction and rational accounting, without RK4 only for these negatives. Canonical data/source unchanged; no input-provider narrowing or cached expected report.",
+  "status": "PASS"
+}

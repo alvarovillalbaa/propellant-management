@@ -1,0 +1,319 @@
+{
+  "schema_version": "ae08-consumer-compliance-v2-verification/1.0.0",
+  "recorded_date": "2026-11-16",
+  "status": "PASS_WITH_PRESERVED_COMPRESSION_BOUNDARY",
+  "scope": "Additive exploratory consumer-boundary audit of the unchanged water-proxy solver; no original outcome rewritten",
+  "entrypoint": "python3 -B successors/consumer-compliance-v2/study.py --input examples/case.json --model reference --policy observer",
+  "successor": {
+    "version": "ae08-consumer-compliance/2.0.0",
+    "source_freeze": "successors/consumer-compliance-v2/freeze.json",
+    "first_diagnostic": "successors/consumer-compliance-v2/results/diagnostic.json",
+    "scheduled_slots": 7,
+    "attempted_slots": 7,
+    "sampled_supply_status_counts": {
+      "feasible": 1,
+      "infeasible": 4,
+      "indeterminate": 2
+    },
+    "new_measurements": 0,
+    "independent_holdout": false
+  },
+  "counterexamples": [
+    {
+      "case": "301 K consumer temperature",
+      "legacy_supply_status": "feasible",
+      "new_supply_status": "infeasible",
+      "reason": "Water property domain includes 301 K but declared consumer upper temperature is 300 K; delivered mass is insufficient evidence of consumer compliance"
+    },
+    {
+      "case": "299.9999 K plus authored 100 W final interval",
+      "legacy_supply_status": "feasible",
+      "new_supply_status": "infeasible",
+      "reason": "Last endpoint crosses 300 K and cannot be hidden by absence of a next start check"
+    },
+    {
+      "case": "Small-tank six-step inventory exit",
+      "legacy_supply_status": "feasible",
+      "new_supply_status": "indeterminate",
+      "reason": "Final endpoint exceeds the existing 2 percent frozen-frequency inventory domain"
+    }
+  ],
+  "checks": [
+    {
+      "command": "PYTHONPATH=src:successors/consumer-compliance-v2 python3.11 -B -m unittest discover -s successors/consumer-compliance-v2/tests",
+      "python": "3.11.16",
+      "status": "PASS",
+      "test_methods": 11
+    },
+    {
+      "command": "PYTHONPATH=src:successors/consumer-compliance-v2 python3.12 -B -m unittest discover -s successors/consumer-compliance-v2/tests",
+      "python": "3.12.14",
+      "status": "PASS",
+      "test_methods": 11,
+      "coverage": "Unchanged exact legacy output for all 3 models x 4 policies; start/end constraints; failed/incomplete domains and requested demand denominator; Decimal balances; analytic closed heating and 1/8/16/64 substeps; malformed/nonfinite/oversized integer input; wrong imported module origin"
+    },
+    {
+      "command": "python3.12 -B successors/consumer-compliance-v2/study.py --record",
+      "status": "PASS",
+      "exclusive_first_record": true,
+      "source_freeze_preceded_outcomes": true
+    },
+    {
+      "command": "python3.12 -B successors/consumer-compliance-v2/study.py --check",
+      "status": "PASS",
+      "exact_serialized_json": true
+    },
+    {
+      "command": "python3.11 -B successors/consumer-compliance-v2/study.py --check",
+      "status": "PASS",
+      "exact_serialized_json": true
+    },
+    {
+      "command": "python3.12 -B -m unittest discover -s tests/unit",
+      "status": "PASS",
+      "legacy_test_methods": 17
+    },
+    {
+      "command": "python3.12 -B scripts/verify.py main-v2",
+      "status": "PASS",
+      "scheduled_runs": 1296,
+      "independent_Decimal_intervals": 207360,
+      "maximum_normalized_mass_residual": 1.2781751920900975e-15,
+      "maximum_normalized_energy_residual": 1.3755697074060759e-15,
+      "analytic_oscillator_cases": 3,
+      "convergence_cases": 216,
+      "convergence_substeps": [
+        8,
+        16,
+        32
+      ],
+      "reference_substeps": 64,
+      "domain_probes": 5,
+      "frozen_bindings_verified": 23
+    },
+    {
+      "command": "python3.14 -B scripts/study.py replay main-v2",
+      "python": "3.14.7",
+      "status": "PASS",
+      "exact_compressed_ledger": true,
+      "scheduled_runs": 1296,
+      "deliberate_probes": 5
+    },
+    {
+      "command": "python3.14 -B scripts/replay_pilot.py",
+      "status": "PASS",
+      "original_source": true,
+      "ledger_and_analysis_exact": true,
+      "original_coarse_step_failure_reproduced": true,
+      "temporary_source_removed": true
+    },
+    {
+      "command": "python3.14 -B scripts/replay_main_v1.py",
+      "status": "PASS",
+      "original_source": true,
+      "ledger_and_analysis_exact": true,
+      "superseded_12_numerical_failures_preserved": true,
+      "temporary_source_removed": true
+    },
+    {
+      "command": "python3.14 -B scripts/analyze.py main-v2 --check",
+      "status": "PASS",
+      "negative_preregistered_observer_conclusion_retained": true
+    },
+    {
+      "command": "python3.14 -B scripts/export.py --check",
+      "status": "PASS",
+      "existing_FND_envelopes_reproduced": true
+    },
+    {
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src:../research-contracts/src EXISTING_PYTHON -B scripts/check_contracts.py --contracts-repo ../research-contracts",
+      "status": "PASS",
+      "envelopes": 16,
+      "linked_bundle": "PASS",
+      "tamper_rejections": 3,
+      "python": "3.12.14",
+      "jsonschema": "4.24.0",
+      "referencing": "0.30.2",
+      "environment": "existing compatible read-only interpreter",
+      "fresh_installation": false
+    },
+    {
+      "command": "python3.12 -B successors/consumer-compliance-v2/check_legacy_encoding.py --write",
+      "status": "PASS",
+      "exact_recomputed_decoded_json_stages": [
+        "main-v2",
+        "pilot"
+      ],
+      "scheduled_runs": [
+        1296,
+        36
+      ],
+      "compression_equality": "Exact except gzip OS header byte 9; stored 255 and Python 3.12 Darwin 19",
+      "legacy_source_or_archive_changed": false,
+      "evidence": "successors/consumer-compliance-v2/results/legacy-encoding.json"
+    },
+    {
+      "command": "python3.12 -B successors/consumer-compliance-v2/verify_source_export.py --write",
+      "status": "PASS",
+      "explicit_current_source_files": 16,
+      "exported_bytes": 97809,
+      "gitless": true,
+      "socket_and_DNS_probes_denied": true,
+      "unit_test_methods": 11,
+      "CLI_equals_local_result": true,
+      "temporary_resources_removed": true,
+      "fresh_installation": false
+    },
+    {
+      "command": "python3.12 -B successors/consumer-compliance-v2/verify_source_export.py --check",
+      "status": "PASS",
+      "exact_receipt_replay": true
+    },
+    {
+      "command": "git diff --check",
+      "status": "PASS"
+    }
+  ],
+  "preserved_diagnostics": [
+    {
+      "command": "python3.12 -B scripts/study.py replay main-v2",
+      "exit_code": 1,
+      "original_error": "ValueError: replay differs: results/main-v2/ledger.json.gz",
+      "resolution": "No archive/source patch. Exact scientific JSON equality independently demonstrated; only gzip header OS byte differs. Original byte replay passes Python 3.14."
+    },
+    {
+      "command": "python3.12 -B scripts/replay_pilot.py",
+      "exit_code": 1,
+      "original_error": "ValueError: replay differs: results/pilot/ledger.json.gz",
+      "resolution": "Same isolated compression-header boundary; exact recomputed decoded pilot scientific JSON independently demonstrated."
+    },
+    {
+      "stage": "Provisional fixture before first source freeze/result",
+      "initial_failure": "Expected legacy feasible but seven-step inventory fixture was correctly indeterminate at next-start guard",
+      "correction": "Use six intervals so only the final endpoint crosses the preexisting 2 percent inventory domain; no model threshold or equation changed"
+    }
+  ],
+  "review": {
+    "parent_review": "Boundary-only semantics, requested-flow margin, shared-time instances and indeterminate precedence reviewed before first result; import-origin binding refusal added in response",
+    "public_provenance": "Each successor result binds exact canonical finite JSON case/options, model version, actual imported module origins and dependency/implementation hashes"
+  },
+  "source_and_artifact_sha256": {
+    "README.md": {
+      "bytes": 2522,
+      "sha256": "78e6fd7e14fbb9899a2235bd2b6c177ca2914b737d3674cd33a15dfd2b151ee6"
+    },
+    "experiments/main-freeze.json": {
+      "bytes": 2400,
+      "sha256": "c46d07bb68024a412f75b8d698ac9084a2310dc760868040949716bdadf2f776"
+    },
+    "experiments/main-v2-freeze.json": {
+      "bytes": 2510,
+      "sha256": "d500450c14e0b61c75e49a0f3997387f5496be9da9ef7313fd4e4b8ade6419a5"
+    },
+    "experiments/pilot-freeze.json": {
+      "bytes": 2210,
+      "sha256": "6fd45d0fb2b4fd53eb9b8697a0b36a09594b431febae4c64b65c354068dc9186"
+    },
+    "reports/main-v2/analysis.json": {
+      "bytes": 61209,
+      "sha256": "f81172f87ab421e3c0635fcdea8cbef3162fb8c7f81c68dc6b46956db9982cab"
+    },
+    "reports/main/analysis.json": {
+      "bytes": 61239,
+      "sha256": "eb257a9a53e238b237981e0f7bea0da3ec85b18adad1917085516206a9d7d180"
+    },
+    "reports/pilot/analysis.json": {
+      "bytes": 7485,
+      "sha256": "a891327bd9aefd497747344fcaf1d22b6cf6f62d96624815782e500bcdd62a32"
+    },
+    "results/main-v2/ledger.json.gz": {
+      "bytes": 24813988,
+      "sha256": "67d81e286085dc32528811bbf8ba2b4f8879758fd59825efa8bb68887c36f705"
+    },
+    "results/main/ledger.json.gz": {
+      "bytes": 24703349,
+      "sha256": "331b80bf8652ed2e6328bd54ec81fcd07aac8aeb0bf6665d499db89d3b3579b9"
+    },
+    "results/pilot/ledger.json.gz": {
+      "bytes": 689175,
+      "sha256": "6a045db8ff4cc5324c1006ea0f39874d402482dc6d20cb8f172540d775d02c85"
+    },
+    "source_exports/main-v1-source.json.gz": {
+      "bytes": 701458,
+      "sha256": "3925c592ae88c400daa23a77f95361e2ddfbd0bd406cd373c224f2a6af268d6c"
+    },
+    "source_exports/pilot-v1-source.json.gz": {
+      "bytes": 67617,
+      "sha256": "e8ec38ae1a69119b52049d3fa0dc2e817eba804869a37182ffdb195b61819c27"
+    },
+    "successors/consumer-compliance-v2/README.md": {
+      "bytes": 5114,
+      "sha256": "40795f7d78f952a4829e04ff5b754df41bd5faf36ddb470ba65475fc1ef3f600"
+    },
+    "successors/consumer-compliance-v2/check_legacy_encoding.py": {
+      "bytes": 4760,
+      "sha256": "5186827360dd89399998753d94d5312b2eac7c7818b51d6b52b3f93691a79537"
+    },
+    "successors/consumer-compliance-v2/consumer_compliance.py": {
+      "bytes": 12035,
+      "sha256": "9badc2d7893f6933525b0bca49b222cfa86890bcae5f5c29f22b403da5989a78"
+    },
+    "successors/consumer-compliance-v2/fixtures.py": {
+      "bytes": 1829,
+      "sha256": "e92efd61f46ec50215a4af5ff93fef7c214a435a20a1db57991a990e65c37ad3"
+    },
+    "successors/consumer-compliance-v2/freeze.json": {
+      "bytes": 1378,
+      "sha256": "9138e80ea9a3b6b9f1ee985b63ff251124ac06e956acc8f83490df082f23ac62"
+    },
+    "successors/consumer-compliance-v2/protocol.json": {
+      "bytes": 1721,
+      "sha256": "374480255ce5c3f8557dea53d3bd601da2e33b4e5ac1ff73fe5ba779b6ed7641"
+    },
+    "successors/consumer-compliance-v2/results/diagnostic.json": {
+      "bytes": 79031,
+      "sha256": "4f0760fe5b3a51462fc29d510b68bbc67d1f7c6b1095687cf99b001ac6e482de"
+    },
+    "successors/consumer-compliance-v2/results/legacy-encoding.json": {
+      "bytes": 1618,
+      "sha256": "01ea786591cfb91ac66bebdb1c901b774a9faa63ca40fd6f93d5a0ca939b76fa"
+    },
+    "successors/consumer-compliance-v2/results/source-export.json": {
+      "bytes": 2387,
+      "sha256": "ea4571b2081859c37e6e0cd6d2fb23f9d2202a039bb4a4c5c26f59425d7095d4"
+    },
+    "successors/consumer-compliance-v2/study.py": {
+      "bytes": 4876,
+      "sha256": "273097edf996aed42c95820dd7a4c18c67001a03dbb01910c90463569afb1e1f"
+    },
+    "successors/consumer-compliance-v2/tests/test_compliance.py": {
+      "bytes": 8150,
+      "sha256": "c8f11b29590039090af63c738ade1dfde9a4063d3aae78228d35b7798663e0df"
+    },
+    "successors/consumer-compliance-v2/verify_source_export.py": {
+      "bytes": 4629,
+      "sha256": "826a6245b5d3feb9314f425510446e2781fc0597370c0e1fa2151ea105f2835e"
+    }
+  },
+  "proof_limits": [
+    "Only authored synthetic water-like proxy cases; no measured fluid/flight/consumer data or independent holdout.",
+    "Feasible means requested mass plus reported start/end consumer constraints only. No continuous interval or operational readiness.",
+    "No new balance, slosh, flow or thermal equation, control action, observer qualification or old H1 outcome was altered.",
+    "Legacy nested results retain original semantics and observer metadata for replay; new audit supplies no future plant information to the controller.",
+    "Numerical/reference/encoding agreement is not physical validation, fuel/cryogenic/two-phase/ignition applicability, hardware or operating authority.",
+    "No dependencies or environment changes, commits, publication, or remote actions. Exact compressed replay remains interpreter-specific as explicitly retained above."
+  ],
+  "temporary_resources": {
+    "source_export_files": 16,
+    "source_export_bytes": 97809,
+    "source_export_directory_removed": true,
+    "decoded_pilot_export_directory_removed": true,
+    "original_archive_replay_directories_removed": true,
+    "retained_temp_downloads": 0,
+    "live_process_handles": 0
+  },
+  "physical_validation": false,
+  "continuous_interval_readiness": "not_established",
+  "operational_readiness": "not_established",
+  "hardware_or_operating_authority": "none"
+}

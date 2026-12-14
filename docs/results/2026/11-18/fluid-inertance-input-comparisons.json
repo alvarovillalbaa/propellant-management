@@ -1,0 +1,1161 @@
+{
+  "status": "PASS_INPUT_COMPARISON_ONLY",
+  "scheduled_inertial_tails": 128,
+  "minimum_head_lower": 0.9932632349995091,
+  "rows": [
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 8,
+      "tau": "1/1000",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.999999437191205,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 3.278268557877444
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 8,
+      "tau": "1/1000",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.999999437191205,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 3.787805075340504
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 8,
+      "tau": "1/1000",
+      "ratio": "1",
+      "normalized_head_lower": 0.999999437191205,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 11.324773635339938
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 8,
+      "tau": "1/1000",
+      "ratio": "10",
+      "normalized_head_lower": 0.999999437191205,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 104.15901436673862
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 8,
+      "tau": "1/200",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.999997185956025,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 3.278268557877444
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 8,
+      "tau": "1/200",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.999997185956025,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 3.787805075340504
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 8,
+      "tau": "1/200",
+      "ratio": "1",
+      "normalized_head_lower": 0.999997185956025,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 11.324773635339938
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 8,
+      "tau": "1/200",
+      "ratio": "10",
+      "normalized_head_lower": 0.999997185956025,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 104.15901436673862
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 8,
+      "tau": "1/50",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9999887438241001,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 3.278268557877444
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 8,
+      "tau": "1/50",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9999887438241001,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 3.787805075340504
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 8,
+      "tau": "1/50",
+      "ratio": "1",
+      "normalized_head_lower": 0.9999887438241001,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 11.324773635339938
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 8,
+      "tau": "1/50",
+      "ratio": "10",
+      "normalized_head_lower": 0.9999887438241001,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 104.15901436673862
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 8,
+      "tau": "1/20",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9999758168095899,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 3.278268557877444
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 8,
+      "tau": "1/20",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9999758168095899,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 3.787805075340504
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 8,
+      "tau": "1/20",
+      "ratio": "1",
+      "normalized_head_lower": 0.9999758168095899,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 11.324773635339938
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 8,
+      "tau": "1/20",
+      "ratio": "10",
+      "normalized_head_lower": 0.9999758168095899,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 104.15901436673862
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 12,
+      "tau": "1/1000",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9999994371911972,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 3.2782687731379494
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 12,
+      "tau": "1/1000",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9999994371911972,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 3.7878053590868133
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 12,
+      "tau": "1/1000",
+      "ratio": "1",
+      "normalized_head_lower": 0.9999994371911972,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 11.324774989127398
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 12,
+      "tau": "1/1000",
+      "ratio": "10",
+      "normalized_head_lower": 0.9999994371911972,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 104.15902781550203
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 12,
+      "tau": "1/200",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9999971859559863,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 3.2782687731379494
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 12,
+      "tau": "1/200",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9999971859559863,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 3.7878053590868133
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 12,
+      "tau": "1/200",
+      "ratio": "1",
+      "normalized_head_lower": 0.9999971859559863,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 11.324774989127398
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 12,
+      "tau": "1/200",
+      "ratio": "10",
+      "normalized_head_lower": 0.9999971859559863,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 104.15902781550203
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 12,
+      "tau": "1/50",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9999887438239453,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 3.2782687731379494
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 12,
+      "tau": "1/50",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9999887438239453,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 3.7878053590868133
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 12,
+      "tau": "1/50",
+      "ratio": "1",
+      "normalized_head_lower": 0.9999887438239453,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 11.324774989127398
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 12,
+      "tau": "1/50",
+      "ratio": "10",
+      "normalized_head_lower": 0.9999887438239453,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 104.15902781550203
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 12,
+      "tau": "1/20",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9999758305497068,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 3.2782687731379494
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 12,
+      "tau": "1/20",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9999758305497068,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 3.7878053590868133
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 12,
+      "tau": "1/20",
+      "ratio": "1",
+      "normalized_head_lower": 0.9999758305497068,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 11.324774989127398
+    },
+    {
+      "slot_id": "last-temperature-crossing",
+      "depth": 12,
+      "tau": "1/20",
+      "ratio": "10",
+      "normalized_head_lower": 0.9999758305497068,
+      "flow_upper": 0.0035,
+      "scaled_flow_upper": 104.15902781550203
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 8,
+      "tau": "1/1000",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9999547887849776,
+      "flow_upper": 0.02,
+      "scaled_flow_upper": 1.005945101547772
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 8,
+      "tau": "1/1000",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9999547887849776,
+      "flow_upper": 0.02,
+      "scaled_flow_upper": 1.0522683867819635
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 8,
+      "tau": "1/1000",
+      "ratio": "1",
+      "normalized_head_lower": 0.9999547887849776,
+      "flow_upper": 0.02,
+      "scaled_flow_upper": 1.6201967877731176
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 8,
+      "tau": "1/1000",
+      "ratio": "10",
+      "normalized_head_lower": 0.9999547887849776,
+      "flow_upper": 0.02,
+      "scaled_flow_upper": 10.117496400287067
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 8,
+      "tau": "1/200",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9999116968456593,
+      "flow_upper": 0.02,
+      "scaled_flow_upper": 1.005945101547772
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 8,
+      "tau": "1/200",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9999116968456593,
+      "flow_upper": 0.02,
+      "scaled_flow_upper": 1.0522683867819635
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 8,
+      "tau": "1/200",
+      "ratio": "1",
+      "normalized_head_lower": 0.9999116968456593,
+      "flow_upper": 0.02,
+      "scaled_flow_upper": 1.6201967877731176
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 8,
+      "tau": "1/200",
+      "ratio": "10",
+      "normalized_head_lower": 0.9999116968456593,
+      "flow_upper": 0.02,
+      "scaled_flow_upper": 10.117496400287067
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 8,
+      "tau": "1/50",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9999116968456593,
+      "flow_upper": 0.02,
+      "scaled_flow_upper": 1.005945101547772
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 8,
+      "tau": "1/50",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9999116968456593,
+      "flow_upper": 0.02,
+      "scaled_flow_upper": 1.0522683867819635
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 8,
+      "tau": "1/50",
+      "ratio": "1",
+      "normalized_head_lower": 0.9999116968456593,
+      "flow_upper": 0.02,
+      "scaled_flow_upper": 1.6201967877731176
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 8,
+      "tau": "1/50",
+      "ratio": "10",
+      "normalized_head_lower": 0.9999116968456593,
+      "flow_upper": 0.02,
+      "scaled_flow_upper": 10.117496400287067
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 8,
+      "tau": "1/20",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9999116968456593,
+      "flow_upper": 0.02,
+      "scaled_flow_upper": 1.005945101547772
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 8,
+      "tau": "1/20",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9999116968456593,
+      "flow_upper": 0.02,
+      "scaled_flow_upper": 1.0522683867819635
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 8,
+      "tau": "1/20",
+      "ratio": "1",
+      "normalized_head_lower": 0.9999116968456593,
+      "flow_upper": 0.02,
+      "scaled_flow_upper": 1.6201967877731176
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 8,
+      "tau": "1/20",
+      "ratio": "10",
+      "normalized_head_lower": 0.9999116968456593,
+      "flow_upper": 0.02,
+      "scaled_flow_upper": 10.117496400287067
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 12,
+      "tau": "1/1000",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9999547884855536,
+      "flow_upper": 0.020000000000000004,
+      "scaled_flow_upper": 1.0059451077327737
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 12,
+      "tau": "1/1000",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9999547884855536,
+      "flow_upper": 0.020000000000000004,
+      "scaled_flow_upper": 1.0522683935413384
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 12,
+      "tau": "1/1000",
+      "ratio": "1",
+      "normalized_head_lower": 0.9999547884855536,
+      "flow_upper": 0.020000000000000004,
+      "scaled_flow_upper": 1.6201968021213031
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 12,
+      "tau": "1/1000",
+      "ratio": "10",
+      "normalized_head_lower": 0.9999547884855536,
+      "flow_upper": 0.020000000000000004,
+      "scaled_flow_upper": 10.11749652288149
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 12,
+      "tau": "1/200",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9999183190412834,
+      "flow_upper": 0.020000000000000004,
+      "scaled_flow_upper": 1.0059451077327737
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 12,
+      "tau": "1/200",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9999183190412834,
+      "flow_upper": 0.020000000000000004,
+      "scaled_flow_upper": 1.0522683935413384
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 12,
+      "tau": "1/200",
+      "ratio": "1",
+      "normalized_head_lower": 0.9999183190412834,
+      "flow_upper": 0.020000000000000004,
+      "scaled_flow_upper": 1.6201968021213031
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 12,
+      "tau": "1/200",
+      "ratio": "10",
+      "normalized_head_lower": 0.9999183190412834,
+      "flow_upper": 0.020000000000000004,
+      "scaled_flow_upper": 10.11749652288149
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 12,
+      "tau": "1/50",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9999183190412834,
+      "flow_upper": 0.020000000000000004,
+      "scaled_flow_upper": 1.0059451077327737
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 12,
+      "tau": "1/50",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9999183190412834,
+      "flow_upper": 0.020000000000000004,
+      "scaled_flow_upper": 1.0522683935413384
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 12,
+      "tau": "1/50",
+      "ratio": "1",
+      "normalized_head_lower": 0.9999183190412834,
+      "flow_upper": 0.020000000000000004,
+      "scaled_flow_upper": 1.6201968021213031
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 12,
+      "tau": "1/50",
+      "ratio": "10",
+      "normalized_head_lower": 0.9999183190412834,
+      "flow_upper": 0.020000000000000004,
+      "scaled_flow_upper": 10.11749652288149
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 12,
+      "tau": "1/20",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9999183190412834,
+      "flow_upper": 0.020000000000000004,
+      "scaled_flow_upper": 1.0059451077327737
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 12,
+      "tau": "1/20",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9999183190412834,
+      "flow_upper": 0.020000000000000004,
+      "scaled_flow_upper": 1.0522683935413384
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 12,
+      "tau": "1/20",
+      "ratio": "1",
+      "normalized_head_lower": 0.9999183190412834,
+      "flow_upper": 0.020000000000000004,
+      "scaled_flow_upper": 1.6201968021213031
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 12,
+      "tau": "1/20",
+      "ratio": "10",
+      "normalized_head_lower": 0.9999183190412834,
+      "flow_upper": 0.020000000000000004,
+      "scaled_flow_upper": 10.11749652288149
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 8,
+      "tau": "1/1000",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9998493173434069,
+      "flow_upper": 0.0010000742493512262,
+      "scaled_flow_upper": 59.71716865366303
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 8,
+      "tau": "1/1000",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9998493173434069,
+      "flow_upper": 0.0010000742493512262,
+      "scaled_flow_upper": 232.8472783396391
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 8,
+      "tau": "1/1000",
+      "ratio": "1",
+      "normalized_head_lower": 0.9998493173434069,
+      "flow_upper": 0.0010000742493512262,
+      "scaled_flow_upper": 2233.576646080886
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 8,
+      "tau": "1/1000",
+      "ratio": "10",
+      "normalized_head_lower": 0.9998493173434069,
+      "flow_upper": 0.0010000742493512262,
+      "scaled_flow_upper": 22325.869466618642
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 8,
+      "tau": "1/200",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9991246926422737,
+      "flow_upper": 0.0010004321122666074,
+      "scaled_flow_upper": 59.7336249435207
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 8,
+      "tau": "1/200",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9991246926422737,
+      "flow_upper": 0.0010004321122666074,
+      "scaled_flow_upper": 232.85387087706923
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 8,
+      "tau": "1/200",
+      "ratio": "1",
+      "normalized_head_lower": 0.9991246926422737,
+      "flow_upper": 0.0010004321122666074,
+      "scaled_flow_upper": 2233.5773613471333
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 8,
+      "tau": "1/200",
+      "ratio": "10",
+      "normalized_head_lower": 0.9991246926422737,
+      "flow_upper": 0.0010004321122666074,
+      "scaled_flow_upper": 22325.869538208706
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 8,
+      "tau": "1/50",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9946703217452809,
+      "flow_upper": 0.0010026395153163985,
+      "scaled_flow_upper": 59.83513901095973
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 8,
+      "tau": "1/50",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9946703217452809,
+      "flow_upper": 0.0010026395153163985,
+      "scaled_flow_upper": 232.89457977690253
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 8,
+      "tau": "1/50",
+      "ratio": "1",
+      "normalized_head_lower": 0.9946703217452809,
+      "flow_upper": 0.0010026395153163985,
+      "scaled_flow_upper": 2233.5817789657485
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 8,
+      "tau": "1/50",
+      "ratio": "10",
+      "normalized_head_lower": 0.9946703217452809,
+      "flow_upper": 0.0010026395153163985,
+      "scaled_flow_upper": 22325.869980363375
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 8,
+      "tau": "1/20",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9932632349995091,
+      "flow_upper": 0.0010033372021412067,
+      "scaled_flow_upper": 59.86722668635507
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 8,
+      "tau": "1/20",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9932632349995091,
+      "flow_upper": 0.0010033372021412067,
+      "scaled_flow_upper": 232.9074623224767
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 8,
+      "tau": "1/20",
+      "ratio": "1",
+      "normalized_head_lower": 0.9932632349995091,
+      "flow_upper": 0.0010033372021412067,
+      "scaled_flow_upper": 2233.5831772497254
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 8,
+      "tau": "1/20",
+      "ratio": "10",
+      "normalized_head_lower": 0.9932632349995091,
+      "flow_upper": 0.0010033372021412067,
+      "scaled_flow_upper": 22325.870120316467
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 12,
+      "tau": "1/1000",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.999890747958368,
+      "flow_upper": 0.0010000535349318342,
+      "scaled_flow_upper": 443.34205256835315
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 12,
+      "tau": "1/1000",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.999890747958368,
+      "flow_upper": 0.0010000535349318342,
+      "scaled_flow_upper": 3627.3689388197954
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 12,
+      "tau": "1/1000",
+      "ratio": "1",
+      "normalized_head_lower": 0.999890747958368,
+      "flow_upper": 0.0010000535349318342,
+      "scaled_flow_upper": 36174.95374314007
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 12,
+      "tau": "1/1000",
+      "ratio": "10",
+      "normalized_head_lower": 0.999890747958368,
+      "flow_upper": 0.0010000535349318342,
+      "scaled_flow_upper": 361739.6366478389
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 12,
+      "tau": "1/200",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9993317881966792,
+      "flow_upper": 0.0010003286021334793,
+      "scaled_flow_upper": 443.37996685965277
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 12,
+      "tau": "1/200",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9993317881966792,
+      "flow_upper": 0.0010003286021334793,
+      "scaled_flow_upper": 3627.374411031657
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 12,
+      "tau": "1/200",
+      "ratio": "1",
+      "normalized_head_lower": 0.9993317881966792,
+      "flow_upper": 0.0010003286021334793,
+      "scaled_flow_upper": 36174.954293349154
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 12,
+      "tau": "1/200",
+      "ratio": "10",
+      "normalized_head_lower": 0.9993317881966792,
+      "flow_upper": 0.0010003286021334793,
+      "scaled_flow_upper": 361739.63670286286
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 12,
+      "tau": "1/50",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9954978410870728,
+      "flow_upper": 0.0010022267597484132,
+      "scaled_flow_upper": 443.6417370106693
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 12,
+      "tau": "1/50",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9954978410870728,
+      "flow_upper": 0.0010022267597484132,
+      "scaled_flow_upper": 3627.4122137266313
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 12,
+      "tau": "1/50",
+      "ratio": "1",
+      "normalized_head_lower": 0.9954978410870728,
+      "flow_upper": 0.0010022267597484132,
+      "scaled_flow_upper": 36174.95809430419
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 12,
+      "tau": "1/50",
+      "ratio": "10",
+      "normalized_head_lower": 0.9954978410870728,
+      "flow_upper": 0.0010022267597484132,
+      "scaled_flow_upper": 361739.6370829792
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 12,
+      "tau": "1/20",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9954825774729927,
+      "flow_upper": 0.0010022343265228466,
+      "scaled_flow_upper": 443.64278099625403
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 12,
+      "tau": "1/20",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9954825774729927,
+      "flow_upper": 0.0010022343265228466,
+      "scaled_flow_upper": 3627.4123645643117
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 12,
+      "tau": "1/20",
+      "ratio": "1",
+      "normalized_head_lower": 0.9954825774729927,
+      "flow_upper": 0.0010022343265228466,
+      "scaled_flow_upper": 36174.958109470645
+    },
+    {
+      "slot_id": "pressure-interior",
+      "depth": 12,
+      "tau": "1/20",
+      "ratio": "10",
+      "normalized_head_lower": 0.9954825774729927,
+      "flow_upper": 0.0010022343265228466,
+      "scaled_flow_upper": 361739.637084496
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 8,
+      "tau": "1/1000",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.999965215122882,
+      "flow_upper": 0.001000017140860781,
+      "scaled_flow_upper": 1.1466956095473182
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 8,
+      "tau": "1/1000",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.999965215122882,
+      "flow_upper": 0.001000017140860781,
+      "scaled_flow_upper": 1.2070264327603473
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 8,
+      "tau": "1/1000",
+      "ratio": "1",
+      "normalized_head_lower": 0.999965215122882,
+      "flow_upper": 0.001000017140860781,
+      "scaled_flow_upper": 1.9624119424011361
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 8,
+      "tau": "1/1000",
+      "ratio": "10",
+      "normalized_head_lower": 0.999965215122882,
+      "flow_upper": 0.001000017140860781,
+      "scaled_flow_upper": 13.098842486216583
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 8,
+      "tau": "1/200",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9997979372092747,
+      "flow_upper": 0.0010000997691601776,
+      "scaled_flow_upper": 1.146789817311894
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 8,
+      "tau": "1/200",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9997979372092747,
+      "flow_upper": 0.0010000997691601776,
+      "scaled_flow_upper": 1.207120489360139
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 8,
+      "tau": "1/200",
+      "ratio": "1",
+      "normalized_head_lower": 0.9997979372092747,
+      "flow_upper": 0.0010000997691601776,
+      "scaled_flow_upper": 1.9624937876915565
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 8,
+      "tau": "1/200",
+      "ratio": "10",
+      "normalized_head_lower": 0.9997979372092747,
+      "flow_upper": 0.0010000997691601776,
+      "scaled_flow_upper": 13.098858764271679
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 8,
+      "tau": "1/50",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9987696707454223,
+      "flow_upper": 0.0010006099470111956,
+      "scaled_flow_upper": 1.1473714910930803
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 8,
+      "tau": "1/50",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9987696707454223,
+      "flow_upper": 0.0010006099470111956,
+      "scaled_flow_upper": 1.2077012303453303
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 8,
+      "tau": "1/50",
+      "ratio": "1",
+      "normalized_head_lower": 0.9987696707454223,
+      "flow_upper": 0.0010006099470111956,
+      "scaled_flow_upper": 1.9629991676722018
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 8,
+      "tau": "1/50",
+      "ratio": "10",
+      "normalized_head_lower": 0.9987696707454223,
+      "flow_upper": 0.0010006099470111956,
+      "scaled_flow_upper": 13.098959299936821
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 8,
+      "tau": "1/20",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9984448563301537,
+      "flow_upper": 0.0010007713769680411,
+      "scaled_flow_upper": 1.1475555437214549
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 8,
+      "tau": "1/20",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9984448563301537,
+      "flow_upper": 0.0010007713769680411,
+      "scaled_flow_upper": 1.207884988016934
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 8,
+      "tau": "1/20",
+      "ratio": "1",
+      "normalized_head_lower": 0.9984448563301537,
+      "flow_upper": 0.0010007713769680411,
+      "scaled_flow_upper": 1.963159092647074
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 8,
+      "tau": "1/20",
+      "ratio": "10",
+      "normalized_head_lower": 0.9984448563301537,
+      "flow_upper": 0.0010007713769680411,
+      "scaled_flow_upper": 13.098991121689235
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 12,
+      "tau": "1/1000",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9999747874749633,
+      "flow_upper": 0.0010000123547321321,
+      "scaled_flow_upper": 1.146706935553372
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 12,
+      "tau": "1/1000",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9999747874749633,
+      "flow_upper": 0.0010000123547321321,
+      "scaled_flow_upper": 1.2070395501469235
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 12,
+      "tau": "1/1000",
+      "ratio": "1",
+      "normalized_head_lower": 0.9999747874749633,
+      "flow_upper": 0.0010000123547321321,
+      "scaled_flow_upper": 1.962449904486935
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 12,
+      "tau": "1/1000",
+      "ratio": "10",
+      "normalized_head_lower": 0.9999747874749633,
+      "flow_upper": 0.0010000123547321321,
+      "scaled_flow_upper": 13.099219932870957
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 12,
+      "tau": "1/200",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9998457946325684,
+      "flow_upper": 0.0010000758424575237,
+      "scaled_flow_upper": 1.146779321452234
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 12,
+      "tau": "1/200",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9998457946325684,
+      "flow_upper": 0.0010000758424575237,
+      "scaled_flow_upper": 1.2071118198894375
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 12,
+      "tau": "1/200",
+      "ratio": "1",
+      "normalized_head_lower": 0.9998457946325684,
+      "flow_upper": 0.0010000758424575237,
+      "scaled_flow_upper": 1.962512791054113
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 12,
+      "tau": "1/200",
+      "ratio": "10",
+      "normalized_head_lower": 0.9998457946325684,
+      "flow_upper": 0.0010000758424575237,
+      "scaled_flow_upper": 13.099232439999332
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 12,
+      "tau": "1/50",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9989610353809545,
+      "flow_upper": 0.0010005143184420766,
+      "scaled_flow_upper": 1.147279252396904
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 12,
+      "tau": "1/50",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9989610353809545,
+      "flow_upper": 0.0010005143184420766,
+      "scaled_flow_upper": 1.2076109490054296
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 12,
+      "tau": "1/50",
+      "ratio": "1",
+      "normalized_head_lower": 0.9989610353809545,
+      "flow_upper": 0.0010005143184420766,
+      "scaled_flow_upper": 1.9629471418835154
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 12,
+      "tau": "1/50",
+      "ratio": "10",
+      "normalized_head_lower": 0.9989610353809545,
+      "flow_upper": 0.0010005143184420766,
+      "scaled_flow_upper": 13.099318841120647
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 12,
+      "tau": "1/20",
+      "ratio": "1/100",
+      "normalized_head_lower": 0.9989575130300575,
+      "flow_upper": 0.0010005160676517541,
+      "scaled_flow_upper": 1.1472812467685083
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 12,
+      "tau": "1/20",
+      "ratio": "1/10",
+      "normalized_head_lower": 0.9989575130300575,
+      "flow_upper": 0.0010005160676517541,
+      "scaled_flow_upper": 1.2076129401797073
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 12,
+      "tau": "1/20",
+      "ratio": "1",
+      "normalized_head_lower": 0.9989575130300575,
+      "flow_upper": 0.0010005160676517541,
+      "scaled_flow_upper": 1.9629488747302017
+    },
+    {
+      "slot_id": "wetting-interior",
+      "depth": 12,
+      "tau": "1/20",
+      "ratio": "10",
+      "normalized_head_lower": 0.9989575130300575,
+      "flow_upper": 0.0010005160676517541,
+      "scaled_flow_upper": 13.099319185873714
+    }
+  ],
+  "integrated_new_tails": 0,
+  "new_confirmation": false
+}
