@@ -1,0 +1,11 @@
+{
+  "CSV_cells": 10342,
+  "CSV_rows": 1225,
+  "all_displayed_certificate_values_outward": true,
+  "clarification_kernel_inclusions": 153,
+  "display_lower_endpoint_is_actual_pressure_lower": false,
+  "exact_rational_predicates": 1309,
+  "physical_uncertainty_enclosed": false,
+  "status": "PASS",
+  "workflow_diagnostic": "A read-only summary one-liner had an unmatched bracket and failed SyntaxError;the corrected command read the same immutable first report. No scientific execution or byte changed."
+}

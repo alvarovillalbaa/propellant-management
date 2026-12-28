@@ -1,0 +1,27 @@
+{
+  "all_selected_tables_exposed_before_freeze": true,
+  "doi": "10.3390/app14167173",
+  "earlier_direct_GET_failure": "acquisition.json",
+  "files": {
+    "source/context-web-export.txt": {
+      "bytes": 34582,
+      "mtime_ns": "1795079487960470668",
+      "sha256": "1fd9d62ef45635f21f4e0dcb377a032a61d8c610489862410043a73542a9d128"
+    },
+    "source/tables-web-export.txt": {
+      "bytes": 25538,
+      "mtime_ns": "1795079487924581936",
+      "sha256": "2ae5b69ea742dabc56cde295cd5c1e28b127152aea9905ff4d65283bf71fc340"
+    }
+  },
+  "independent_transcription_review": false,
+  "new_measurements": 0,
+  "original_publisher_body_acquired": false,
+  "primary_time_series_acquired": false,
+  "publisher_body_digest_authenticated": false,
+  "recorded_at": "2026-11-19T09:13:20.218662+00:00",
+  "source_license": "CC BY4.0 declared in the captured article footer;authors and DOI retained.",
+  "source_url": "https://www.mdpi.com/2076-3417/14/16/7173",
+  "status": "NORMALIZED_WEB_EXPORT_CAPTURED",
+  "transport": "web tool rendered/extracted text exported exactly as returned,not original HTTP HTML or PDF bytes."
+}

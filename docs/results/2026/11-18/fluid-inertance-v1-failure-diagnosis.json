@@ -1,0 +1,98 @@
+{
+  "status": "PRESERVED_PRIMARY_REFINEMENT_FAILURE",
+  "source_freeze_sha256": "db5c14ee700313993b251f8de34231e39f4b9013ce45e8f08c8d6bda28e9ad14",
+  "source_study_sha256": "9b99ce10fac26bcaa3153046c40e452b7c9a455e6dcc54549b63dd4f419b70d6",
+  "complete_rows": 258,
+  "inertial_tails": 128,
+  "failed_rows": [
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "guard_depth": 8,
+      "closing_duration_s_exact": "1/50",
+      "inertia_time_over_closing_time_exact": "1/100",
+      "failed_checks": [
+        "refinement"
+      ],
+      "flow_refinement": [
+        {
+          "maximum_absolute_difference": 4.050933550409086e-09,
+          "maximum_fraction_of_tolerance": 4.050933550409086,
+          "pass": false
+        },
+        {
+          "maximum_absolute_difference": 3.646482352182012e-10,
+          "maximum_fraction_of_tolerance": 0.3646482352182012,
+          "pass": true
+        }
+      ],
+      "mechanical_residual_J": -1.6729747741219686e-17
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "guard_depth": 8,
+      "closing_duration_s_exact": "1/20",
+      "inertia_time_over_closing_time_exact": "1/100",
+      "failed_checks": [
+        "refinement"
+      ],
+      "flow_refinement": [
+        {
+          "maximum_absolute_difference": 1.4207723782189152e-09,
+          "maximum_fraction_of_tolerance": 1.4207723782189152,
+          "pass": false
+        },
+        {
+          "maximum_absolute_difference": 2.49246848854634e-10,
+          "maximum_fraction_of_tolerance": 0.24924684885463397,
+          "pass": true
+        }
+      ],
+      "mechanical_residual_J": -2.7909735612029196e-17
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "guard_depth": 12,
+      "closing_duration_s_exact": "1/50",
+      "inertia_time_over_closing_time_exact": "1/100",
+      "failed_checks": [
+        "refinement"
+      ],
+      "flow_refinement": [
+        {
+          "maximum_absolute_difference": 2.906968100263585e-09,
+          "maximum_fraction_of_tolerance": 2.906968100263585,
+          "pass": false
+        },
+        {
+          "maximum_absolute_difference": 2.587569949974444e-10,
+          "maximum_fraction_of_tolerance": 0.2587569949974444,
+          "pass": true
+        }
+      ],
+      "mechanical_residual_J": -1.620675783584936e-17
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "guard_depth": 12,
+      "closing_duration_s_exact": "1/20",
+      "inertia_time_over_closing_time_exact": "1/100",
+      "failed_checks": [
+        "refinement"
+      ],
+      "flow_refinement": [
+        {
+          "maximum_absolute_difference": 1.0017110994853251e-09,
+          "maximum_fraction_of_tolerance": 1.001711099485325,
+          "pass": false
+        },
+        {
+          "maximum_absolute_difference": 1.6654084361578114e-10,
+          "maximum_fraction_of_tolerance": 0.16654084361578114,
+          "pass": true
+        }
+      ],
+      "mechanical_residual_J": -4.235461197803041e-17
+    }
+  ],
+  "correction_scope": "Only successor primary mesh1024/2048/4096. Frozen physical kernel, all258rows, source parameters, numerical thresholds, reference grids and earlier outcomes unchanged. Reused exposed cases; no new confirmation."
+}

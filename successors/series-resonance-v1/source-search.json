@@ -1,0 +1,15 @@
+{
+  "observed_on": "2026-11-19",
+  "question": "Obtain compatible public water-line observations before interpreting the ideal line/valve mathematics as physical calibration.",
+  "candidates": [
+    {"url":"https://www.mdpi.com/2311-5521/3/3/64","result":"Literature benchmark and published solver,not a newly acquired raw experimental record. Its code route at https://savannah.nongnu.org/projects/whammer/ returned unrelated rendered content;the release directory and one public mirror were unavailable through the web tool. No code executed or source authenticity inferred."},
+    {"url":"https://www.sciencedirect.com/science/article/pii/S0263224126019548","result":"Publisher data-availability text states SANDBOX raw/processed measurements are institutionally restricted and available under applicable agreements. No request sent,no restricted data accessed."},
+    {"url":"https://zenodo.org/records/14679579","result":"Public metadata describes two-phase air-pocket experiments and a6GB archive. No archive acquired;outside the selected single-liquid scope and bounded storage operation."},
+    {"url":"https://zenodo.org/records/15526459","result":"Liquid-nitrogen dataset excluded from this water-only workstream under owner scope. No archive or cryogenic property acquired."},
+    {"url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC11666582/","result":"Browser-verification page returned. No CAPTCHA or permission boundary bypassed;no paper or supplementary data acquired from this route."},
+    {"url":"https://www.mdpi.com/2076-3417/14/16/7173","result":"Selected primary laboratory article. Public Tables1-3 and geometry/method context captured as normalized web exports. Data-availability statement offers supporting data on reasonable request;no time series acquired,no request sent. Direct local HTTP acquisition failed DNS and remains recorded separately."}
+  ],
+  "new_primary_measurements":0,
+  "source_domain_transfer_or_physical_validation":false,
+  "scope":"A source-conditional reconstruction of published tabulated quantities and two-section eigenperiods;not a substitute for the missing synchronized raw wave/valve records."
+}

@@ -1,0 +1,12 @@
+{
+  "before_complete_contact_scan": true,
+  "exposed_parent_outputs": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "fa01cda91ff14e431a78d8ab141d302f2fa0503ca4a3cde1dfbb1687517e8844",
+    "contact.py": "6bef63cbfec474130ffc25ff0f004155b7ccd6521447f1bbd7b2b2f8125d05cb",
+    "deviation.md": "401392818d04715c586ac0161af723b3b87883811b3a4a4826fbed21dd4dfd86",
+    "protocol.json": "81f01157285d5533a274b921583651398bf9632509680c25892ce81a19b3dbe6"
+  },
+  "version": "ae08/gradient-pressure/contact/1.0.1"
+}

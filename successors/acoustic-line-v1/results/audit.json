@@ -1,0 +1,375 @@
+{
+  "all_time_peak_scope": "Complete affine cells through gamma+4 and the ideal closed-boundary recurrence;no physical forcing extension",
+  "cases": [
+    {
+      "Decimal80_balances": 9,
+      "boundary_flux_cells": 2,
+      "closed_sign_reversal_points": 2,
+      "gamma": {
+        "$q": "0"
+      },
+      "mesh_checks": [
+        {
+          "field_scalar_equalities": 594,
+          "mesh_cells": 8,
+          "node_pairs_checked": 297
+        },
+        {
+          "field_scalar_equalities": 2210,
+          "mesh_cells": 16,
+          "node_pairs_checked": 1105
+        },
+        {
+          "field_scalar_equalities": 8514,
+          "mesh_cells": 32,
+          "node_pairs_checked": 4257
+        }
+      ],
+      "peak_abs_valve_pressure": {
+        "$q": "1"
+      },
+      "residual_energy_fraction": {
+        "$q": "1"
+      },
+      "spatial_affine_cells": 13,
+      "spatial_snapshots": 9
+    },
+    {
+      "Decimal80_balances": 21,
+      "boundary_flux_cells": 5,
+      "closed_sign_reversal_points": 4,
+      "gamma": {
+        "$q": "1/4"
+      },
+      "mesh_checks": [
+        {
+          "field_scalar_equalities": 630,
+          "mesh_cells": 8,
+          "node_pairs_checked": 315
+        },
+        {
+          "field_scalar_equalities": 2346,
+          "mesh_cells": 16,
+          "node_pairs_checked": 1173
+        },
+        {
+          "field_scalar_equalities": 9042,
+          "mesh_cells": 32,
+          "node_pairs_checked": 4521
+        }
+      ],
+      "peak_abs_valve_pressure": {
+        "$q": "1"
+      },
+      "residual_energy_fraction": {
+        "$q": "11/12"
+      },
+      "spatial_affine_cells": 49,
+      "spatial_snapshots": 21
+    },
+    {
+      "Decimal80_balances": 21,
+      "boundary_flux_cells": 5,
+      "closed_sign_reversal_points": 4,
+      "gamma": {
+        "$q": "1"
+      },
+      "mesh_checks": [
+        {
+          "field_scalar_equalities": 738,
+          "mesh_cells": 8,
+          "node_pairs_checked": 369
+        },
+        {
+          "field_scalar_equalities": 2754,
+          "mesh_cells": 16,
+          "node_pairs_checked": 1377
+        },
+        {
+          "field_scalar_equalities": 10626,
+          "mesh_cells": 32,
+          "node_pairs_checked": 5313
+        }
+      ],
+      "peak_abs_valve_pressure": {
+        "$q": "1"
+      },
+      "residual_energy_fraction": {
+        "$q": "2/3"
+      },
+      "spatial_affine_cells": 44,
+      "spatial_snapshots": 21
+    },
+    {
+      "Decimal80_balances": 13,
+      "boundary_flux_cells": 3,
+      "closed_sign_reversal_points": 2,
+      "gamma": {
+        "$q": "2"
+      },
+      "mesh_checks": [
+        {
+          "field_scalar_equalities": 882,
+          "mesh_cells": 8,
+          "node_pairs_checked": 441
+        },
+        {
+          "field_scalar_equalities": 3298,
+          "mesh_cells": 16,
+          "node_pairs_checked": 1649
+        },
+        {
+          "field_scalar_equalities": 12738,
+          "mesh_cells": 32,
+          "node_pairs_checked": 6369
+        }
+      ],
+      "peak_abs_valve_pressure": {
+        "$q": "1"
+      },
+      "residual_energy_fraction": {
+        "$q": "1/3"
+      },
+      "spatial_affine_cells": 19,
+      "spatial_snapshots": 13
+    },
+    {
+      "Decimal80_balances": 25,
+      "boundary_flux_cells": 6,
+      "closed_sign_reversal_points": 4,
+      "gamma": {
+        "$q": "3"
+      },
+      "mesh_checks": [
+        {
+          "field_scalar_equalities": 1026,
+          "mesh_cells": 8,
+          "node_pairs_checked": 513
+        },
+        {
+          "field_scalar_equalities": 3842,
+          "mesh_cells": 16,
+          "node_pairs_checked": 1921
+        },
+        {
+          "field_scalar_equalities": 14850,
+          "mesh_cells": 32,
+          "node_pairs_checked": 7425
+        }
+      ],
+      "peak_abs_valve_pressure": {
+        "$q": "2/3"
+      },
+      "residual_energy_fraction": {
+        "$q": "2/27"
+      },
+      "spatial_affine_cells": 50,
+      "spatial_snapshots": 25
+    },
+    {
+      "Decimal80_balances": 17,
+      "boundary_flux_cells": 4,
+      "closed_sign_reversal_points": 2,
+      "gamma": {
+        "$q": "4"
+      },
+      "mesh_checks": [
+        {
+          "field_scalar_equalities": 1170,
+          "mesh_cells": 8,
+          "node_pairs_checked": 585
+        },
+        {
+          "field_scalar_equalities": 4386,
+          "mesh_cells": 16,
+          "node_pairs_checked": 2193
+        },
+        {
+          "field_scalar_equalities": 16962,
+          "mesh_cells": 32,
+          "node_pairs_checked": 8481
+        }
+      ],
+      "peak_abs_valve_pressure": {
+        "$q": "1/2"
+      },
+      "residual_energy_fraction": {
+        "$q": "0"
+      },
+      "spatial_affine_cells": 25,
+      "spatial_snapshots": 17
+    },
+    {
+      "Decimal80_balances": 29,
+      "boundary_flux_cells": 7,
+      "closed_sign_reversal_points": 4,
+      "gamma": {
+        "$q": "5"
+      },
+      "mesh_checks": [
+        {
+          "field_scalar_equalities": 1314,
+          "mesh_cells": 8,
+          "node_pairs_checked": 657
+        },
+        {
+          "field_scalar_equalities": 4930,
+          "mesh_cells": 16,
+          "node_pairs_checked": 2465
+        },
+        {
+          "field_scalar_equalities": 19074,
+          "mesh_cells": 32,
+          "node_pairs_checked": 9537
+        }
+      ],
+      "peak_abs_valve_pressure": {
+        "$q": "2/5"
+      },
+      "residual_energy_fraction": {
+        "$q": "2/75"
+      },
+      "spatial_affine_cells": 56,
+      "spatial_snapshots": 29
+    },
+    {
+      "Decimal80_balances": 25,
+      "boundary_flux_cells": 6,
+      "closed_sign_reversal_points": 2,
+      "gamma": {
+        "$q": "8"
+      },
+      "mesh_checks": [
+        {
+          "field_scalar_equalities": 1746,
+          "mesh_cells": 8,
+          "node_pairs_checked": 873
+        },
+        {
+          "field_scalar_equalities": 6562,
+          "mesh_cells": 16,
+          "node_pairs_checked": 3281
+        },
+        {
+          "field_scalar_equalities": 25410,
+          "mesh_cells": 32,
+          "node_pairs_checked": 12705
+        }
+      ],
+      "peak_abs_valve_pressure": {
+        "$q": "1/4"
+      },
+      "residual_energy_fraction": {
+        "$q": "0"
+      },
+      "spatial_affine_cells": 37,
+      "spatial_snapshots": 25
+    },
+    {
+      "Decimal80_balances": 41,
+      "boundary_flux_cells": 10,
+      "closed_sign_reversal_points": 2,
+      "gamma": {
+        "$q": "16"
+      },
+      "mesh_checks": [
+        {
+          "field_scalar_equalities": 2898,
+          "mesh_cells": 8,
+          "node_pairs_checked": 1449
+        },
+        {
+          "field_scalar_equalities": 10914,
+          "mesh_cells": 16,
+          "node_pairs_checked": 5457
+        },
+        {
+          "field_scalar_equalities": 42306,
+          "mesh_cells": 32,
+          "node_pairs_checked": 21153
+        }
+      ],
+      "peak_abs_valve_pressure": {
+        "$q": "1/8"
+      },
+      "residual_energy_fraction": {
+        "$q": "0"
+      },
+      "spatial_affine_cells": 61,
+      "spatial_snapshots": 41
+    }
+  ],
+  "counts": {
+    "Decimal80_balances": 201,
+    "boundary_time_cells": 48,
+    "characteristic_meshes": 27,
+    "dimensionless_cases": 9,
+    "mesh_field_scalar_equalities": 211762,
+    "same_inertance_witnesses": 3,
+    "spatial_affine_cells": 354,
+    "spatial_snapshots": 201
+  },
+  "freeze_sha256": "df35b0fb772f9846bdba83dcf399f9cb5b7cad4feeb9cbd18a77b71e5d462ceb",
+  "new_measurements": 0,
+  "old_inertial_tails_recomputed": false,
+  "operating_authority": "none",
+  "physical_validation": false,
+  "primary_modules_imported": false,
+  "same_inertance_witnesses": [
+    {
+      "gamma_at_same_closing_time": {
+        "$q": "4"
+      },
+      "instantaneous_peak_pressure_relative": {
+        "$q": "4"
+      },
+      "linear_closure_peak_pressure_relative": {
+        "$q": "2"
+      },
+      "linear_closure_residual_energy_fraction": {
+        "$q": "0"
+      },
+      "transit_over_reference": {
+        "$q": "1/4"
+      }
+    },
+    {
+      "gamma_at_same_closing_time": {
+        "$q": "1"
+      },
+      "instantaneous_peak_pressure_relative": {
+        "$q": "1"
+      },
+      "linear_closure_peak_pressure_relative": {
+        "$q": "1"
+      },
+      "linear_closure_residual_energy_fraction": {
+        "$q": "2/3"
+      },
+      "transit_over_reference": {
+        "$q": "1"
+      }
+    },
+    {
+      "gamma_at_same_closing_time": {
+        "$q": "1/4"
+      },
+      "instantaneous_peak_pressure_relative": {
+        "$q": "1/4"
+      },
+      "linear_closure_peak_pressure_relative": {
+        "$q": "1/4"
+      },
+      "linear_closure_residual_energy_fraction": {
+        "$q": "11/12"
+      },
+      "transit_over_reference": {
+        "$q": "4"
+      }
+    }
+  ],
+  "shared_written_linear_PDE_and_boundaries": true,
+  "status": "PASS",
+  "study_sha256": "4ba41f6f6ad34e0daa45c611b77f024274d83750c572eb60eec9a86dfb3cda41",
+  "version": "ae08/acoustic-line/1.0.0"
+}

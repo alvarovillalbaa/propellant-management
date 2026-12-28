@@ -1,0 +1,18 @@
+{
+  "before_full_capture": true,
+  "coefficient_algebra": "Exact derived rational coefficients from binary64 source primitives and authored r/tau; numerical stages use rounded approximations. Local remainder certificates exclude cumulative numerical error.",
+  "controls_per_runtime": 18,
+  "correction": "512/1024/2048 primary mesh; numerical gates and all128source variants unchanged.",
+  "evidence_receipts": {
+    "docs/results/2026/11-18/fluid-inertance-development-coefficient-checks.json": "025509ef3e2fa2d1b8161770cd2b2dc94810fd2da4ee179b6fe091bc5135c5b1",
+    "docs/results/2026/11-18/fluid-inertance-development-final-checks.json": "662c332c0bed8dc17122444b60130ff7fa92f7d1a60637165f13ba0d871aac58",
+    "docs/results/2026/11-18/fluid-inertance-development-first-checks.json": "18159e7d4e86e165ff7f66743f8b1d1087d6b9c94d8108043161a447cf93f505",
+    "docs/results/2026/11-18/fluid-inertance-input-comparisons.json": "d015b98f5cec93038ac5bf95c3959f90b838022327c19fb853ee81cfaa7c5492",
+    "docs/results/2026/11-18/fluid-inertance-native-baseline.json": "9aa2d667ce915841a3d09b4d4540d19083aa0a1d28a47934f4fd8a487b91aafd",
+    "docs/results/2026/11-18/fluid-inertance-prefreeze-controls.json": "7a4a8a979e72bac78933ce6bf581734d4ad413f217c1a66268f3c56caad1a52d",
+    "docs/results/2026/11-18/fluid-inertance-prefreeze-grid-refusal.json": "3aaa52fa4a97123adc5e9cc02cd4f49531c6ba6ee4c3b8323a281e9ba5dc29e7",
+    "docs/results/2026/11-18/fluid-inertance-source-review.json": "d2acb0bfc73d18a0d9280178fa02d137aacbb9c3beb09ab5c79e54577117703e"
+  },
+  "previous_refinement_control": "Authored constant-head r=0.01 refused128/256/512 before freeze; original protocol, source hashes and both failure receipts remain preserved.",
+  "version": "ae08/fluid-inertance/1.0.0"
+}

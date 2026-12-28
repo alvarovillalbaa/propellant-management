@@ -1,0 +1,33 @@
+{
+  "version":"ae08/damped-tail/1.0.0",
+  "question":"How does strictly positive linear flow friction after nominal closure replace lossless recurrence by a uniform eventually quiet pressure tail for every accepted matched initial field?",
+  "registration":"Before first complete new matrix. All850source fields,old energies,gradients,recurrence,boxes and failures exposed. Not independent confirmation,external preregistration or a novelty claim.",
+  "cohort":{"source_fields":850,"friction_cards":4,"state_rate_roles":3400,"pressure_cap_roles":13600},
+  "friction_cards":[
+    {"id":"lossless","kappa_interval":["0","0"]},
+    {"id":"rate_0p01_to_0p1","kappa_interval":["1/100","1/10"]},
+    {"id":"rate_0p1_to_1","kappa_interval":["1/10","1"]},
+    {"id":"rate_1_to_10","kappa_interval":["1","10"]}
+  ],
+  "pressure_caps":["0","1/1000","1/100","1/10"],
+  "maximum_new_evidence_bytes":25165824,
+  "maximum_report_bytes":12582912,
+  "dyadic_search_cap":4096,
+  "model":"For elapsed time t>=0 from the accepted nominal lossless closure field,stipulate p_t=-Z*Q_x,Q_t=-p_x/Z-kappa*Q,p(0,t)=0,Q(end,t)=0,continuous p,Q at junction. Kappa is one common constant nonnegative normalized rate per system. Its interval is a parameter family,not temporal modulation,identified physical friction or independent section rates. The damped command/closure process is not computed;matching its initial state is a new assumption.",
+  "energy_virial":"Let E=.5*integral(p^2/Z+Z*Q^2),P=integral p^2/Z,K=integral Z*Q^2,w=integral_0^x Z*Q,V=-integral w*p/Z. Then E'=-kappa*K,w_t=-p-kappa*w,V'=P-K-kappa*V,|V|<=sqrt(D)*E with D=integral(int_0^x Z)/Z. For delta=kappa/(2+kappa^2*D),L=E-delta*V has .5E<=L<=1.5E and L'<=-delta*E. Hence E(t)<=3*exp(-rho*t)*E0,rho=2delta/3. Delta is unimodal in positive kappa,so the minimum over a closed interval is at an endpoint.",
+  "generator_energy":"The bounded friction perturbation preserves the lossless generator domain and yields a C0group;apply the same decay bound to A_kappa*x. Initial G(kappa)=.5||A_kappa*x0||^2=F0+kappa*C0+kappa^2*Eq0,where F0=.5*integral(p_x^2/Z+Z*Q_x^2),C0=integral p_x*Q,Eq0=.5*integral Z*Q^2. This convex quadratic has its maximum at a rate endpoint. Audit evaluates the damped generator norm directly by exact Boole quadrature rather than reusing this polynomial expansion.",
+  "pressure_envelope":"Since p(0)=0,p_x=-Z*(Q_t+kappa*Q),Cauchy and Young give sup_x|p|^2<=4J*(G+kappa^2*E),J=integral Z=1. Thus the whole parameter family satisfies sup|p(t)|^2<=B*exp(-rho_min*t),B=12J*(G0_max+kappa_max^2*E0). No spatial/time grid supplies the upper. Prefactors/rates are conservative,not optimal.",
+  "dyadic_tail":"For each positive cap choose the least integer n>=0with B*2^-n<cap^2. Since exp(-n)<=2^-n,all t>=n/rho_min satisfy |p|<cap. Primary bit-length arithmetic and independent doubling/binary search check this exact rational certificate and the preceding integer. It is least only for this dyadic sufficient-envelope rule,not an actual minimum settling time. No logarithm or exponential approximation is required.",
+  "zero_cap":"A nonzero source state cannot have an identically zero pressure tail:zero p on a future interval forces Q_x=0,and Q(end)=0 forces Q=0;bounded-perturbation group injectivity excludes finite extinction. This does not provide a nonzero cap recurrence horizon under friction. The zero state remains zero.",
+  "lossless_comparison":"At kappa=0 retain complete parent recurrence fields/caps and accepted all-time pressure uppers. Classify eventual all-time caps using the accepted upper,strict E/H recurrence obstruction,or unresolved. Never transfer old constant-energy recurrence to kappa>0. Existing4250continuous boxes/17000box-cap outcomes retain lossless scope;no damped box guarantee.",
+  "audit":"No new primary kernel/study import or future wave solver. Reopen all850original gzip/canonical field hashes. Independent Boole pressure/flow energies,Simpson gradients and integration-by-parts cross integral;direct Boole generator energies at every distinct registered rate endpoint. Rebuild all source joins,3400envelopes/13600caps,rate endpoint minima,dyadic minimality and summaries. Fraction,source bytes,written PDE/Lyapunov theory remain shared;not a formal program or independent physical proof.",
+  "unit_roles":{"normalized_pressure":"1","normalized_energy":"1","normalized_time":"1","normalized_friction_rate":"1","dyadic_step":"1"},
+  "limits":[
+    "All850closure states are reused from the accepted lossless command. A frictional postclosure initial-value problem is a matched-state counterfactual,not a simulated damped closure or validated physical trajectory.",
+    "One uniform constant linear flow-drag rate is authored. No calibrated wall shear,unsteady friction memory,turbulence,cavitation,wall viscoelasticity,temperature dependence or physical pressure/time units. Acoustic dissipation is not a thermal or propellant-heating model.",
+    "The energy/graph estimate and dyadic horizon are sufficient conservative bounds,not exact peaks,sharp decay rates,actual first/last violations or minimum settling times. No uniform positive decay rate as kappa tends to0.",
+    "Old lossless recurrence and all4250boxes/17000box-cap outcomes stay unchanged and in their original model. No damped continuous-box robustness,command-time cap,native/consumer admission,physical valve/material qualification or operating authority.",
+    "No measurement,new empirical source body,environment,dependency,source-tree copy,hardware,publication or recovered-laptop merge. Fresh source export/install and archived pilot/main-v1 replay remain storage-gated."
+  ],
+  "failure_policy":"Exclusive first capture/audit. Preserve every state,rate,cap,negative and unresolved result. A scientific change after freeze requires a successor/deviation."
+}

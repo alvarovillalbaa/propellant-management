@@ -1,0 +1,17 @@
+{
+  "before_first_complete_accepted_matrix": true,
+  "files_sha256": {
+    "audit.py": "ab57d2fc2cff7d8d3f83e5d8d13bbcdd96bb21160d91c9a745ccd3da5c8f1e81",
+    "deviation.md": "dddca2105e8c295ca5b1f127f835c98bbe62241e2fa5ed8b65635b7c377a6c9a",
+    "kernel.py": "efc6c29d783e6af51c5bbfb91f1791a1b78dc471887743d1bfe4eec72faf9a2b",
+    "protocol.json": "520b4e7a695aca7cdd62c3ee76a38f969da42f5b103a77843acfee07a12be7fc",
+    "record.py": "3dfba295c80b8d603a98be45588c565149efeff8fb51f3ef5008bdeb33060249",
+    "reference.md": "bf139ab50c95d3c11188b78e9a516502a640c6cadfad1b4c09f90ce53f83544e",
+    "source-binding.json": "04243ac26d090a8c4c746c41f8e9722e743304bded4373129a83fe028c5306d4",
+    "study.py": "8901de62b95acdc5e6fb9c67970267a5414b7ca33192b38a21b476969fb9f4dd",
+    "tests/unit/test_box_pressure.py": "2521471e88d8f61b016ac83c2f34ca3798f681b41a8e543d94eea6cb283957c0"
+  },
+  "original_contract_refusal_preserved": true,
+  "recorded_at": "2026-11-21T16:17:33.395237+00:00",
+  "version": "ae08/box-pressure/1.0.1"
+}

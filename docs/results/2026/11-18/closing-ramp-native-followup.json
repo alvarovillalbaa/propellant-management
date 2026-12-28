@@ -1,0 +1,49 @@
+{
+  "checks": [
+    {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/study.py",
+        "replay",
+        "main-v2"
+      ],
+      "elapsed_s": 22.25251483399188,
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "main-v2: 1296 scheduled runs recomputed; 5 deliberate domain/sensor probes\n"
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/analyze.py",
+        "main-v2",
+        "--check"
+      ],
+      "elapsed_s": 2.09356399999524,
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "Useful observer improvement not demonstrated under the preregistered joint threshold\n"
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/export.py",
+        "--check"
+      ],
+      "elapsed_s": 0.12781333300517872,
+      "exit_code": 0,
+      "stderr": "",
+      "stdout": "FND-01 envelopes reproduced\n"
+    }
+  ],
+  "environment": {
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "PYTHONPATH": "src"
+  },
+  "prior_python312_byte_replay_failure_retained": "closing-ramp-native-checks.json",
+  "scope": "Original host interpreter for native byte replay;frozen ledgers/code unchanged. No new source copy.",
+  "status": "PASS"
+}

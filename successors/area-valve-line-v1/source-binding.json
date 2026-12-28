@@ -1,0 +1,24 @@
+{
+  "new_measurements": 0,
+  "owner_files": {
+    "AGENTS.md": "f64b9de1292a3220be78b054c0202fe35626f95b6c34be509c8e47c26a7b88d8",
+    "docs/references/method.md": "27f71307afb49fce1a8f6623bb7185207aef6391d38131d2cf51a547f7656dd8",
+    "experiments/main-v2-protocol.json": "ed9ace6d511a7a44c08a40a79c44b1d273d821a748722edcf7de24f8ab0266fe",
+    "successors/acoustic-line-v1/audit.py": "5228ce9595e189df3d0bb0811a84d344fb10ebc000af888cd1e699cf21d12727",
+    "successors/acoustic-line-v1/freeze.json": "df35b0fb772f9846bdba83dcf399f9cb5b7cad4feeb9cbd18a77b71e5d462ceb",
+    "successors/acoustic-line-v1/line.py": "71cdbf327bdae704b74b921944324b301a925ac73a156f255af8ef994e9981f3",
+    "successors/acoustic-line-v1/protocol.json": "d4e432f0ac432bb8438bcd92574380b7c01a7d66e875d140ff5fb9b465b7d5cd",
+    "successors/acoustic-line-v1/reference.md": "fda7c769208df62e38a7099b554ec263de200b7720db73039575ccadd8e57bff",
+    "successors/acoustic-line-v1/results/audit.json": "3c44f7f0868fe1a9b89eefec25e0bfc1c8c68669beb39e8fd19ca4d8e53dc4b9",
+    "successors/acoustic-line-v1/results/study.json": "4ba41f6f6ad34e0daa45c611b77f024274d83750c572eb60eec9a86dfb3cda41",
+    "successors/acoustic-line-v1/source-binding.json": "6989167e376ac940424d6ac3e76916245dbdb0b89bb309b2fe2ec09bf18e441b",
+    "successors/fluid-inertance-v1.0.2/freeze.json": "b826705761b1413437d42d3c458e4de45c7e380a4676fdbe809dbef7fb960b10",
+    "successors/fluid-inertance-v1.0.2/protocol.json": "bcf84412b406a59d7eb5ef0a145ca361ee0478c1dc62683fa86dc665c5d07a42",
+    "successors/fluid-inertance-v1.0.2/results/independent.json": "4521b9b27edd3d84cb5fea0bc6c23d135b08ee751d307fbc06153b7e255e96f8",
+    "successors/fluid-inertance-v1.0.2/results/study.json": "26818ec821bf1aeae9be36b76bb420f0bf18106343b772f9161de4b790656076",
+    "successors/fluid-inertance-v1/reference.md": "d29baa06c02328a262f43fb1ba20d7a2250b114aeefa3293507585991ded1378"
+  },
+  "parent_sources_or_outcomes_changed": false,
+  "scope": "Exposed ideal line scaling/reflections and earlier nonlinear valve limitations. No old trajectory is relabeled as a new coupled tank/consumer result.",
+  "version": "ae08/area-valve-line/1.0.0"
+}

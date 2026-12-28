@@ -1,0 +1,42 @@
+{
+  "artifact_id": "ae08-interval-compliance-v1",
+  "artifact_type": "ConditionalHeldTapeIntervalCompliance",
+  "evidence_class": "derived",
+  "limitations": [
+    "Conditional continuous solution under old held actions/flows; no event-driven controller or flow recomputation.",
+    "Source discretized endpoints are preserved separately; continuous endpoints are not source states.",
+    "A passing whole-cell cover establishes only declared-model inequalities; failed cover alone is indeterminate.",
+    "Strictly signed point witnesses establish model violations, not first-event times.",
+    "Incomplete source history or domain exit/uncertainty makes combined status indeterminate.",
+    "An infeasible held flow is conditional and does not establish actual delivered mass.",
+    "Directed Decimal transcendental implementation, analytic derivation and inherited card/physics assumptions remain trusted; no independent formal checker.",
+    "No new observations, holdout, observer qualification, fuel/hydrogen/cryogenic/phase-change/engine-start or hardware operating authority.",
+    "Current gitless network-denied source export and fresh install remain separate storage-gated checks.",
+    "FND checks integrity and structure;it does not validate the mathematics,water model or operating authority."
+  ],
+  "payload_path": "successors/interval-compliance-v1/results/independent.json",
+  "payload_schema": "ae08/interval-compliance-audit/1.0.0",
+  "payload_sha256": "15c5e15139bd684f81564c2a5bfa36a8adcc3cea8ffc68020d3162f7d56dedd2",
+  "producer_version": "1.0.0",
+  "project_id": "AE-08",
+  "provenance": {
+    "created_at": "2026-11-18T07:09:26.090742+00:00",
+    "parent_artifact_ids": [
+      "ae08-consumer-compliance-v2"
+    ],
+    "producer_revision": "sha256:b5a283033e4c36ad4e5f6608e598d8074a5aa249dae9abc6b960814c4d61bc7f",
+    "source_refs": [
+      "urn:sha256:8dd90eb585b0b0fb2806674e71934804ffc99765cfdb86406d15d591289c814e",
+      "urn:sha256:0d2d646763e59f3dffe4320494eb9a594d32693a511718193d7fc11135e03f8e"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "energy": "J",
+    "mass": "kg",
+    "pressure": "Pa",
+    "temperature": "K",
+    "time": "s",
+    "wetting": "m"
+  }
+}

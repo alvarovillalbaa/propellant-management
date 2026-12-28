@@ -1,0 +1,11 @@
+{
+  "controls_per_runtime": 20,
+  "evidence_receipts": {
+    "docs/results/2026/11-18/fluid-inertance-v1-targeted-reference-diagnostic.json": "1310b95ac52374bf85d20022598c175f5a5711772c4544bfdc2b107cac59d505",
+    "docs/results/2026/11-18/fluid-inertance-v1.0.1-development-controls.json": "f3b1bdbe369bde5d6d5770c722615419cb9d88fb1daa57f5e9d5dc6a959ce3e2",
+    "docs/results/2026/11-18/fluid-inertance-v1.0.1-development-recording-failure.json": "cfa3e275f88fff7710b22da2b7db8a87b6e583eb5679a6b7d1f1f3ad132cbde7",
+    "docs/results/2026/11-18/fluid-inertance-v1.0.1-structural-equivalence.json": "1e4706546cee422f42b814aa47dcfc4dd47c303fa41c710ae3088d727e8157fa"
+  },
+  "new_full_scientific_matrix_executed": false,
+  "version": "ae08/fluid-inertance/1.0.1"
+}

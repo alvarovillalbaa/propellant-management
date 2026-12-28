@@ -1,0 +1,676 @@
+{
+  "scope": "Local source comparison. No assertion of physical validation or a complete independent historical replay.",
+  "remote_base": "db42d9673a7e1ebffa61ac906dd6826a524a6ccc",
+  "local_parent": "99531d37d984fe4887a8d840c66e1e85f0f0b477",
+  "review": "Retain authored methods, protocols and evidence. External source bodies require documented reuse. Exclude machine-specific content. Keep failed attempts. Original frozen receipts remain at their historical paths.",
+  "omissions": {
+    "docs/results/2026/11-18/check_guarded_feed.py": {
+      "sha256": "3d98181b8d9c1bdc08609d78dfcdc83f4f626a9480f6e41a8bc58acfd9c6cd07",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/closing-ramp-audit-replay-312-command.json": {
+      "sha256": "599dbe7987bc0b130f8b32b83cce516cccaa77d1f939a6ac93a0ae69055d3554",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/closing-ramp-development-first-checks.json": {
+      "sha256": "368636a8816d63019d9ddc0e07d15bc75a207a29983deb6f0b7175808e1ad760",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/closing-ramp-first-audit-command.json": {
+      "sha256": "0806634e1b5de79a55685477bbfd262ae061f78c7b8d78cc369ffa72fe517cbf",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/closing-ramp-first-capture-command.json": {
+      "sha256": "76b385e6094f7297b2b8e29a1d25d5c67028a56596f9872b1ec18178027a3428",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/closing-ramp-native-checks.json": {
+      "sha256": "c41069d6503c4ccffc2e3053533050682e568591f4fb648f87581e6d0532cf75",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/closing-ramp-native-contracts.json": {
+      "sha256": "58c31e066a12049c21ef722852a93c0461ed0119e8246dceed21e7801a90b2d3",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/closing-ramp-replay-312-command.json": {
+      "sha256": "fd3fefa1e61acb5fa30b5e147b5b0905baf82babb5597d9323313d58dc162fd7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/fluid-inertance-analysis-readback-python312.json": {
+      "sha256": "9db5d18b1c8f96d7fb57b085f28668164df4fe8600c2e4e76ea973365dafe84e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/fluid-inertance-contract-readback.json": {
+      "sha256": "861f61c5969775161100721121e7c0c257105846c5ec08ee0ba7e1eed1857ad9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/fluid-inertance-development-coefficient-checks.json": {
+      "sha256": "025509ef3e2fa2d1b8161770cd2b2dc94810fd2da4ee179b6fe091bc5135c5b1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/fluid-inertance-development-final-checks.json": {
+      "sha256": "662c332c0bed8dc17122444b60130ff7fa92f7d1a60637165f13ba0d871aac58",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/fluid-inertance-development-first-checks.json": {
+      "sha256": "18159e7d4e86e165ff7f66743f8b1d1087d6b9c94d8108043161a447cf93f505",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/fluid-inertance-first-phases.json": {
+      "sha256": "907cd251fe601d6dc9872aba3a41d7a388a801061c6b204db85506b624f60e64",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/fluid-inertance-native-baseline.json": {
+      "sha256": "9aa2d667ce915841a3d09b4d4540d19083aa0a1d28a47934f4fd8a487b91aafd",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/fluid-inertance-prefreeze-controls.json": {
+      "sha256": "7a4a8a979e72bac78933ce6bf581734d4ad413f217c1a66268f3c56caad1a52d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/fluid-inertance-replay-python311.json": {
+      "sha256": "007daf028a9340a8b8f3ff5dc4fac541801c88f4e87693faacc044906cdb2e68",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/fluid-inertance-replay-python312.json": {
+      "sha256": "ccee753d0b1045730cfbc0c087fbc1da9c2c45a48c6cae68d6f747b4b6b3b9bd",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/fluid-inertance-runtime-metadata.json": {
+      "sha256": "2d2b9fe90a6f9113cc917266aeabef6b5ab520a1dc6068f75d0c76979e37ff3c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/fluid-inertance-storage-end.json": {
+      "sha256": "8bdd08c999c1dee2a077d29b720dba4717021699f6427a85fa2e0c059f4e8a0c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/fluid-inertance-v1-audit-refusal.json": {
+      "sha256": "8c3754f0319ded08ee09232e9e8ca8727e21a955b7c19ad85f9884302ce69446",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/fluid-inertance-v1.0.1-development-controls.json": {
+      "sha256": "f3b1bdbe369bde5d6d5770c722615419cb9d88fb1daa57f5e9d5dc6a959ce3e2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/fluid-inertance-v1.0.1-first-phases.json": {
+      "sha256": "933505ed6c4fc0506e312c39c49188e57992b4582a53cabdbc03fa6dbc4a72c5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/fluid-inertance-v1.0.2-first-phases.json": {
+      "sha256": "7356fa18ee5f29b0d060820d591cda98247205fd2e267d61172284eae891f587",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/fluid-inertance-v1.0.2-launcher-controls.json": {
+      "sha256": "b8435b81c6414f639ed991f326cbbd14f51bad97a5c603bd1734327c3209fc50",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/fluid-inertance-verification.json": {
+      "sha256": "a743bcd5b406ce7a685ea15afb4d85af4910ec063dfc4b9f6be9822ab27ca7b1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/guarded-feed-native-checks.json": {
+      "sha256": "4d5b9139e85dc20fbc8d6ce5b6e9e0c2f88de0f98975291cb367ee7b299b8e78",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/guarded-feed-replay.json": {
+      "sha256": "0f4af26700b992dc3019ff61927fbf02225cdaeb797d87db2a9610418d92dae9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/hydraulic-area-analysis-checks.json": {
+      "sha256": "7049d06dfa102d29164aa4a5b748fb08af5a23e6630168f4f665021205c9be80",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/hydraulic-area-development-checks.json": {
+      "sha256": "0f7bbed5f50f90bcc3da084b7adeb4c1676ac7f56505934cca3635dbf20226e7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/hydraulic-area-first-audit-command.json": {
+      "sha256": "7eb821263bee52302398a91adc2f931feebe4117d13c8565d31797c9be002ea5",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/hydraulic-area-first-capture-command.json": {
+      "sha256": "7b9579249853bd1383ca3a37f03b576c40ac3d230e5a77073f5f858bbbf48313",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/hydraulic-area-native-checks.json": {
+      "sha256": "22e57f6f3d67748a2400896e800f9a9956f5a57388ebe15385e78b931eac484b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/hydraulic-area-replay-python312.json": {
+      "sha256": "155b6f803b6360f50ee4143f44b479cc812cd0553dc3d324e92f1283475ed6a1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/hydraulic-area-v1.0.1-development-checks.json": {
+      "sha256": "d11164d8b9c86f8a4ba52b42f7c03c7e03a2e27c8f1d106839607cd46c169da0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/hydraulic-area-v1.0.1-first-audit-command.json": {
+      "sha256": "0c5ba1b032bbb80edd7b0c86e12bab4ada4fdc99d6c2726ede2d9ce65504cf55",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/hydraulic-area-v1.0.1-first-capture-command.json": {
+      "sha256": "ac2354150e7c004383f25ef5084da1f0047f68db448706585399fbf3886eeb3d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/hydraulic-area-v1.0.1-seal-command.json": {
+      "sha256": "fd412cb560325295146af62a9a34bb3e5e4778defd8804de485a85c92c401dd9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/replay_interval_compliance.py": {
+      "sha256": "8c4cadb0f75bafc12e03dcb94e87dc63a14bfefd2d7e0436c250117ecbb9f907",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/acoustic-line-development-controls.json": {
+      "sha256": "8fe392acd06d8640ea3794c224165564b1debd3e75c69d088db5663462f7176d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/acoustic-line-first-phases.json": {
+      "sha256": "869144305148a9838c87674057a38f3f9132acf28ada3f988d5e1d5c7dcd9052",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/acoustic-line-native-baseline.json": {
+      "sha256": "135d507d2259476d4a297bd899840780fdf5b23ad0e3e12909ffecdde115a174",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/acoustic-line-native-contract-runtime-refusal.json": {
+      "sha256": "dc0d5f46a60fc22287cb6daa25bbca82906fbccd88a5ac626d2ce50167e5cb9a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/acoustic-line-native-python312-refusal.json": {
+      "sha256": "ee7dbfec72e30bd16a22e2c118ad551e67fde502a3e6ac26b297b4e1b4a0e890",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/acoustic-line-replay-python311.json": {
+      "sha256": "eb51b06dda47e11d1da3e76e8fa0e5d0b7bd78cd304c7282cb2e6996a9f547c8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/acoustic-line-replay-python312.json": {
+      "sha256": "160d59d906994d27000bebc6c591217cb19231b4dda21d14691abd446bec4245",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/acoustic-line-runtime-readbacks.json": {
+      "sha256": "e58a2335428022d14d3b6207f64ea99b6aca5e946a46f3589a2f011d47c1d83b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/area-valve-development-controls.json": {
+      "sha256": "106ce700bf9724ddf3a1b2fda549bd9c79ea57e7294b89a647b9a8d7168d5f06",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/area-valve-first-phases.json": {
+      "sha256": "9976b24d2fb916f5a7b1864c4e5dcdc97f3063a58742dda04828321f6cebe791",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/area-valve-native-baseline.json": {
+      "sha256": "d628ccc2a84f93a8aa41a34f6f08880d2c8dd3bd0e346c3325f03241451de95b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/area-valve-replay-python311.json": {
+      "sha256": "9d3e13a3c57ed4d6eb0d66a88c3d858b07b08b319493b290f9457813b18a2b4e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/area-valve-replay-python312.json": {
+      "sha256": "b812ec281da9d7f91db1e66f52f61e66ab551944b32efbcfc877dc7788a6124a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/area-valve-runtime-readbacks.json": {
+      "sha256": "84da9fb70cf9eae605e8b2d187886ce7410679c50f64a95538cc5092daba83cb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/series-resonance-development-controls.json": {
+      "sha256": "3e1157794b83ef6c98482381d2a1b673ea1a6d4a6dcb40978809a93f86d41657",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/series-resonance-first-phases.json": {
+      "sha256": "de0a0636a6214ea4a8864f81248f1c6eb32a8409bc414b70625d7d0ff4179dfe",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/series-resonance-native.json": {
+      "sha256": "ad1c02d201db8733727330410a2cce3f8b5ba093da1b4e7f37909f74ee062bdb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/series-resonance-replay-python311.json": {
+      "sha256": "30c92f2b034c49792e5c1cc3bde4e55be84cde657cd5e55a6318bba4b1d4e437",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/series-resonance-replay-python312.json": {
+      "sha256": "d97804551ef84bbeb57a93e82dcbc790dee36e7f1293c199a8e027612d27482a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/series-resonance-runtime-readbacks.json": {
+      "sha256": "8d632aa9dcc541d439b7ad1772d43a7ed2cacbee135a2477cfd1320178c1b73a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/series-resonance-verification.json": {
+      "sha256": "13053601cb6b273e38ebc3264bbc2009aa96f84fc7e0daa31e33385917d70fa6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/series-transient-development.json": {
+      "sha256": "4b681ea3f32ecc74fa1de760df4b135b6241bf9568e48da1a2d1639b804b0dd4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/series-transient-first.json": {
+      "sha256": "e90c343c5b6012618dc51351767975f1898902c13956fbfa3618e4928497c463",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/series-transient-native.json": {
+      "sha256": "1b4afdff22f98c31e8319472254824b7cb83227913ac97b2e3dfa9981adf7ea4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/series-transient-python311.json": {
+      "sha256": "8a82f8c6a5b7cbd89efe0862dfe2d6cdc7b75c6d7f8c7b6738f70e8e26d18417",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/series-transient-python312.json": {
+      "sha256": "63ab010f38fd80156479fa8c3be1173c9dd06c61c6ba9e865e48158880a26357",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/series-transient-readbacks.json": {
+      "sha256": "f7cc0af05e3a8afa9757f1f65140adc579814d2a42832b7afc25210cc4d6cfc3",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/series-transient-verification.json": {
+      "sha256": "e8e161d5af31b01d76b1fcba087dcb66468e6baaa41cd080e678901ef3b8c24f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/gradient-pressure-contact.json": {
+      "sha256": "29865a7a8e2d9cc89ce4bca3e0ef94b76a973f2de97d7084b2b3b357fb4f1c36",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/gradient-pressure-contract-capture.json": {
+      "sha256": "8d4e6cbeea402c0b641d13b3d570a6d9b1a87c444a4359334bf4ee192163094b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/gradient-pressure-contract-environment.json": {
+      "sha256": "7b1df4a152686cd6f0158d74b5d5a8315df9dfab4c1221a644583373e11fe846",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/gradient-pressure-development.json": {
+      "sha256": "be76771a2f000df7ee88a4dc0033137ddf0b5b548313485eeb5fc93ecc989069",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/gradient-pressure-first.json": {
+      "sha256": "1fd08647f4b0e79fa79f05b08fc4d9fc51133747fa38210c188d8fbb80d6060f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/gradient-pressure-native.json": {
+      "sha256": "ffd0911d38170387aab1cb90b2bb2b69fb52a5b746417a0a455dec120d7e1bd4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/gradient-pressure-negative-rebind.json": {
+      "sha256": "28b23a3a80e2f09dece55efe369724078f2a4b0d41ecf98871b4022e1a5c1f5f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/gradient-pressure-python311.json": {
+      "sha256": "15cfff2a41794193486e455395bada1aa2a96dc9d18eccdfc49be0af4686ddf7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/gradient-pressure-python312.json": {
+      "sha256": "6c7ffaf4a42a9876cd2348e0f09ef2310f97866e1da3b17a9a660a1f62321949",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/gradient-pressure-readbacks.json": {
+      "sha256": "60674c577731388502ac247e296ccc80a9db98c3face01fedbff4afafe821429",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/gradient-pressure-verification.json": {
+      "sha256": "a6a0e9b87f367c6566abcde7618c2d79e07e098d4db33c77e993f9ab9eb18553",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/green-pressure-development.json": {
+      "sha256": "cb33b20b2f0e0ed5316180d003ca36ab1a69cfba59f998be61bc94ed885151ac",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/green-pressure-first.json": {
+      "sha256": "09c4dc4d8b1c89fe3d1762475439fccae8e6106b121986ab978e354d10cf2bfd",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/green-pressure-native.json": {
+      "sha256": "cdb1d385793adc220b9bf80ad6b1dea6282097b1b96bde63a0804498982a4d32",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/green-pressure-python311.json": {
+      "sha256": "1b3d4f6d741a9329fdfe4f94c86ae9123aa0eac4f659408751be7fd65ea3151a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/green-pressure-python312.json": {
+      "sha256": "93fae19ca430d22b271908961513be70fc13a30c1241b8054207d3923a1fbad2",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/green-pressure-readbacks.json": {
+      "sha256": "589c1e4b619ab3d1563d07db2d3fc84d726f61063c18af266e2bbf81df7f962f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/green-pressure-supporting.json": {
+      "sha256": "220fbe258c4e3068e75df187ebe56b76871403a7210dfc06cb3b64bcb5961fc8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/green-pressure-verification.json": {
+      "sha256": "96ac613a7a95fbd6d5cf9e3b0feff2ecf52526865e70319d006db6fbaa035325",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/series-energy-development.json": {
+      "sha256": "cec18d145375a45bf8bab3cdbb748a5c04a41fd185405c7b3f3b7b01e5d0b17a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/series-energy-first-audit.log": {
+      "sha256": "6763e19f6e8f16fc6d0eb963d03442d1834608b5d0a16104178caa3b4572e4f3",
+      "reason": "source material"
+    },
+    "docs/results/2026/11-20/series-energy-first-study.log": {
+      "sha256": "f252fc34c32b4f87a8b654d8cd72ca8e7a1a3f2d0bbf8f6a2e0b750a6cc757eb",
+      "reason": "source material"
+    },
+    "docs/results/2026/11-20/series-energy-first.json": {
+      "sha256": "f6090bb132f886ef214745341a23ecc72b0f07fc28d3f5bcd786698e6aec5262",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/series-energy-native.json": {
+      "sha256": "aa13158179d3cac374e4ca5e7e48fc95f406f450009b0ee7a1753c8205f0a6d8",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/series-energy-python311-audit.log": {
+      "sha256": "6763e19f6e8f16fc6d0eb963d03442d1834608b5d0a16104178caa3b4572e4f3",
+      "reason": "source material"
+    },
+    "docs/results/2026/11-20/series-energy-python311-study.log": {
+      "sha256": "f252fc34c32b4f87a8b654d8cd72ca8e7a1a3f2d0bbf8f6a2e0b750a6cc757eb",
+      "reason": "source material"
+    },
+    "docs/results/2026/11-20/series-energy-python311.json": {
+      "sha256": "a3c4a048d1c7ae0dfd4f968b5e3514c6c7f32bab1a13accc6c3cc732946cdcb0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/series-energy-python312-audit.log": {
+      "sha256": "6763e19f6e8f16fc6d0eb963d03442d1834608b5d0a16104178caa3b4572e4f3",
+      "reason": "source material"
+    },
+    "docs/results/2026/11-20/series-energy-python312-study.log": {
+      "sha256": "f252fc34c32b4f87a8b654d8cd72ca8e7a1a3f2d0bbf8f6a2e0b750a6cc757eb",
+      "reason": "source material"
+    },
+    "docs/results/2026/11-20/series-energy-python312.json": {
+      "sha256": "3c69b5745ae39191827efea426912dd92f1f757b7155bfd39027d18beddb9108",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/series-energy-readbacks.json": {
+      "sha256": "4cc856c2d51e2cb4cda161ba7f60d5147e6c4daf62b2fc9464a44951a50fc267",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-20/series-energy-verification.json": {
+      "sha256": "f0cde67152dcfddf10abffa05175cb948e698285b05972c515c6babc72f2175b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/box-pressure-development.json": {
+      "sha256": "5cdf8721984c1a1bf331d2ba69582b33a388531892a8ee9565c3a8ddff591a47",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/box-pressure-exact-readback.json": {
+      "sha256": "1d7808a911975e44e7c042fc1a0c12cf3de3bd505f9740da7162c33ae6b5e98d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/box-pressure-first.json": {
+      "sha256": "57713214e6b9946d03837612ecfc1ae986816661862924b8ce1ecf282bdf7088",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/box-pressure-native.json": {
+      "sha256": "0a14e349724aa83750690d1624131be54f999c016a0a8f492378db7d43e1c83c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/box-pressure-python311.json": {
+      "sha256": "674ea1662f07eb83e5c09e2beaecd23fba14a8bc2fdfaba06302e61ce85abc04",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/box-pressure-python312.json": {
+      "sha256": "653a51c1c7347cac78f6825877a771ac009e34f1782f6095f342c197faf7298b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/box-pressure-readbacks.json": {
+      "sha256": "68e717db54f891d3c7a08fd8b92aaf94d96a72f74138f97af4ce54b5430a26b0",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/box-pressure-supporting.json": {
+      "sha256": "bf35d01d59466473708fcd016fbcfe4596547ace9a4dd2d3c38993f148c757c9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/box-pressure-v101-development.json": {
+      "sha256": "9350c30012ca3d3f69ed71691a12e7fcd43dff4a285550930c290b6b3a87c796",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/box-pressure-v101-first.json": {
+      "sha256": "140bcb846b34224456e7ef4672116aaee4ff1026efcf5bef02b303e83589a758",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/box-pressure-verification.json": {
+      "sha256": "c8aaa92fed35fc3fb5b127390d4bb8a090a03ee0ab77c7ffc71f11bc252f0e86",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/mismatch-pressure-development-failure.json": {
+      "sha256": "9a36614c3da5321cbc1ad2b09fd793bc4ed89b193312462af35c7b61068510ab",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/mismatch-pressure-development.json": {
+      "sha256": "ada98325be234e90de501f61084ca62e120d42d80920c5608f03cd90c2a74f86",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/mismatch-pressure-exact-readback.json": {
+      "sha256": "bcdea61342d0a6b95f196b1b7b544ffbec54d9f81106f2b1ef4b5f471e1adbac",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/mismatch-pressure-first.json": {
+      "sha256": "4997874fd33808e30dd8f14b42bd29941da0d21dbb37ffb2c5a1fe40d619055c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/mismatch-pressure-native.json": {
+      "sha256": "2296a91bd3be152b636130694e192e946fd9753c59fbed6c1eefb648f091ba2c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/mismatch-pressure-python311.json": {
+      "sha256": "4f90712bf839e7cfd10f17235808a01f509e81227efbcce7fc72b269650222fe",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/mismatch-pressure-python312.json": {
+      "sha256": "28dbb23a847bcd65e2da289b9e55a99c0d6d6171bd0b5b6bbfc394f9f4eed783",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/mismatch-pressure-readbacks.json": {
+      "sha256": "d446deaaaf80273074a053c3be996d3c0f441bd60ef703699bdb677a4d67f915",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/mismatch-pressure-verification.json": {
+      "sha256": "36e8beb83982791c89761912697a8d50986b9f0f8bd5a2fd3cde52ebf25925c4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/recurrent-pressure-development-01.json": {
+      "sha256": "3703f4976687a2abaab7521874e81282c81b01f416bd34f8b23338aff9d4e8d9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/recurrent-pressure-exact-readback.json": {
+      "sha256": "445f88c578becb10b5a4b86fb883e82835fe73a7c58c18062072f3c2b2968181",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/recurrent-pressure-first.json": {
+      "sha256": "7efc812052d9c6ce11b6ee38325e36d65a79183b859dbbe7a32a2a0b854ddd9f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/recurrent-pressure-native.json": {
+      "sha256": "cd3e11844b4660d7b6b433ae73f1cb328a1b8518344dbabb5d6a36f7734f9751",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/recurrent-pressure-python311.json": {
+      "sha256": "d25bde4b8c6ea5e9633e71d8e68d2cd82710bdba1da042c4ab735006457962bc",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/recurrent-pressure-python312.json": {
+      "sha256": "66d45630969f859966d250637bd55e7947190fa9dcfe388a8922561507eb1738",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/recurrent-pressure-readbacks.json": {
+      "sha256": "7942e7e8e828ae94926b5fa41029ba572c48fea5ac300825085149bc5995911a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/recurrent-pressure-supporting.json": {
+      "sha256": "94513a6bd974079501a2bfbb58e2d66fdcf53eabf346e0dd02d7421964d9bd4c",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/recurrent-pressure-verification.json": {
+      "sha256": "adee42d37cc9a274fce312ecafacaa0acebbb08dd48aa230119e174dee8e2b6d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/wave-cancel-development.json": {
+      "sha256": "ff96d6173cac2cdcddb26e5ed7e11dff0e48a32a07ae5f0a48c41f6baf0d100f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/wave-cancel-first.json": {
+      "sha256": "1092082e3c5d97726bb3e33bac8422bcf712c95baadff287d01b176899de1e81",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/wave-cancel-native.json": {
+      "sha256": "6053842e17e409d79cabb859f675d7ec9d76ffb41ae849701fb5ae5e9d59cfc9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/wave-cancel-python311.json": {
+      "sha256": "e5dffd45c375fe346bc45d7233f32e7bb372c5d5e4bbce32608a33abb5d0498f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/wave-cancel-python312.json": {
+      "sha256": "20e82537cfb7b644706708936c44a860f6aa997f513a02b9249150a1145a5b97",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/wave-cancel-readbacks.json": {
+      "sha256": "a441d575674054670e084d8d11250e19a66ddd4f278002324213b4f29fc02ac6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/wave-cancel-supporting.json": {
+      "sha256": "d25604c14f0a3b1b3b7a8f04fd16854782bf941618b503bb55295770ae9a64d4",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/wave-cancel-verification.json": {
+      "sha256": "49889329b8d11891285047fd89c08bf7a830218d1213e99b482013b3ac3f539b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/wave-mismatch-development.json": {
+      "sha256": "8c58587bfd47845a4d06e3a33375f2f1c0ac253c17e27b208942056ed2a08759",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/wave-mismatch-first.json": {
+      "sha256": "f49b4762167050823b7b88a9e05cac585f33746c9b4a47c3dc895d7420a116fd",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/wave-mismatch-native.json": {
+      "sha256": "b1fad7c5e3cccf85927298c70c9e0ad2a3146bf95b28c3d07abaa96e640f904b",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/wave-mismatch-python311.json": {
+      "sha256": "8aeec00f41b9f3de04e345c4e7d1d0250f7df40f8f1500d7471d11bdddfd4b4d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/wave-mismatch-python312.json": {
+      "sha256": "2c5a5aefa7817818c047c769554dd3defdc13f599d424764a49f23ffefa9e367",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/wave-mismatch-readbacks.json": {
+      "sha256": "60c5733fc8c2cbb626895239998489836fac4a7ec71c132153b9d7ff4f286f1f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/wave-mismatch-supporting.json": {
+      "sha256": "2963272a5eac1af528503f42b154fd24e1487b590d72813442f0f94d318eeba7",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/wave-mismatch-verification.json": {
+      "sha256": "f8c1f152be6ec698691a6168067a20e310e55828b5e8342a10dc845a51d94419",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/damped-tail-development-01.json": {
+      "sha256": "eb1eb691367b4de8c7e1b10106c963a4a6922e3f439058db088a11d64ad23268",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/damped-tail-development-02.json": {
+      "sha256": "547c320150d8438e697cf5bcfee4273194f0c6daa6a3aac142540c1ffe79c643",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/damped-tail-exact-readback.json": {
+      "sha256": "87ce66599a3f63d301ba9e806672e84e53e12267cbdcd862b540c3097342dbe6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/damped-tail-first.json": {
+      "sha256": "43c05b60d9ec4d1d3dd064a09314cad9b190e9e384095aa17bd3512ba8ed4814",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/damped-tail-native.json": {
+      "sha256": "1639f281021b99dc4430ed99067853c85629b708548091403baa7038f1683873",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/damped-tail-python311.json": {
+      "sha256": "44ef984c2101fd46e7d50ef24908c8ee9091877cf9d0eb176a7205df5e4e82db",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/damped-tail-python312.json": {
+      "sha256": "6e7d15183c724a37f339a35dd5b3481332f6cca30b97e6bec3208ee68d933a06",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/damped-tail-readbacks.json": {
+      "sha256": "b619c6a110d563d4a503da4f6e0f5956e387189bebe9458ad9f036cacde8abff",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/damped-tail-supporting.json": {
+      "sha256": "c9e2483e80c495ed2d4e131dc24ab300d124de7af0c6c72a830b7c504bf6d56e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/damped-tail-verification.json": {
+      "sha256": "a65de879761e15a1f0a782e6ab7ec080d56a888019341d5f80fd32e7871b565d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/frictional-closure-development-01.json": {
+      "sha256": "fb280520d0350affbf22472cae4cb3992fb24dfec20cb9ed75284d0eb47776e9",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/frictional-closure-exact-readback.json": {
+      "sha256": "ee68c22be1d260589dc5a0c3ddc76c926320a3524a100ff9f57e7fc45bb57423",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/frictional-closure-first.json": {
+      "sha256": "cbb03a7d9a66abdf60ee22f7cc09e6214bcda9228bfaeb436ae93376036cd360",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/frictional-closure-native.json": {
+      "sha256": "28848dae2bb38e1f2151107b0db5489b7ee3e8494f23df68c2cb019ba3ded489",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/frictional-closure-python311.json": {
+      "sha256": "7862a0ac184b1690c8d16fad073c11ad0231e146ff2e84153b718f04aec035f1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/frictional-closure-python312.json": {
+      "sha256": "f2e5a70126c60f1d1ab3ba3d93a8c9af07a7885facd2baf5bcf0104a1094555f",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/frictional-closure-readbacks.json": {
+      "sha256": "70e8fc0af80466069a3283f942aae41b22d4fc850c1f35f09b6e1019e048fbe1",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/frictional-closure-supporting.json": {
+      "sha256": "1342cc0dfb025badb2f5a35e8d47d6ca1830d51176ab288a65377bcbc811cb99",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-22/frictional-closure-verification.json": {
+      "sha256": "863e88f0b833d48c6e89fa7ed8a73106cd8f75c8e2fcc677f9a95acda7af0eb1",
+      "reason": "host or secret pattern"
+    },
+    "successors/hydraulic-area-v1.0.1/development.json": {
+      "sha256": "a5c8d3769255f8bc10fbcb55ef2b3b9825b268cd23b61dc05f12af1fa6060d75",
+      "reason": "host or secret pattern"
+    },
+    "successors/hydraulic-area-v1/development.json": {
+      "sha256": "3fd08acc2ae0333ab81ccf6aac9a279a243e6882b9d344ccc8b02a1de5ad03a5",
+      "reason": "host or secret pattern"
+    },
+    "successors/series-resonance-v1/source/context-web-export.txt": {
+      "sha256": "1fd9d62ef45635f21f4e0dcb377a032a61d8c610489862410043a73542a9d128",
+      "reason": "third-party source"
+    },
+    "successors/series-resonance-v1/source/tables-web-export.txt": {
+      "sha256": "2ae5b69ea742dabc56cde295cd5c1e28b127152aea9905ff4d65283bf71fc340",
+      "reason": "third-party source"
+    }
+  }
+}

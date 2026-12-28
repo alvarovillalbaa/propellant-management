@@ -1,0 +1,12 @@
+{
+  "reviewed_at": "2026-11-19",
+  "metadata_url": "https://ntrs.nasa.gov/citations/19650009673",
+  "pdf_url": "https://ntrs.nasa.gov/api/citations/19650009673/downloads/19650009673.pdf",
+  "report": "NASA TM X-53206",
+  "title": "Transient pressure response in a fluid system as a vibrating valve closes",
+  "inspected_scope_this_turn": "Official NTRS metadata and PDF text:printed pages8-9 on pressure-drop/effective-area valve boundary and characteristics;printed page17 on steady-area approximation versus transient behavior. Other indexed text was exposed but no experiment was ingested.",
+  "use": "Boundary-model context only. Locally derived normalized forward-orifice law coupled to the earlier ideal linear line;no experimental curve,geometry,fluid property,coefficient,actuator trajectory or vibration law imported.",
+  "new_measurements": 0,
+  "source_archive_or_curve_downloaded_to_workspace": false,
+  "reproduces_NASA_experiment_or_general_nonlinear_line": false
+}

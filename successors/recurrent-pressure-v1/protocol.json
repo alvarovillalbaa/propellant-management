@@ -1,0 +1,28 @@
+{
+  "version": "ae08/recurrent-pressure/1.0.0",
+  "question": "What unavoidable recurrent absolute-pressure lower follows from every accepted residual-energy state,and does it improve any unchanged continuous-box cap decision?",
+  "registration": "Before first complete new matrix. All850fields,old energy/gradient/pressure data and4250box outcomes exposed. No independent observation or confirmation.",
+  "window_multipliers": [2, 4, 16],
+  "pressure_caps": ["0", "1/1000", "1/100", "1/10"],
+  "cohort": {"source_fields":850,"fixed_window_roles":2550,"point_cap_roles":3400,"boxes":4250,"box_cap_roles":17000,"smoothing_pairs":425,"point_box_memberships":55250},
+  "maximum_new_evidence_bytes": 25165824,
+  "maximum_report_bytes": 12582912,
+  "independent_window_search_bits": 4096,
+  "model": "Unchanged positive lossless two-section acoustic wave group after unchanged nominal closure,p_t=-Z Q_x,Q_t=-p_x/Z,p(0)=0,Q(end)=0,continuous p and Q at the interface. Actual J=1,initial flow1,nominal total transit1. Accepted piecewise-H1closure fields remain. No damping,command-time forcing,new trajectory or physical parameter.",
+  "virial_theorem": "Set w(x,t)=integral_0^x Z Q,so w_t=-p. Let P=integral p^2/Z,K=integral Z Q^2,E=(P+K)/2,H=integral1/Z. With A(x)=integral_0^x Z,D=integral A/Z,weighted Cauchy gives integral w^2/Z<=D*K. V=integral w*w_t/Z obeys V'=P-K=2(P-E),and|V|<=E*sqrt(D). Thus every postclosure window of lengthT has average P>=E*(1-sqrt(D)/T),and its space-time absolute-pressure supremum squared is at leastmax(0,E/H*(1-sqrt(D)/T)).",
+  "geometry": "For transit lengths a,b and impedance ratio r=Z1/Z2,D=(a^2+b^2)/2+r*a*b,H=a/Z1+b/Z2. Reversal can change D;do not replace it by the inverse-ratio formula. T=N*sqrt(D) gives exact rational lower E/H*(1-1/N).",
+  "all_future_lower": "Letting the window length grow gives E/H as a lower on the squared pressure supremum of every postclosure tail,without an attained peak,time,position or periodicity claim. No sharpness is claimed.",
+  "finite_cap_certificate": "If E/H>cap^2,choose the smallest integerN>=2with E*(N-1)>H*cap^2*N. Every postclosure window of durationN*sqrt(D)contains some position/time with|p|>cap. Primary uses floor(E/(E-H*cap^2))+1;independent audit uses doubling/binary search. Equality of the asymptotic lower with cap is unresolved by this argument. N is only the least sufficient integer for this conservative bound,not actual minimum violation time.",
+  "boxes": "Keep all old4250upper certificates and17000caps. Reconstruct every55250registered-point membership. The maximum E/H among admitted points is an existential lower for that box,not a lower valid at every geometry. Preserve old upper certificates and closure refutations;only formerly unresolved roles with new lower>cap^2become REFUTED_BY_RECURRENT_ENERGY_BOUND. Contradiction with any accepted point/box upper is failure. Retain a null incremental result if no role changes.",
+  "audit": "Import no new primary kernel/study or wave trajectory solver. Reopen every original compressed/canonical field hash,independently integrate allquadratic p/Qenergies by exact Boole and derivatives by Simpson,check boundary/interface/H1admission and source energy normalization. Compute D by integrating A/Z sectionwise and H directly;rebuild all point/window/cap/box/smoothing rows and statuses. Source,Fraction and written virial derivation remain shared;no formal program proof.",
+  "unit_roles": {"normalized_pressure":"1","normalized_pressure_squared":"1","normalized_energy":"1","normalized_duration_squared":"1","window_multiplier":"1"},
+  "limits": [
+    "All850point states/425pairs/4250boxes reuse authored/conditional source geometry and nominal commands. They are not independent physical trials or calibrated uncertainty.",
+    "The recurrence theorem requires the unchanged lossless homogeneous line. It does not transfer to friction,damping,cavitation,phase/wall changes or a physically qualified valve/reservoir.",
+    "Absolute pressure here means absolute magnitude of the normalized pressure perturbation,not absolute thermodynamic pressure. No Pa,Joules or calibrated physical times follow.",
+    "Finite window certificates assert existence of some violating position/time in every stated future window. No actual trajectory,exact peak,attainment time/position or sharp minimum horizon is computed.",
+    "A registered-point lower refutes a robust whole-box cap existentially;it does not assert violation at every geometry. Lower-bound reduction under smoothing does not prove strict actual-peak reduction.",
+    "No pressure during command,native/consumer admission,new measurement,hardware,operating authority,publication or recovered-laptop merge. Fresh source export/install remain storage-gated."
+  ],
+  "failure_policy": "Exclusive first capture/audit. Preserve all points,windows,boxes,old energy outcomes and failures. Scientific changes after freeze require a successor/deviation;never erase a null incremental result."
+}

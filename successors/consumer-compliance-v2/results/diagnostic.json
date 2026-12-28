@@ -1,0 +1,2035 @@
+{
+  "attempted_slots": 7,
+  "baseline_frozen_bindings_verified": 23,
+  "continuous_interval_readiness": "not_established",
+  "freeze_sha256": "9138e80ea9a3b6b9f1ee985b63ff251124ac06e956acc8f83490df082f23ac62",
+  "hardware_or_operating_authority": "none",
+  "independent_holdout": false,
+  "new_measurements": 0,
+  "physical_validation": false,
+  "protocol_id": "ae08-consumer-compliance-v2-exploratory",
+  "rows": [
+    {
+      "case": {
+        "boundary": [
+          {
+            "acceleration_x_m_s2": 0.0,
+            "ambient_temperature_K": 293.15,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0035,
+            "heat_W": 0.0,
+            "time_s": 0.0
+          }
+        ],
+        "case_id": "ae08-T2-nominal",
+        "config": {
+          "UA_W_K": 2.0,
+          "consumer": {
+            "max_observation_age_s": 0.3,
+            "minimum_pressure_Pa_abs": 101200.0,
+            "temperature_range_K": [
+              290.0,
+              300.0
+            ],
+            "version": "generic-consumer-v1"
+          },
+          "damping_ratio": 0.030000000000000002,
+          "fill_fraction": 0.197,
+          "fluid": {
+            "density_kg_m3": 997.0,
+            "heat_capacity_J_kgK": 4180.0,
+            "phase": "single_liquid_incompressible",
+            "pressure_range_Pa_abs": [
+              90000.0,
+              130000.0
+            ],
+            "property_source": "fluid_cards/water-proxy-v1.json",
+            "temperature_range_K": [
+              288.0,
+              303.0
+            ],
+            "version": "water-proxy-v1"
+          },
+          "frame": "tank:x-forward,z-up",
+          "geometry": {
+            "height_m": 0.4,
+            "length_m": 0.6,
+            "orientation": "level",
+            "pickup_height_m": 0.05,
+            "version": "rectangular-v1",
+            "width_m": 0.25
+          },
+          "gravity_convention": "gravity=(0,0,-9.80665); acceleration excludes gravity",
+          "initial_temperature_K": 293.15,
+          "plenum_pressure_Pa_abs": 101325.0,
+          "resistance_Pa_s2_kg2": 30000000.0,
+          "sensor_bias_bound_m": 0.001,
+          "sensor_bias_m": -0.001,
+          "sensor_delay_s": 0.0,
+          "sensor_dropout": false,
+          "thermal_boundary_label": "nominal",
+          "units": {
+            "acceleration": "m/s2",
+            "angular_rate": "rad/s",
+            "flow": "kg/s",
+            "heat": "W",
+            "length": "m",
+            "mass": "kg",
+            "pressure": "Pa_abs",
+            "temperature": "K",
+            "time": "s"
+          }
+        },
+        "evidence_class": "synthetic_fixture",
+        "factors": {
+          "delay_s": 0.0,
+          "frequency_ratio": 0.5,
+          "heat_W": 0.0,
+          "joint_vertex": -1,
+          "nominal_fill": 0.2
+        },
+        "family": "exploratory-consumer-compliance",
+        "sample_period_s": 0.1,
+        "schema_version": "ae08-case-v1"
+      },
+      "options": {
+        "model": "reference",
+        "policy": "always",
+        "substeps": null,
+        "uncertainty_scale": 3.0
+      },
+      "result": {
+        "audited_intervals": 1,
+        "boundary_constraint_failure_instances": 0,
+        "boundary_consumer_status": "feasible",
+        "boundary_domain_failure_instances": 0,
+        "calculation_sha256": "574c3fb8ee2d8d745e40ab2340f1bdf3f22da2ff0043807652abfb0adab5849f",
+        "case_id": "ae08-T2-nominal",
+        "checked_boundary_instances": 2,
+        "continuous_interval_readiness": "not_established",
+        "delivered_mass_status": "feasible",
+        "hardware_or_operating_authority": "none",
+        "input_sha256": {
+          "case": "f04dd6ea72a685e7995170972fda2bea99b04b1350c6bc5e6999f6619be4574a",
+          "options": "993af867b455fab4a17e4d34238e52e5c8c7c3627bcd6f5c4e40f46b0335bf13"
+        },
+        "legacy_simulation": {
+          "case_id": "ae08-T2-nominal",
+          "model": "reference",
+          "policy": "always",
+          "reasons": [],
+          "schema_version": "ae08-supply-v1",
+          "status": "completed",
+          "summary": {
+            "completed_intervals": 1,
+            "confusion": {
+              "false_not_ready": 0,
+              "false_ready": 0,
+              "indeterminate": 0,
+              "ready": 1
+            },
+            "demand_mass_kg": 0.00035000000000000005,
+            "interruption_s": 0.0,
+            "minimum_pressure_margin_Pa": 39.0842254400049,
+            "numerical_convergence": "not_established_by_single_run",
+            "phase": "single_liquid_incompressible",
+            "pressure_excursion_intervals": 0,
+            "scheduled_intervals": 1,
+            "temperature_excursion_intervals": 0,
+            "unexecuted_demand_mass_kg": 0,
+            "unmet_mass_kg": 0.0
+          },
+          "supply_status": "feasible",
+          "trace": [
+            {
+              "assessment": {
+                "consumer_version": "generic-consumer-v1",
+                "covariance_mixed_SI": null,
+                "estimated_eta_m": -0.001,
+                "measurement_age_s": 0.0,
+                "missing_measurements": [],
+                "reasons": [
+                  "unconditional_comparator"
+                ],
+                "status": "feasible",
+                "valid_interval_s": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "demand_kg_s": 0.0035,
+              "dt_s": 0.1,
+              "energy_J": 14439957.547729993,
+              "energy_before_J": 14440386.42618,
+              "eta_before_m": 0.0,
+              "eta_m": 0.0,
+              "flow_kg_s": 0.0035,
+              "gate_open": true,
+              "heat_net_J": 1.2789769243681802e-14,
+              "mass_before_kg": 11.78454,
+              "mass_kg": 11.784190000000002,
+              "outflow_enthalpy_J": 428.8784500000001,
+              "pressure_Pa_abs": 101606.58422544,
+              "pressure_margin_Pa": 39.0842254400049,
+              "reference_readiness": "feasible",
+              "temperature_K": 293.1499999999998,
+              "temperature_before_K": 293.15,
+              "time_s": 0.0,
+              "velocity_m_s": 0.0
+            }
+          ]
+        },
+        "legacy_supply_status": "feasible",
+        "limits": [
+          "Water-like constant-property proxy only; no fuel, cryogenic, two-phase or ignition applicability.",
+          "Solver trajectory, control actions and all old first outcomes remain unchanged.",
+          "Endpoint audit can reject compliance but cannot prove constraints between sample boundaries.",
+          "Plant states are inspected after simulation; no additional information is supplied to the controller.",
+          "Observer covariance, freshness and forward expiry do not establish continuous consumer readiness."
+        ],
+        "new_measurements": 0,
+        "operational_readiness": "not_established",
+        "physical_validation": false,
+        "rows": [
+          {
+            "demand_kg_s": 0.0035,
+            "dt_s": 0.1,
+            "end": {
+              "constraint_failures": [],
+              "domain_reasons": [],
+              "evidence": "offline synthetic reference-state audit; not a causal controller observation",
+              "pickup_wet_depth_m": 0.028797659645603504,
+              "pressure_Pa_abs": 101606.56134325666,
+              "pressure_margin_Pa": 39.061343256660564,
+              "status": "feasible",
+              "temperature_K": 293.1499999999998,
+              "time_s": 0.1,
+              "valid_interval_s": [
+                0.1,
+                0.1
+              ]
+            },
+            "flow_kg_s": 0.0035,
+            "start": {
+              "constraint_failures": [],
+              "domain_reasons": [],
+              "evidence": "offline synthetic reference-state audit; not a causal controller observation",
+              "pickup_wet_depth_m": 0.028800000000000006,
+              "pressure_Pa_abs": 101606.58422544,
+              "pressure_margin_Pa": 39.0842254400049,
+              "status": "feasible",
+              "temperature_K": 293.15,
+              "time_s": 0.0,
+              "valid_interval_s": [
+                0.0,
+                0.0
+              ]
+            },
+            "time_s": 0.0
+          }
+        ],
+        "scheduled_intervals": 1,
+        "schema_version": "ae08-consumer-compliance/2.0.0",
+        "simulation_status": "completed",
+        "source_sha256": {
+          "consumer_compliance.py": "9badc2d7893f6933525b0bca49b222cfa86890bcae5f5c29f22b403da5989a78",
+          "fluid_cards/water-proxy-v1.json": "6b2352670dc16f9eb1a4e851b6059ea52fd9feee61219ecd10e52c01d6f4baf9",
+          "geometry_cards/rectangular-v1.json": "03a8d78d7dfeebe9608adcd889941aca171875be65e5095949f7d2f785c94039",
+          "src/propellant_management/__init__.py": "ecf40cfa0d85a2f53b3559366fc6fc4ade1b2cfe78bbc11a5d3a46795482fb79",
+          "src/propellant_management/contracts.py": "3fe93ffaa821be66aab5a181f569d6a80b44de8de0ed183719b44f43ef7bf6fb",
+          "src/propellant_management/model.py": "b5476c36498a9d7346661f0c04d4c7c3a7f30c65ab8dfa02c3b35161e37fe38d",
+          "src/propellant_management/observer.py": "20172d4901e1cef9c85ae7b709b312bb2b86cf17c985a42691060d48133b3380",
+          "src/propellant_management/slosh.py": "42721fdc5026c182075d80ff1e9570e7315e45fd2505256b1591c9af02fa1190"
+        },
+        "supply_status": "feasible",
+        "supply_status_scope": "delivered mass and consumer constraints at reported interval starts/ends only"
+      },
+      "slot_id": "nominal"
+    },
+    {
+      "case": {
+        "boundary": [
+          {
+            "acceleration_x_m_s2": 0.0,
+            "ambient_temperature_K": 293.15,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0035,
+            "heat_W": 0.0,
+            "time_s": 0.0
+          }
+        ],
+        "case_id": "ae08-T2-consumer_temperature",
+        "config": {
+          "UA_W_K": 2.0,
+          "consumer": {
+            "max_observation_age_s": 0.3,
+            "minimum_pressure_Pa_abs": 101200.0,
+            "temperature_range_K": [
+              290.0,
+              300.0
+            ],
+            "version": "generic-consumer-v1"
+          },
+          "damping_ratio": 0.030000000000000002,
+          "fill_fraction": 0.197,
+          "fluid": {
+            "density_kg_m3": 997.0,
+            "heat_capacity_J_kgK": 4180.0,
+            "phase": "single_liquid_incompressible",
+            "pressure_range_Pa_abs": [
+              90000.0,
+              130000.0
+            ],
+            "property_source": "fluid_cards/water-proxy-v1.json",
+            "temperature_range_K": [
+              288.0,
+              303.0
+            ],
+            "version": "water-proxy-v1"
+          },
+          "frame": "tank:x-forward,z-up",
+          "geometry": {
+            "height_m": 0.4,
+            "length_m": 0.6,
+            "orientation": "level",
+            "pickup_height_m": 0.05,
+            "version": "rectangular-v1",
+            "width_m": 0.25
+          },
+          "gravity_convention": "gravity=(0,0,-9.80665); acceleration excludes gravity",
+          "initial_temperature_K": 301.0,
+          "plenum_pressure_Pa_abs": 101325.0,
+          "resistance_Pa_s2_kg2": 30000000.0,
+          "sensor_bias_bound_m": 0.001,
+          "sensor_bias_m": -0.001,
+          "sensor_delay_s": 0.0,
+          "sensor_dropout": false,
+          "thermal_boundary_label": "nominal",
+          "units": {
+            "acceleration": "m/s2",
+            "angular_rate": "rad/s",
+            "flow": "kg/s",
+            "heat": "W",
+            "length": "m",
+            "mass": "kg",
+            "pressure": "Pa_abs",
+            "temperature": "K",
+            "time": "s"
+          }
+        },
+        "evidence_class": "synthetic_fixture",
+        "factors": {
+          "delay_s": 0.0,
+          "frequency_ratio": 0.5,
+          "heat_W": 0.0,
+          "joint_vertex": -1,
+          "nominal_fill": 0.2
+        },
+        "family": "exploratory-consumer-compliance",
+        "sample_period_s": 0.1,
+        "schema_version": "ae08-case-v1"
+      },
+      "options": {
+        "model": "reference",
+        "policy": "always",
+        "substeps": null,
+        "uncertainty_scale": 3.0
+      },
+      "result": {
+        "audited_intervals": 1,
+        "boundary_constraint_failure_instances": 2,
+        "boundary_consumer_status": "infeasible",
+        "boundary_domain_failure_instances": 0,
+        "calculation_sha256": "e0ab28c9d1b5b9c3813df97c67aa039015657788090f13251c98cea092dceb5b",
+        "case_id": "ae08-T2-consumer_temperature",
+        "checked_boundary_instances": 2,
+        "continuous_interval_readiness": "not_established",
+        "delivered_mass_status": "feasible",
+        "hardware_or_operating_authority": "none",
+        "input_sha256": {
+          "case": "2dff4e81c9ae46bb532888b17c4a8de2f9b6ae8f54474d71cc8e7192595f3013",
+          "options": "993af867b455fab4a17e4d34238e52e5c8c7c3627bcd6f5c4e40f46b0335bf13"
+        },
+        "legacy_simulation": {
+          "case_id": "ae08-T2-consumer_temperature",
+          "model": "reference",
+          "policy": "always",
+          "reasons": [],
+          "schema_version": "ae08-supply-v1",
+          "status": "completed",
+          "summary": {
+            "completed_intervals": 1,
+            "confusion": {
+              "false_not_ready": 0,
+              "false_ready": 1,
+              "indeterminate": 0,
+              "ready": 1
+            },
+            "demand_mass_kg": 0.00035000000000000005,
+            "interruption_s": 0.0,
+            "minimum_pressure_margin_Pa": 39.0842254400049,
+            "numerical_convergence": "not_established_by_single_run",
+            "phase": "single_liquid_incompressible",
+            "pressure_excursion_intervals": 0,
+            "scheduled_intervals": 1,
+            "temperature_excursion_intervals": 1,
+            "unexecuted_demand_mass_kg": 0,
+            "unmet_mass_kg": 0.0
+          },
+          "supply_status": "feasible",
+          "trace": [
+            {
+              "assessment": {
+                "consumer_version": "generic-consumer-v1",
+                "covariance_mixed_SI": null,
+                "estimated_eta_m": -0.001,
+                "measurement_age_s": 0.0,
+                "missing_measurements": [],
+                "reasons": [
+                  "unconditional_comparator"
+                ],
+                "status": "feasible",
+                "valid_interval_s": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "demand_kg_s": 0.0035,
+              "dt_s": 0.1,
+              "energy_J": 14826630.604224846,
+              "energy_before_J": 14827072.5372,
+              "eta_before_m": 0.0,
+              "eta_m": 0.0,
+              "flow_kg_s": 0.0035,
+              "gate_open": true,
+              "heat_net_J": -1.5699970119623454,
+              "mass_before_kg": 11.78454,
+              "mass_kg": 11.784190000000002,
+              "outflow_enthalpy_J": 440.3629781425046,
+              "pressure_Pa_abs": 101606.58422544,
+              "pressure_margin_Pa": 39.0842254400049,
+              "reference_readiness": "infeasible",
+              "temperature_K": 300.9999681274536,
+              "temperature_before_K": 301.0,
+              "time_s": 0.0,
+              "velocity_m_s": 0.0
+            }
+          ]
+        },
+        "legacy_supply_status": "feasible",
+        "limits": [
+          "Water-like constant-property proxy only; no fuel, cryogenic, two-phase or ignition applicability.",
+          "Solver trajectory, control actions and all old first outcomes remain unchanged.",
+          "Endpoint audit can reject compliance but cannot prove constraints between sample boundaries.",
+          "Plant states are inspected after simulation; no additional information is supplied to the controller.",
+          "Observer covariance, freshness and forward expiry do not establish continuous consumer readiness."
+        ],
+        "new_measurements": 0,
+        "operational_readiness": "not_established",
+        "physical_validation": false,
+        "rows": [
+          {
+            "demand_kg_s": 0.0035,
+            "dt_s": 0.1,
+            "end": {
+              "constraint_failures": [
+                "consumer_temperature"
+              ],
+              "domain_reasons": [],
+              "evidence": "offline synthetic reference-state audit; not a causal controller observation",
+              "pickup_wet_depth_m": 0.028797659645603504,
+              "pressure_Pa_abs": 101606.56134325666,
+              "pressure_margin_Pa": 39.061343256660564,
+              "status": "infeasible",
+              "temperature_K": 300.9999681274536,
+              "time_s": 0.1,
+              "valid_interval_s": [
+                0.1,
+                0.1
+              ]
+            },
+            "flow_kg_s": 0.0035,
+            "start": {
+              "constraint_failures": [
+                "consumer_temperature"
+              ],
+              "domain_reasons": [],
+              "evidence": "offline synthetic reference-state audit; not a causal controller observation",
+              "pickup_wet_depth_m": 0.028800000000000006,
+              "pressure_Pa_abs": 101606.58422544,
+              "pressure_margin_Pa": 39.0842254400049,
+              "status": "infeasible",
+              "temperature_K": 301.0,
+              "time_s": 0.0,
+              "valid_interval_s": [
+                0.0,
+                0.0
+              ]
+            },
+            "time_s": 0.0
+          }
+        ],
+        "scheduled_intervals": 1,
+        "schema_version": "ae08-consumer-compliance/2.0.0",
+        "simulation_status": "completed",
+        "source_sha256": {
+          "consumer_compliance.py": "9badc2d7893f6933525b0bca49b222cfa86890bcae5f5c29f22b403da5989a78",
+          "fluid_cards/water-proxy-v1.json": "6b2352670dc16f9eb1a4e851b6059ea52fd9feee61219ecd10e52c01d6f4baf9",
+          "geometry_cards/rectangular-v1.json": "03a8d78d7dfeebe9608adcd889941aca171875be65e5095949f7d2f785c94039",
+          "src/propellant_management/__init__.py": "ecf40cfa0d85a2f53b3559366fc6fc4ade1b2cfe78bbc11a5d3a46795482fb79",
+          "src/propellant_management/contracts.py": "3fe93ffaa821be66aab5a181f569d6a80b44de8de0ed183719b44f43ef7bf6fb",
+          "src/propellant_management/model.py": "b5476c36498a9d7346661f0c04d4c7c3a7f30c65ab8dfa02c3b35161e37fe38d",
+          "src/propellant_management/observer.py": "20172d4901e1cef9c85ae7b709b312bb2b86cf17c985a42691060d48133b3380",
+          "src/propellant_management/slosh.py": "42721fdc5026c182075d80ff1e9570e7315e45fd2505256b1591c9af02fa1190"
+        },
+        "supply_status": "infeasible",
+        "supply_status_scope": "delivered mass and consumer constraints at reported interval starts/ends only"
+      },
+      "slot_id": "warm-consumer"
+    },
+    {
+      "case": {
+        "boundary": [
+          {
+            "acceleration_x_m_s2": 0.0,
+            "ambient_temperature_K": 293.15,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0035,
+            "heat_W": 100.0,
+            "time_s": 0.0
+          }
+        ],
+        "case_id": "ae08-T2-last_temperature_crossing",
+        "config": {
+          "UA_W_K": 2.0,
+          "consumer": {
+            "max_observation_age_s": 0.3,
+            "minimum_pressure_Pa_abs": 101200.0,
+            "temperature_range_K": [
+              290.0,
+              300.0
+            ],
+            "version": "generic-consumer-v1"
+          },
+          "damping_ratio": 0.030000000000000002,
+          "fill_fraction": 0.197,
+          "fluid": {
+            "density_kg_m3": 997.0,
+            "heat_capacity_J_kgK": 4180.0,
+            "phase": "single_liquid_incompressible",
+            "pressure_range_Pa_abs": [
+              90000.0,
+              130000.0
+            ],
+            "property_source": "fluid_cards/water-proxy-v1.json",
+            "temperature_range_K": [
+              288.0,
+              303.0
+            ],
+            "version": "water-proxy-v1"
+          },
+          "frame": "tank:x-forward,z-up",
+          "geometry": {
+            "height_m": 0.4,
+            "length_m": 0.6,
+            "orientation": "level",
+            "pickup_height_m": 0.05,
+            "version": "rectangular-v1",
+            "width_m": 0.25
+          },
+          "gravity_convention": "gravity=(0,0,-9.80665); acceleration excludes gravity",
+          "initial_temperature_K": 299.9999,
+          "plenum_pressure_Pa_abs": 101325.0,
+          "resistance_Pa_s2_kg2": 30000000.0,
+          "sensor_bias_bound_m": 0.001,
+          "sensor_bias_m": -0.001,
+          "sensor_delay_s": 0.0,
+          "sensor_dropout": false,
+          "thermal_boundary_label": "perturbed",
+          "units": {
+            "acceleration": "m/s2",
+            "angular_rate": "rad/s",
+            "flow": "kg/s",
+            "heat": "W",
+            "length": "m",
+            "mass": "kg",
+            "pressure": "Pa_abs",
+            "temperature": "K",
+            "time": "s"
+          }
+        },
+        "evidence_class": "synthetic_fixture",
+        "factors": {
+          "delay_s": 0.0,
+          "frequency_ratio": 0.5,
+          "heat_W": 100.0,
+          "joint_vertex": -1,
+          "nominal_fill": 0.2
+        },
+        "family": "exploratory-consumer-compliance",
+        "sample_period_s": 0.1,
+        "schema_version": "ae08-case-v1"
+      },
+      "options": {
+        "model": "reference",
+        "policy": "always",
+        "substeps": null,
+        "uncertainty_scale": 3.0
+      },
+      "result": {
+        "audited_intervals": 1,
+        "boundary_constraint_failure_instances": 1,
+        "boundary_consumer_status": "infeasible",
+        "boundary_domain_failure_instances": 0,
+        "calculation_sha256": "c016060768523990b648816f8cc66dc0831e481e1a3b1b7cef25b141afe9c4fe",
+        "case_id": "ae08-T2-last_temperature_crossing",
+        "checked_boundary_instances": 2,
+        "continuous_interval_readiness": "not_established",
+        "delivered_mass_status": "feasible",
+        "hardware_or_operating_authority": "none",
+        "input_sha256": {
+          "case": "9f4c752df4add4ab65b6f2aeb8ca0b13cb3ea7d8dc8654b73175172293440ee3",
+          "options": "993af867b455fab4a17e4d34238e52e5c8c7c3627bcd6f5c4e40f46b0335bf13"
+        },
+        "legacy_simulation": {
+          "case_id": "ae08-T2-last_temperature_crossing",
+          "model": "reference",
+          "policy": "always",
+          "reasons": [],
+          "schema_version": "ae08-supply-v1",
+          "status": "completed",
+          "summary": {
+            "completed_intervals": 1,
+            "confusion": {
+              "false_not_ready": 0,
+              "false_ready": 0,
+              "indeterminate": 0,
+              "ready": 1
+            },
+            "demand_mass_kg": 0.00035000000000000005,
+            "interruption_s": 0.0,
+            "minimum_pressure_margin_Pa": 39.0842254400049,
+            "numerical_convergence": "not_established_by_single_run",
+            "phase": "single_liquid_incompressible",
+            "pressure_excursion_intervals": 0,
+            "scheduled_intervals": 1,
+            "temperature_excursion_intervals": 0,
+            "unexecuted_demand_mass_kg": 0,
+            "unmet_mass_kg": 0.0
+          },
+          "supply_status": "feasible",
+          "trace": [
+            {
+              "assessment": {
+                "consumer_version": "generic-consumer-v1",
+                "covariance_mixed_SI": null,
+                "estimated_eta_m": -0.001,
+                "measurement_age_s": 0.0,
+                "missing_measurements": [],
+                "reasons": [
+                  "unconditional_comparator"
+                ],
+                "status": "feasible",
+                "valid_interval_s": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "demand_kg_s": 0.0035,
+              "dt_s": 0.1,
+              "energy_J": 14777377.964092,
+              "energy_before_J": 14777808.234062282,
+              "eta_before_m": 0.0,
+              "eta_m": 0.0,
+              "flow_kg_s": 0.0035,
+              "gate_open": true,
+              "heat_net_J": 8.63000357527089,
+              "mass_before_kg": 11.78454,
+              "mass_kg": 11.784190000000002,
+              "outflow_enthalpy_J": 438.89997384689343,
+              "pressure_Pa_abs": 101606.58422544,
+              "pressure_margin_Pa": 39.0842254400049,
+              "reference_readiness": "feasible",
+              "temperature_K": 300.0000751979059,
+              "temperature_before_K": 299.9999,
+              "time_s": 0.0,
+              "velocity_m_s": 0.0
+            }
+          ]
+        },
+        "legacy_supply_status": "feasible",
+        "limits": [
+          "Water-like constant-property proxy only; no fuel, cryogenic, two-phase or ignition applicability.",
+          "Solver trajectory, control actions and all old first outcomes remain unchanged.",
+          "Endpoint audit can reject compliance but cannot prove constraints between sample boundaries.",
+          "Plant states are inspected after simulation; no additional information is supplied to the controller.",
+          "Observer covariance, freshness and forward expiry do not establish continuous consumer readiness."
+        ],
+        "new_measurements": 0,
+        "operational_readiness": "not_established",
+        "physical_validation": false,
+        "rows": [
+          {
+            "demand_kg_s": 0.0035,
+            "dt_s": 0.1,
+            "end": {
+              "constraint_failures": [
+                "consumer_temperature"
+              ],
+              "domain_reasons": [],
+              "evidence": "offline synthetic reference-state audit; not a causal controller observation",
+              "pickup_wet_depth_m": 0.028797659645603504,
+              "pressure_Pa_abs": 101606.56134325666,
+              "pressure_margin_Pa": 39.061343256660564,
+              "status": "infeasible",
+              "temperature_K": 300.0000751979059,
+              "time_s": 0.1,
+              "valid_interval_s": [
+                0.1,
+                0.1
+              ]
+            },
+            "flow_kg_s": 0.0035,
+            "start": {
+              "constraint_failures": [],
+              "domain_reasons": [],
+              "evidence": "offline synthetic reference-state audit; not a causal controller observation",
+              "pickup_wet_depth_m": 0.028800000000000006,
+              "pressure_Pa_abs": 101606.58422544,
+              "pressure_margin_Pa": 39.0842254400049,
+              "status": "feasible",
+              "temperature_K": 299.9999,
+              "time_s": 0.0,
+              "valid_interval_s": [
+                0.0,
+                0.0
+              ]
+            },
+            "time_s": 0.0
+          }
+        ],
+        "scheduled_intervals": 1,
+        "schema_version": "ae08-consumer-compliance/2.0.0",
+        "simulation_status": "completed",
+        "source_sha256": {
+          "consumer_compliance.py": "9badc2d7893f6933525b0bca49b222cfa86890bcae5f5c29f22b403da5989a78",
+          "fluid_cards/water-proxy-v1.json": "6b2352670dc16f9eb1a4e851b6059ea52fd9feee61219ecd10e52c01d6f4baf9",
+          "geometry_cards/rectangular-v1.json": "03a8d78d7dfeebe9608adcd889941aca171875be65e5095949f7d2f785c94039",
+          "src/propellant_management/__init__.py": "ecf40cfa0d85a2f53b3559366fc6fc4ade1b2cfe78bbc11a5d3a46795482fb79",
+          "src/propellant_management/contracts.py": "3fe93ffaa821be66aab5a181f569d6a80b44de8de0ed183719b44f43ef7bf6fb",
+          "src/propellant_management/model.py": "b5476c36498a9d7346661f0c04d4c7c3a7f30c65ab8dfa02c3b35161e37fe38d",
+          "src/propellant_management/observer.py": "20172d4901e1cef9c85ae7b709b312bb2b86cf17c985a42691060d48133b3380",
+          "src/propellant_management/slosh.py": "42721fdc5026c182075d80ff1e9570e7315e45fd2505256b1591c9af02fa1190"
+        },
+        "supply_status": "infeasible",
+        "supply_status_scope": "delivered mass and consumer constraints at reported interval starts/ends only"
+      },
+      "slot_id": "last-temperature-crossing"
+    },
+    {
+      "case": {
+        "boundary": [
+          {
+            "acceleration_x_m_s2": 0.0,
+            "ambient_temperature_K": 293.15,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0035,
+            "heat_W": 0.0,
+            "time_s": 0.0
+          }
+        ],
+        "case_id": "ae08-T2-insufficient_pressure",
+        "config": {
+          "UA_W_K": 2.0,
+          "consumer": {
+            "max_observation_age_s": 0.3,
+            "minimum_pressure_Pa_abs": 101200.0,
+            "temperature_range_K": [
+              290.0,
+              300.0
+            ],
+            "version": "generic-consumer-v1"
+          },
+          "damping_ratio": 0.030000000000000002,
+          "fill_fraction": 0.197,
+          "fluid": {
+            "density_kg_m3": 997.0,
+            "heat_capacity_J_kgK": 4180.0,
+            "phase": "single_liquid_incompressible",
+            "pressure_range_Pa_abs": [
+              90000.0,
+              130000.0
+            ],
+            "property_source": "fluid_cards/water-proxy-v1.json",
+            "temperature_range_K": [
+              288.0,
+              303.0
+            ],
+            "version": "water-proxy-v1"
+          },
+          "frame": "tank:x-forward,z-up",
+          "geometry": {
+            "height_m": 0.4,
+            "length_m": 0.6,
+            "orientation": "level",
+            "pickup_height_m": 0.05,
+            "version": "rectangular-v1",
+            "width_m": 0.25
+          },
+          "gravity_convention": "gravity=(0,0,-9.80665); acceleration excludes gravity",
+          "initial_temperature_K": 293.15,
+          "plenum_pressure_Pa_abs": 100000.0,
+          "resistance_Pa_s2_kg2": 30000000.0,
+          "sensor_bias_bound_m": 0.001,
+          "sensor_bias_m": -0.001,
+          "sensor_delay_s": 0.0,
+          "sensor_dropout": false,
+          "thermal_boundary_label": "nominal",
+          "units": {
+            "acceleration": "m/s2",
+            "angular_rate": "rad/s",
+            "flow": "kg/s",
+            "heat": "W",
+            "length": "m",
+            "mass": "kg",
+            "pressure": "Pa_abs",
+            "temperature": "K",
+            "time": "s"
+          }
+        },
+        "evidence_class": "synthetic_fixture",
+        "factors": {
+          "delay_s": 0.0,
+          "frequency_ratio": 0.5,
+          "heat_W": 0.0,
+          "joint_vertex": -1,
+          "nominal_fill": 0.2
+        },
+        "family": "exploratory-consumer-compliance",
+        "sample_period_s": 0.1,
+        "schema_version": "ae08-case-v1"
+      },
+      "options": {
+        "model": "reference",
+        "policy": "always",
+        "substeps": null,
+        "uncertainty_scale": 3.0
+      },
+      "result": {
+        "audited_intervals": 1,
+        "boundary_constraint_failure_instances": 2,
+        "boundary_consumer_status": "infeasible",
+        "boundary_domain_failure_instances": 0,
+        "calculation_sha256": "57c24f22c60de34fb3e68d2575b3e8e38eddd49d3d7b97421f840996de8778b4",
+        "case_id": "ae08-T2-insufficient_pressure",
+        "checked_boundary_instances": 2,
+        "continuous_interval_readiness": "not_established",
+        "delivered_mass_status": "infeasible",
+        "hardware_or_operating_authority": "none",
+        "input_sha256": {
+          "case": "31de7a5a50d32892bf99e2631e1052d123c3a143b515e8d9290ed22e10a39c18",
+          "options": "993af867b455fab4a17e4d34238e52e5c8c7c3627bcd6f5c4e40f46b0335bf13"
+        },
+        "legacy_simulation": {
+          "case_id": "ae08-T2-insufficient_pressure",
+          "model": "reference",
+          "policy": "always",
+          "reasons": [
+            "requested_demand_not_fully_delivered"
+          ],
+          "schema_version": "ae08-supply-v1",
+          "status": "completed",
+          "summary": {
+            "completed_intervals": 1,
+            "confusion": {
+              "false_not_ready": 0,
+              "false_ready": 1,
+              "indeterminate": 0,
+              "ready": 1
+            },
+            "demand_mass_kg": 0.00035000000000000005,
+            "interruption_s": 0.1,
+            "minimum_pressure_margin_Pa": -1285.915774559995,
+            "numerical_convergence": "not_established_by_single_run",
+            "phase": "single_liquid_incompressible",
+            "pressure_excursion_intervals": 1,
+            "scheduled_intervals": 1,
+            "temperature_excursion_intervals": 0,
+            "unexecuted_demand_mass_kg": 0,
+            "unmet_mass_kg": 0.00035000000000000005
+          },
+          "supply_status": "infeasible",
+          "trace": [
+            {
+              "assessment": {
+                "consumer_version": "generic-consumer-v1",
+                "covariance_mixed_SI": null,
+                "estimated_eta_m": -0.001,
+                "measurement_age_s": 0.0,
+                "missing_measurements": [],
+                "reasons": [
+                  "unconditional_comparator"
+                ],
+                "status": "feasible",
+                "valid_interval_s": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "demand_kg_s": 0.0035,
+              "dt_s": 0.1,
+              "energy_J": 14440386.42618,
+              "energy_before_J": 14440386.42618,
+              "eta_before_m": 0.0,
+              "eta_m": 0.0,
+              "flow_kg_s": 0.0,
+              "gate_open": true,
+              "heat_net_J": 0.0,
+              "mass_before_kg": 11.78454,
+              "mass_kg": 11.78454,
+              "outflow_enthalpy_J": 0.0,
+              "pressure_Pa_abs": 100281.58422544,
+              "pressure_margin_Pa": -1285.915774559995,
+              "reference_readiness": "infeasible",
+              "temperature_K": 293.15,
+              "temperature_before_K": 293.15,
+              "time_s": 0.0,
+              "velocity_m_s": 0.0
+            }
+          ]
+        },
+        "legacy_supply_status": "infeasible",
+        "limits": [
+          "Water-like constant-property proxy only; no fuel, cryogenic, two-phase or ignition applicability.",
+          "Solver trajectory, control actions and all old first outcomes remain unchanged.",
+          "Endpoint audit can reject compliance but cannot prove constraints between sample boundaries.",
+          "Plant states are inspected after simulation; no additional information is supplied to the controller.",
+          "Observer covariance, freshness and forward expiry do not establish continuous consumer readiness."
+        ],
+        "new_measurements": 0,
+        "operational_readiness": "not_established",
+        "physical_validation": false,
+        "rows": [
+          {
+            "demand_kg_s": 0.0035,
+            "dt_s": 0.1,
+            "end": {
+              "constraint_failures": [
+                "consumer_pressure_margin"
+              ],
+              "domain_reasons": [],
+              "evidence": "offline synthetic reference-state audit; not a causal controller observation",
+              "pickup_wet_depth_m": 0.028800000000000006,
+              "pressure_Pa_abs": 100281.58422544,
+              "pressure_margin_Pa": -1285.915774559995,
+              "status": "infeasible",
+              "temperature_K": 293.15,
+              "time_s": 0.1,
+              "valid_interval_s": [
+                0.1,
+                0.1
+              ]
+            },
+            "flow_kg_s": 0.0,
+            "start": {
+              "constraint_failures": [
+                "consumer_pressure_margin"
+              ],
+              "domain_reasons": [],
+              "evidence": "offline synthetic reference-state audit; not a causal controller observation",
+              "pickup_wet_depth_m": 0.028800000000000006,
+              "pressure_Pa_abs": 100281.58422544,
+              "pressure_margin_Pa": -1285.915774559995,
+              "status": "infeasible",
+              "temperature_K": 293.15,
+              "time_s": 0.0,
+              "valid_interval_s": [
+                0.0,
+                0.0
+              ]
+            },
+            "time_s": 0.0
+          }
+        ],
+        "scheduled_intervals": 1,
+        "schema_version": "ae08-consumer-compliance/2.0.0",
+        "simulation_status": "completed",
+        "source_sha256": {
+          "consumer_compliance.py": "9badc2d7893f6933525b0bca49b222cfa86890bcae5f5c29f22b403da5989a78",
+          "fluid_cards/water-proxy-v1.json": "6b2352670dc16f9eb1a4e851b6059ea52fd9feee61219ecd10e52c01d6f4baf9",
+          "geometry_cards/rectangular-v1.json": "03a8d78d7dfeebe9608adcd889941aca171875be65e5095949f7d2f785c94039",
+          "src/propellant_management/__init__.py": "ecf40cfa0d85a2f53b3559366fc6fc4ade1b2cfe78bbc11a5d3a46795482fb79",
+          "src/propellant_management/contracts.py": "3fe93ffaa821be66aab5a181f569d6a80b44de8de0ed183719b44f43ef7bf6fb",
+          "src/propellant_management/model.py": "b5476c36498a9d7346661f0c04d4c7c3a7f30c65ab8dfa02c3b35161e37fe38d",
+          "src/propellant_management/observer.py": "20172d4901e1cef9c85ae7b709b312bb2b86cf17c985a42691060d48133b3380",
+          "src/propellant_management/slosh.py": "42721fdc5026c182075d80ff1e9570e7315e45fd2505256b1591c9af02fa1190"
+        },
+        "supply_status": "infeasible",
+        "supply_status_scope": "delivered mass and consumer constraints at reported interval starts/ends only"
+      },
+      "slot_id": "insufficient-pressure"
+    },
+    {
+      "case": {
+        "boundary": [
+          {
+            "acceleration_x_m_s2": 0.0,
+            "ambient_temperature_K": 293.15,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0035,
+            "heat_W": 0.0,
+            "time_s": 0.0
+          }
+        ],
+        "case_id": "ae08-T2-outside_fluid_domain",
+        "config": {
+          "UA_W_K": 2.0,
+          "consumer": {
+            "max_observation_age_s": 0.3,
+            "minimum_pressure_Pa_abs": 101200.0,
+            "temperature_range_K": [
+              290.0,
+              300.0
+            ],
+            "version": "generic-consumer-v1"
+          },
+          "damping_ratio": 0.030000000000000002,
+          "fill_fraction": 0.197,
+          "fluid": {
+            "density_kg_m3": 997.0,
+            "heat_capacity_J_kgK": 4180.0,
+            "phase": "single_liquid_incompressible",
+            "pressure_range_Pa_abs": [
+              90000.0,
+              130000.0
+            ],
+            "property_source": "fluid_cards/water-proxy-v1.json",
+            "temperature_range_K": [
+              288.0,
+              303.0
+            ],
+            "version": "water-proxy-v1"
+          },
+          "frame": "tank:x-forward,z-up",
+          "geometry": {
+            "height_m": 0.4,
+            "length_m": 0.6,
+            "orientation": "level",
+            "pickup_height_m": 0.05,
+            "version": "rectangular-v1",
+            "width_m": 0.25
+          },
+          "gravity_convention": "gravity=(0,0,-9.80665); acceleration excludes gravity",
+          "initial_temperature_K": 330.0,
+          "plenum_pressure_Pa_abs": 101325.0,
+          "resistance_Pa_s2_kg2": 30000000.0,
+          "sensor_bias_bound_m": 0.001,
+          "sensor_bias_m": -0.001,
+          "sensor_delay_s": 0.0,
+          "sensor_dropout": false,
+          "thermal_boundary_label": "nominal",
+          "units": {
+            "acceleration": "m/s2",
+            "angular_rate": "rad/s",
+            "flow": "kg/s",
+            "heat": "W",
+            "length": "m",
+            "mass": "kg",
+            "pressure": "Pa_abs",
+            "temperature": "K",
+            "time": "s"
+          }
+        },
+        "evidence_class": "synthetic_fixture",
+        "factors": {
+          "delay_s": 0.0,
+          "frequency_ratio": 0.5,
+          "heat_W": 0.0,
+          "joint_vertex": -1,
+          "nominal_fill": 0.2
+        },
+        "family": "exploratory-consumer-compliance",
+        "sample_period_s": 0.1,
+        "schema_version": "ae08-case-v1"
+      },
+      "options": {
+        "model": "reference",
+        "policy": "always",
+        "substeps": null,
+        "uncertainty_scale": 3.0
+      },
+      "result": {
+        "audited_intervals": 0,
+        "boundary_constraint_failure_instances": 0,
+        "boundary_consumer_status": "indeterminate",
+        "boundary_domain_failure_instances": 0,
+        "calculation_sha256": "0ee55374791a08abf837d14b2136965fdb4fcae35ee075f22cb1705e7f878a6b",
+        "case_id": "ae08-T2-outside_fluid_domain",
+        "checked_boundary_instances": 0,
+        "continuous_interval_readiness": "not_established",
+        "delivered_mass_status": "indeterminate",
+        "hardware_or_operating_authority": "none",
+        "input_sha256": {
+          "case": "ded2904838de44403f18b4ae3df7a7f26424f72185ff10fcb00a4fccb620c551",
+          "options": "993af867b455fab4a17e4d34238e52e5c8c7c3627bcd6f5c4e40f46b0335bf13"
+        },
+        "legacy_simulation": {
+          "case_id": "ae08-T2-outside_fluid_domain",
+          "model": "reference",
+          "policy": "always",
+          "reasons": [
+            "property_temperature_out_of_domain"
+          ],
+          "schema_version": "ae08-supply-v1",
+          "status": "failed",
+          "summary": {
+            "completed_intervals": 0,
+            "confusion": {
+              "false_not_ready": 0,
+              "false_ready": 0,
+              "indeterminate": 0,
+              "ready": 0
+            },
+            "demand_mass_kg": 0.00035000000000000005,
+            "interruption_s": 0.0,
+            "minimum_pressure_margin_Pa": null,
+            "numerical_convergence": "not_established_by_single_run",
+            "phase": "single_liquid_incompressible",
+            "pressure_excursion_intervals": 0,
+            "scheduled_intervals": 1,
+            "temperature_excursion_intervals": 0,
+            "unexecuted_demand_mass_kg": 0.00035000000000000005,
+            "unmet_mass_kg": 0.00035000000000000005
+          },
+          "supply_status": "indeterminate",
+          "trace": []
+        },
+        "legacy_supply_status": "indeterminate",
+        "limits": [
+          "Water-like constant-property proxy only; no fuel, cryogenic, two-phase or ignition applicability.",
+          "Solver trajectory, control actions and all old first outcomes remain unchanged.",
+          "Endpoint audit can reject compliance but cannot prove constraints between sample boundaries.",
+          "Plant states are inspected after simulation; no additional information is supplied to the controller.",
+          "Observer covariance, freshness and forward expiry do not establish continuous consumer readiness."
+        ],
+        "new_measurements": 0,
+        "operational_readiness": "not_established",
+        "physical_validation": false,
+        "rows": [],
+        "scheduled_intervals": 1,
+        "schema_version": "ae08-consumer-compliance/2.0.0",
+        "simulation_status": "failed",
+        "source_sha256": {
+          "consumer_compliance.py": "9badc2d7893f6933525b0bca49b222cfa86890bcae5f5c29f22b403da5989a78",
+          "fluid_cards/water-proxy-v1.json": "6b2352670dc16f9eb1a4e851b6059ea52fd9feee61219ecd10e52c01d6f4baf9",
+          "geometry_cards/rectangular-v1.json": "03a8d78d7dfeebe9608adcd889941aca171875be65e5095949f7d2f785c94039",
+          "src/propellant_management/__init__.py": "ecf40cfa0d85a2f53b3559366fc6fc4ade1b2cfe78bbc11a5d3a46795482fb79",
+          "src/propellant_management/contracts.py": "3fe93ffaa821be66aab5a181f569d6a80b44de8de0ed183719b44f43ef7bf6fb",
+          "src/propellant_management/model.py": "b5476c36498a9d7346661f0c04d4c7c3a7f30c65ab8dfa02c3b35161e37fe38d",
+          "src/propellant_management/observer.py": "20172d4901e1cef9c85ae7b709b312bb2b86cf17c985a42691060d48133b3380",
+          "src/propellant_management/slosh.py": "42721fdc5026c182075d80ff1e9570e7315e45fd2505256b1591c9af02fa1190"
+        },
+        "supply_status": "indeterminate",
+        "supply_status_scope": "delivered mass and consumer constraints at reported interval starts/ends only"
+      },
+      "slot_id": "outside-fluid-domain"
+    },
+    {
+      "case": {
+        "boundary": [
+          {
+            "acceleration_x_m_s2": 0.0,
+            "ambient_temperature_K": 293.15,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.02,
+            "heat_W": 0.0,
+            "time_s": 0.0
+          },
+          {
+            "acceleration_x_m_s2": 0.0,
+            "ambient_temperature_K": 293.15,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.02,
+            "heat_W": 0.0,
+            "time_s": 0.1
+          },
+          {
+            "acceleration_x_m_s2": 0.0,
+            "ambient_temperature_K": 293.15,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.02,
+            "heat_W": 0.0,
+            "time_s": 0.2
+          },
+          {
+            "acceleration_x_m_s2": 0.0,
+            "ambient_temperature_K": 293.15,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.02,
+            "heat_W": 0.0,
+            "time_s": 0.30000000000000004
+          },
+          {
+            "acceleration_x_m_s2": 0.0,
+            "ambient_temperature_K": 293.15,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.02,
+            "heat_W": 0.0,
+            "time_s": 0.4
+          },
+          {
+            "acceleration_x_m_s2": 0.0,
+            "ambient_temperature_K": 293.15,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.02,
+            "heat_W": 0.0,
+            "time_s": 0.5
+          }
+        ],
+        "case_id": "ae08-T2-last_inventory_domain_exit",
+        "config": {
+          "UA_W_K": 0.0,
+          "consumer": {
+            "max_observation_age_s": 0.3,
+            "minimum_pressure_Pa_abs": 101200.0,
+            "temperature_range_K": [
+              290.0,
+              300.0
+            ],
+            "version": "generic-consumer-v1"
+          },
+          "damping_ratio": 0.030000000000000002,
+          "fill_fraction": 0.15,
+          "fluid": {
+            "density_kg_m3": 997.0,
+            "heat_capacity_J_kgK": 4180.0,
+            "phase": "single_liquid_incompressible",
+            "pressure_range_Pa_abs": [
+              90000.0,
+              130000.0
+            ],
+            "property_source": "fluid_cards/water-proxy-v1.json",
+            "temperature_range_K": [
+              288.0,
+              303.0
+            ],
+            "version": "water-proxy-v1"
+          },
+          "frame": "tank:x-forward,z-up",
+          "geometry": {
+            "height_m": 0.2,
+            "length_m": 0.2,
+            "orientation": "level",
+            "pickup_height_m": 0.02,
+            "version": "rectangular-v1",
+            "width_m": 0.1
+          },
+          "gravity_convention": "gravity=(0,0,-9.80665); acceleration excludes gravity",
+          "initial_temperature_K": 293.15,
+          "plenum_pressure_Pa_abs": 101325.0,
+          "resistance_Pa_s2_kg2": 1000.0,
+          "sensor_bias_bound_m": 0.001,
+          "sensor_bias_m": -0.001,
+          "sensor_delay_s": 0.0,
+          "sensor_dropout": false,
+          "thermal_boundary_label": "nominal",
+          "units": {
+            "acceleration": "m/s2",
+            "angular_rate": "rad/s",
+            "flow": "kg/s",
+            "heat": "W",
+            "length": "m",
+            "mass": "kg",
+            "pressure": "Pa_abs",
+            "temperature": "K",
+            "time": "s"
+          }
+        },
+        "evidence_class": "synthetic_fixture",
+        "factors": {
+          "delay_s": 0.0,
+          "frequency_ratio": 0.5,
+          "heat_W": 0.0,
+          "joint_vertex": 0,
+          "nominal_fill": 0.15
+        },
+        "family": "exploratory-consumer-compliance",
+        "sample_period_s": 0.1,
+        "schema_version": "ae08-case-v1"
+      },
+      "options": {
+        "model": "reference",
+        "policy": "always",
+        "substeps": null,
+        "uncertainty_scale": 3.0
+      },
+      "result": {
+        "audited_intervals": 6,
+        "boundary_constraint_failure_instances": 0,
+        "boundary_consumer_status": "indeterminate",
+        "boundary_domain_failure_instances": 1,
+        "calculation_sha256": "1243d5d575a06f766b2c093bf079984d9647b98c72c6e417f2c538b277722a44",
+        "case_id": "ae08-T2-last_inventory_domain_exit",
+        "checked_boundary_instances": 12,
+        "continuous_interval_readiness": "not_established",
+        "delivered_mass_status": "feasible",
+        "hardware_or_operating_authority": "none",
+        "input_sha256": {
+          "case": "e04c30b4feb0d7f06b3d64802577bdbd1c0137566d17e49e6777ef019c1257fe",
+          "options": "993af867b455fab4a17e4d34238e52e5c8c7c3627bcd6f5c4e40f46b0335bf13"
+        },
+        "legacy_simulation": {
+          "case_id": "ae08-T2-last_inventory_domain_exit",
+          "model": "reference",
+          "policy": "always",
+          "reasons": [],
+          "schema_version": "ae08-supply-v1",
+          "status": "completed",
+          "summary": {
+            "completed_intervals": 6,
+            "confusion": {
+              "false_not_ready": 0,
+              "false_ready": 0,
+              "indeterminate": 0,
+              "ready": 6
+            },
+            "demand_mass_kg": 0.012,
+            "interruption_s": 0.0,
+            "minimum_pressure_margin_Pa": 217.46897549999412,
+            "numerical_convergence": "not_established_by_single_run",
+            "phase": "single_liquid_incompressible",
+            "pressure_excursion_intervals": 0,
+            "scheduled_intervals": 6,
+            "temperature_excursion_intervals": 0,
+            "unexecuted_demand_mass_kg": 0,
+            "unmet_mass_kg": 0.0
+          },
+          "supply_status": "feasible",
+          "trace": [
+            {
+              "assessment": {
+                "consumer_version": "generic-consumer-v1",
+                "covariance_mixed_SI": null,
+                "estimated_eta_m": -0.001,
+                "measurement_age_s": 0.0,
+                "missing_measurements": [],
+                "reasons": [
+                  "unconditional_comparator"
+                ],
+                "status": "feasible",
+                "valid_interval_s": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "demand_kg_s": 0.02,
+              "dt_s": 0.1,
+              "energy_J": 730563.8054000009,
+              "energy_before_J": 733014.5394000001,
+              "eta_before_m": 0.0,
+              "eta_m": 0.0,
+              "flow_kg_s": 0.02,
+              "gate_open": true,
+              "heat_net_J": 0.0,
+              "mass_before_kg": 0.5982000000000002,
+              "mass_kg": 0.5961999999999995,
+              "outflow_enthalpy_J": 2450.7340000000027,
+              "pressure_Pa_abs": 101422.7723005,
+              "pressure_margin_Pa": 222.3723005000007,
+              "reference_readiness": "feasible",
+              "temperature_K": 293.15000000000055,
+              "temperature_before_K": 293.15,
+              "time_s": 0.0,
+              "velocity_m_s": 0.0
+            },
+            {
+              "assessment": {
+                "consumer_version": "generic-consumer-v1",
+                "covariance_mixed_SI": null,
+                "estimated_eta_m": -0.001,
+                "measurement_age_s": 0.1,
+                "missing_measurements": [],
+                "reasons": [
+                  "unconditional_comparator"
+                ],
+                "status": "feasible",
+                "valid_interval_s": [
+                  0.1,
+                  0.1
+                ]
+              },
+              "demand_kg_s": 0.02,
+              "dt_s": 0.1,
+              "energy_J": 728113.0714000016,
+              "energy_before_J": 730563.8054000009,
+              "eta_before_m": 0.0,
+              "eta_m": 0.0,
+              "flow_kg_s": 0.02,
+              "gate_open": true,
+              "heat_net_J": 0.0,
+              "mass_before_kg": 0.5961999999999995,
+              "mass_kg": 0.5941999999999988,
+              "outflow_enthalpy_J": 2450.7340000000077,
+              "pressure_Pa_abs": 101421.7916355,
+              "pressure_margin_Pa": 221.3916355000052,
+              "reference_readiness": "feasible",
+              "temperature_K": 293.1500000000012,
+              "temperature_before_K": 293.15000000000055,
+              "time_s": 0.1,
+              "velocity_m_s": 0.0
+            },
+            {
+              "assessment": {
+                "consumer_version": "generic-consumer-v1",
+                "covariance_mixed_SI": null,
+                "estimated_eta_m": -0.001137412335161562,
+                "measurement_age_s": 0.0,
+                "missing_measurements": [],
+                "reasons": [
+                  "unconditional_comparator"
+                ],
+                "status": "feasible",
+                "valid_interval_s": [
+                  0.2,
+                  0.2
+                ]
+              },
+              "demand_kg_s": 0.02,
+              "dt_s": 0.1,
+              "energy_J": 725662.3374000024,
+              "energy_before_J": 728113.0714000016,
+              "eta_before_m": 0.0,
+              "eta_m": 0.0,
+              "flow_kg_s": 0.02,
+              "gate_open": true,
+              "heat_net_J": 0.0,
+              "mass_before_kg": 0.5941999999999988,
+              "mass_kg": 0.5921999999999982,
+              "outflow_enthalpy_J": 2450.734000000014,
+              "pressure_Pa_abs": 101420.8109705,
+              "pressure_margin_Pa": 220.41097049999516,
+              "reference_readiness": "feasible",
+              "temperature_K": 293.15000000000185,
+              "temperature_before_K": 293.1500000000012,
+              "time_s": 0.2,
+              "velocity_m_s": 0.0
+            },
+            {
+              "assessment": {
+                "consumer_version": "generic-consumer-v1",
+                "covariance_mixed_SI": null,
+                "estimated_eta_m": -0.001137412335161562,
+                "measurement_age_s": 0.10000000000000003,
+                "missing_measurements": [],
+                "reasons": [
+                  "unconditional_comparator"
+                ],
+                "status": "feasible",
+                "valid_interval_s": [
+                  0.30000000000000004,
+                  0.30000000000000004
+                ]
+              },
+              "demand_kg_s": 0.02,
+              "dt_s": 0.1,
+              "energy_J": 723211.6034000032,
+              "energy_before_J": 725662.3374000024,
+              "eta_before_m": 0.0,
+              "eta_m": 0.0,
+              "flow_kg_s": 0.02,
+              "gate_open": true,
+              "heat_net_J": 0.0,
+              "mass_before_kg": 0.5921999999999982,
+              "mass_kg": 0.5901999999999975,
+              "outflow_enthalpy_J": 2450.734000000018,
+              "pressure_Pa_abs": 101419.8303055,
+              "pressure_margin_Pa": 219.43030549999966,
+              "reference_readiness": "feasible",
+              "temperature_K": 293.15000000000254,
+              "temperature_before_K": 293.15000000000185,
+              "time_s": 0.30000000000000004,
+              "velocity_m_s": 0.0
+            },
+            {
+              "assessment": {
+                "consumer_version": "generic-consumer-v1",
+                "covariance_mixed_SI": null,
+                "estimated_eta_m": -0.0007357576300285346,
+                "measurement_age_s": 0.0,
+                "missing_measurements": [],
+                "reasons": [
+                  "unconditional_comparator"
+                ],
+                "status": "feasible",
+                "valid_interval_s": [
+                  0.4,
+                  0.4
+                ]
+              },
+              "demand_kg_s": 0.02,
+              "dt_s": 0.1,
+              "energy_J": 720760.8694000039,
+              "energy_before_J": 723211.6034000032,
+              "eta_before_m": 0.0,
+              "eta_m": 0.0,
+              "flow_kg_s": 0.02,
+              "gate_open": true,
+              "heat_net_J": 0.0,
+              "mass_before_kg": 0.5901999999999975,
+              "mass_kg": 0.5881999999999968,
+              "outflow_enthalpy_J": 2450.734000000024,
+              "pressure_Pa_abs": 101418.8496405,
+              "pressure_margin_Pa": 218.44964050000416,
+              "reference_readiness": "feasible",
+              "temperature_K": 293.15000000000316,
+              "temperature_before_K": 293.15000000000254,
+              "time_s": 0.4,
+              "velocity_m_s": 0.0
+            },
+            {
+              "assessment": {
+                "consumer_version": "generic-consumer-v1",
+                "covariance_mixed_SI": null,
+                "estimated_eta_m": -0.0007357576300285346,
+                "measurement_age_s": 0.09999999999999998,
+                "missing_measurements": [],
+                "reasons": [
+                  "unconditional_comparator"
+                ],
+                "status": "feasible",
+                "valid_interval_s": [
+                  0.5,
+                  0.5
+                ]
+              },
+              "demand_kg_s": 0.02,
+              "dt_s": 0.1,
+              "energy_J": 718310.1354000047,
+              "energy_before_J": 720760.8694000039,
+              "eta_before_m": 0.0,
+              "eta_m": 0.0,
+              "flow_kg_s": 0.02,
+              "gate_open": true,
+              "heat_net_J": 0.0,
+              "mass_before_kg": 0.5881999999999968,
+              "mass_kg": 0.5861999999999962,
+              "outflow_enthalpy_J": 2450.734000000029,
+              "pressure_Pa_abs": 101417.8689755,
+              "pressure_margin_Pa": 217.46897549999412,
+              "reference_readiness": "feasible",
+              "temperature_K": 293.15000000000384,
+              "temperature_before_K": 293.15000000000316,
+              "time_s": 0.5,
+              "velocity_m_s": 0.0
+            }
+          ]
+        },
+        "legacy_supply_status": "feasible",
+        "limits": [
+          "Water-like constant-property proxy only; no fuel, cryogenic, two-phase or ignition applicability.",
+          "Solver trajectory, control actions and all old first outcomes remain unchanged.",
+          "Endpoint audit can reject compliance but cannot prove constraints between sample boundaries.",
+          "Plant states are inspected after simulation; no additional information is supplied to the controller.",
+          "Observer covariance, freshness and forward expiry do not establish continuous consumer readiness."
+        ],
+        "new_measurements": 0,
+        "operational_readiness": "not_established",
+        "physical_validation": false,
+        "rows": [
+          {
+            "demand_kg_s": 0.02,
+            "dt_s": 0.1,
+            "end": {
+              "constraint_failures": [],
+              "domain_reasons": [],
+              "evidence": "offline synthetic reference-state audit; not a causal controller observation",
+              "pickup_wet_depth_m": 0.00989969909729185,
+              "pressure_Pa_abs": 101421.7916355,
+              "pressure_margin_Pa": 221.3916355000052,
+              "status": "feasible",
+              "temperature_K": 293.15000000000055,
+              "time_s": 0.1,
+              "valid_interval_s": [
+                0.1,
+                0.1
+              ]
+            },
+            "flow_kg_s": 0.02,
+            "start": {
+              "constraint_failures": [],
+              "domain_reasons": [],
+              "evidence": "offline synthetic reference-state audit; not a causal controller observation",
+              "pickup_wet_depth_m": 0.010000000000000005,
+              "pressure_Pa_abs": 101422.7723005,
+              "pressure_margin_Pa": 222.3723005000007,
+              "status": "feasible",
+              "temperature_K": 293.15,
+              "time_s": 0.0,
+              "valid_interval_s": [
+                0.0,
+                0.0
+              ]
+            },
+            "time_s": 0.0
+          },
+          {
+            "demand_kg_s": 0.02,
+            "dt_s": 0.1,
+            "end": {
+              "constraint_failures": [],
+              "domain_reasons": [],
+              "evidence": "offline synthetic reference-state audit; not a causal controller observation",
+              "pickup_wet_depth_m": 0.00979939819458369,
+              "pressure_Pa_abs": 101420.8109705,
+              "pressure_margin_Pa": 220.41097049999516,
+              "status": "feasible",
+              "temperature_K": 293.1500000000012,
+              "time_s": 0.2,
+              "valid_interval_s": [
+                0.2,
+                0.2
+              ]
+            },
+            "flow_kg_s": 0.02,
+            "start": {
+              "constraint_failures": [],
+              "domain_reasons": [],
+              "evidence": "offline synthetic reference-state audit; not a causal controller observation",
+              "pickup_wet_depth_m": 0.00989969909729185,
+              "pressure_Pa_abs": 101421.7916355,
+              "pressure_margin_Pa": 221.3916355000052,
+              "status": "feasible",
+              "temperature_K": 293.15000000000055,
+              "time_s": 0.1,
+              "valid_interval_s": [
+                0.1,
+                0.1
+              ]
+            },
+            "time_s": 0.1
+          },
+          {
+            "demand_kg_s": 0.02,
+            "dt_s": 0.1,
+            "end": {
+              "constraint_failures": [],
+              "domain_reasons": [],
+              "evidence": "offline synthetic reference-state audit; not a causal controller observation",
+              "pickup_wet_depth_m": 0.009699097291875534,
+              "pressure_Pa_abs": 101419.8303055,
+              "pressure_margin_Pa": 219.43030549999966,
+              "status": "feasible",
+              "temperature_K": 293.15000000000185,
+              "time_s": 0.30000000000000004,
+              "valid_interval_s": [
+                0.30000000000000004,
+                0.30000000000000004
+              ]
+            },
+            "flow_kg_s": 0.02,
+            "start": {
+              "constraint_failures": [],
+              "domain_reasons": [],
+              "evidence": "offline synthetic reference-state audit; not a causal controller observation",
+              "pickup_wet_depth_m": 0.00979939819458369,
+              "pressure_Pa_abs": 101420.8109705,
+              "pressure_margin_Pa": 220.41097049999516,
+              "status": "feasible",
+              "temperature_K": 293.1500000000012,
+              "time_s": 0.2,
+              "valid_interval_s": [
+                0.2,
+                0.2
+              ]
+            },
+            "time_s": 0.2
+          },
+          {
+            "demand_kg_s": 0.02,
+            "dt_s": 0.1,
+            "end": {
+              "constraint_failures": [],
+              "domain_reasons": [],
+              "evidence": "offline synthetic reference-state audit; not a causal controller observation",
+              "pickup_wet_depth_m": 0.009598796389167375,
+              "pressure_Pa_abs": 101418.8496405,
+              "pressure_margin_Pa": 218.44964050000416,
+              "status": "feasible",
+              "temperature_K": 293.15000000000254,
+              "time_s": 0.4,
+              "valid_interval_s": [
+                0.4,
+                0.4
+              ]
+            },
+            "flow_kg_s": 0.02,
+            "start": {
+              "constraint_failures": [],
+              "domain_reasons": [],
+              "evidence": "offline synthetic reference-state audit; not a causal controller observation",
+              "pickup_wet_depth_m": 0.009699097291875534,
+              "pressure_Pa_abs": 101419.8303055,
+              "pressure_margin_Pa": 219.43030549999966,
+              "status": "feasible",
+              "temperature_K": 293.15000000000185,
+              "time_s": 0.30000000000000004,
+              "valid_interval_s": [
+                0.30000000000000004,
+                0.30000000000000004
+              ]
+            },
+            "time_s": 0.30000000000000004
+          },
+          {
+            "demand_kg_s": 0.02,
+            "dt_s": 0.1,
+            "end": {
+              "constraint_failures": [],
+              "domain_reasons": [],
+              "evidence": "offline synthetic reference-state audit; not a causal controller observation",
+              "pickup_wet_depth_m": 0.009498495486459216,
+              "pressure_Pa_abs": 101417.8689755,
+              "pressure_margin_Pa": 217.46897549999412,
+              "status": "feasible",
+              "temperature_K": 293.15000000000316,
+              "time_s": 0.5,
+              "valid_interval_s": [
+                0.5,
+                0.5
+              ]
+            },
+            "flow_kg_s": 0.02,
+            "start": {
+              "constraint_failures": [],
+              "domain_reasons": [],
+              "evidence": "offline synthetic reference-state audit; not a causal controller observation",
+              "pickup_wet_depth_m": 0.009598796389167375,
+              "pressure_Pa_abs": 101418.8496405,
+              "pressure_margin_Pa": 218.44964050000416,
+              "status": "feasible",
+              "temperature_K": 293.15000000000254,
+              "time_s": 0.4,
+              "valid_interval_s": [
+                0.4,
+                0.4
+              ]
+            },
+            "time_s": 0.4
+          },
+          {
+            "demand_kg_s": 0.02,
+            "dt_s": 0.1,
+            "end": {
+              "constraint_failures": [],
+              "domain_reasons": [
+                "inventory_or_frozen_frequency_domain"
+              ],
+              "evidence": "offline synthetic reference-state audit; not a causal controller observation",
+              "pickup_wet_depth_m": 0.00939819458375106,
+              "pressure_Pa_abs": 101416.8883105,
+              "pressure_margin_Pa": 216.48831049999862,
+              "status": "indeterminate",
+              "temperature_K": 293.15000000000384,
+              "time_s": 0.6,
+              "valid_interval_s": [
+                0.6,
+                0.6
+              ]
+            },
+            "flow_kg_s": 0.02,
+            "start": {
+              "constraint_failures": [],
+              "domain_reasons": [],
+              "evidence": "offline synthetic reference-state audit; not a causal controller observation",
+              "pickup_wet_depth_m": 0.009498495486459216,
+              "pressure_Pa_abs": 101417.8689755,
+              "pressure_margin_Pa": 217.46897549999412,
+              "status": "feasible",
+              "temperature_K": 293.15000000000316,
+              "time_s": 0.5,
+              "valid_interval_s": [
+                0.5,
+                0.5
+              ]
+            },
+            "time_s": 0.5
+          }
+        ],
+        "scheduled_intervals": 6,
+        "schema_version": "ae08-consumer-compliance/2.0.0",
+        "simulation_status": "completed",
+        "source_sha256": {
+          "consumer_compliance.py": "9badc2d7893f6933525b0bca49b222cfa86890bcae5f5c29f22b403da5989a78",
+          "fluid_cards/water-proxy-v1.json": "6b2352670dc16f9eb1a4e851b6059ea52fd9feee61219ecd10e52c01d6f4baf9",
+          "geometry_cards/rectangular-v1.json": "03a8d78d7dfeebe9608adcd889941aca171875be65e5095949f7d2f785c94039",
+          "src/propellant_management/__init__.py": "ecf40cfa0d85a2f53b3559366fc6fc4ade1b2cfe78bbc11a5d3a46795482fb79",
+          "src/propellant_management/contracts.py": "3fe93ffaa821be66aab5a181f569d6a80b44de8de0ed183719b44f43ef7bf6fb",
+          "src/propellant_management/model.py": "b5476c36498a9d7346661f0c04d4c7c3a7f30c65ab8dfa02c3b35161e37fe38d",
+          "src/propellant_management/observer.py": "20172d4901e1cef9c85ae7b709b312bb2b86cf17c985a42691060d48133b3380",
+          "src/propellant_management/slosh.py": "42721fdc5026c182075d80ff1e9570e7315e45fd2505256b1591c9af02fa1190"
+        },
+        "supply_status": "indeterminate",
+        "supply_status_scope": "delivered mass and consumer constraints at reported interval starts/ends only"
+      },
+      "slot_id": "last-inventory-domain-exit"
+    },
+    {
+      "case": {
+        "boundary": [
+          {
+            "acceleration_x_m_s2": 0.0,
+            "ambient_temperature_K": 293.15,
+            "angular_rate_rad_s": 0.0,
+            "demand_kg_s": 0.0035,
+            "heat_W": 0.0,
+            "time_s": 0.0
+          }
+        ],
+        "case_id": "ae08-T2-nominal",
+        "config": {
+          "UA_W_K": 2.0,
+          "consumer": {
+            "max_observation_age_s": 0.3,
+            "minimum_pressure_Pa_abs": 101200.0,
+            "temperature_range_K": [
+              290.0,
+              300.0
+            ],
+            "version": "generic-consumer-v1"
+          },
+          "damping_ratio": 0.030000000000000002,
+          "fill_fraction": 0.197,
+          "fluid": {
+            "density_kg_m3": 997.0,
+            "heat_capacity_J_kgK": 4180.0,
+            "phase": "single_liquid_incompressible",
+            "pressure_range_Pa_abs": [
+              90000.0,
+              130000.0
+            ],
+            "property_source": "fluid_cards/water-proxy-v1.json",
+            "temperature_range_K": [
+              288.0,
+              303.0
+            ],
+            "version": "water-proxy-v1"
+          },
+          "frame": "tank:x-forward,z-up",
+          "geometry": {
+            "height_m": 0.4,
+            "length_m": 0.6,
+            "orientation": "level",
+            "pickup_height_m": 0.05,
+            "version": "rectangular-v1",
+            "width_m": 0.25
+          },
+          "gravity_convention": "gravity=(0,0,-9.80665); acceleration excludes gravity",
+          "initial_temperature_K": 293.15,
+          "plenum_pressure_Pa_abs": 101325.0,
+          "resistance_Pa_s2_kg2": 30000000.0,
+          "sensor_bias_bound_m": 0.001,
+          "sensor_bias_m": -0.001,
+          "sensor_delay_s": 0.0,
+          "sensor_dropout": false,
+          "thermal_boundary_label": "nominal",
+          "units": {
+            "acceleration": "m/s2",
+            "angular_rate": "rad/s",
+            "flow": "kg/s",
+            "heat": "W",
+            "length": "m",
+            "mass": "kg",
+            "pressure": "Pa_abs",
+            "temperature": "K",
+            "time": "s"
+          }
+        },
+        "evidence_class": "synthetic_fixture",
+        "factors": {
+          "delay_s": 0.0,
+          "frequency_ratio": 0.5,
+          "heat_W": 0.0,
+          "joint_vertex": -1,
+          "nominal_fill": 0.2
+        },
+        "family": "exploratory-consumer-compliance",
+        "sample_period_s": 0.1,
+        "schema_version": "ae08-case-v1"
+      },
+      "options": {
+        "model": "reference",
+        "policy": "never",
+        "substeps": null,
+        "uncertainty_scale": 3.0
+      },
+      "result": {
+        "audited_intervals": 1,
+        "boundary_constraint_failure_instances": 0,
+        "boundary_consumer_status": "feasible",
+        "boundary_domain_failure_instances": 0,
+        "calculation_sha256": "9c1fbc9f61847f4743696adebf2e1bb2f055f0b03527140e6f86c2315b537461",
+        "case_id": "ae08-T2-nominal",
+        "checked_boundary_instances": 2,
+        "continuous_interval_readiness": "not_established",
+        "delivered_mass_status": "infeasible",
+        "hardware_or_operating_authority": "none",
+        "input_sha256": {
+          "case": "f04dd6ea72a685e7995170972fda2bea99b04b1350c6bc5e6999f6619be4574a",
+          "options": "b68a6fcafcf05e85ba21d9601ab64c3b6086640f2d78a0a005cbf65193b0cc69"
+        },
+        "legacy_simulation": {
+          "case_id": "ae08-T2-nominal",
+          "model": "reference",
+          "policy": "never",
+          "reasons": [
+            "requested_demand_not_fully_delivered"
+          ],
+          "schema_version": "ae08-supply-v1",
+          "status": "completed",
+          "summary": {
+            "completed_intervals": 1,
+            "confusion": {
+              "false_not_ready": 1,
+              "false_ready": 0,
+              "indeterminate": 0,
+              "ready": 0
+            },
+            "demand_mass_kg": 0.00035000000000000005,
+            "interruption_s": 0.1,
+            "minimum_pressure_margin_Pa": 39.0842254400049,
+            "numerical_convergence": "not_established_by_single_run",
+            "phase": "single_liquid_incompressible",
+            "pressure_excursion_intervals": 0,
+            "scheduled_intervals": 1,
+            "temperature_excursion_intervals": 0,
+            "unexecuted_demand_mass_kg": 0,
+            "unmet_mass_kg": 0.00035000000000000005
+          },
+          "supply_status": "infeasible",
+          "trace": [
+            {
+              "assessment": {
+                "consumer_version": "generic-consumer-v1",
+                "covariance_mixed_SI": null,
+                "estimated_eta_m": -0.001,
+                "measurement_age_s": 0.0,
+                "missing_measurements": [],
+                "reasons": [
+                  "unconditional_comparator"
+                ],
+                "status": "infeasible",
+                "valid_interval_s": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "demand_kg_s": 0.0035,
+              "dt_s": 0.1,
+              "energy_J": 14440386.42618,
+              "energy_before_J": 14440386.42618,
+              "eta_before_m": 0.0,
+              "eta_m": 0.0,
+              "flow_kg_s": 0.0,
+              "gate_open": false,
+              "heat_net_J": 0.0,
+              "mass_before_kg": 11.78454,
+              "mass_kg": 11.78454,
+              "outflow_enthalpy_J": 0.0,
+              "pressure_Pa_abs": 101606.58422544,
+              "pressure_margin_Pa": 39.0842254400049,
+              "reference_readiness": "feasible",
+              "temperature_K": 293.15,
+              "temperature_before_K": 293.15,
+              "time_s": 0.0,
+              "velocity_m_s": 0.0
+            }
+          ]
+        },
+        "legacy_supply_status": "infeasible",
+        "limits": [
+          "Water-like constant-property proxy only; no fuel, cryogenic, two-phase or ignition applicability.",
+          "Solver trajectory, control actions and all old first outcomes remain unchanged.",
+          "Endpoint audit can reject compliance but cannot prove constraints between sample boundaries.",
+          "Plant states are inspected after simulation; no additional information is supplied to the controller.",
+          "Observer covariance, freshness and forward expiry do not establish continuous consumer readiness."
+        ],
+        "new_measurements": 0,
+        "operational_readiness": "not_established",
+        "physical_validation": false,
+        "rows": [
+          {
+            "demand_kg_s": 0.0035,
+            "dt_s": 0.1,
+            "end": {
+              "constraint_failures": [],
+              "domain_reasons": [],
+              "evidence": "offline synthetic reference-state audit; not a causal controller observation",
+              "pickup_wet_depth_m": 0.028800000000000006,
+              "pressure_Pa_abs": 101606.58422544,
+              "pressure_margin_Pa": 39.0842254400049,
+              "status": "feasible",
+              "temperature_K": 293.15,
+              "time_s": 0.1,
+              "valid_interval_s": [
+                0.1,
+                0.1
+              ]
+            },
+            "flow_kg_s": 0.0,
+            "start": {
+              "constraint_failures": [],
+              "domain_reasons": [],
+              "evidence": "offline synthetic reference-state audit; not a causal controller observation",
+              "pickup_wet_depth_m": 0.028800000000000006,
+              "pressure_Pa_abs": 101606.58422544,
+              "pressure_margin_Pa": 39.0842254400049,
+              "status": "feasible",
+              "temperature_K": 293.15,
+              "time_s": 0.0,
+              "valid_interval_s": [
+                0.0,
+                0.0
+              ]
+            },
+            "time_s": 0.0
+          }
+        ],
+        "scheduled_intervals": 1,
+        "schema_version": "ae08-consumer-compliance/2.0.0",
+        "simulation_status": "completed",
+        "source_sha256": {
+          "consumer_compliance.py": "9badc2d7893f6933525b0bca49b222cfa86890bcae5f5c29f22b403da5989a78",
+          "fluid_cards/water-proxy-v1.json": "6b2352670dc16f9eb1a4e851b6059ea52fd9feee61219ecd10e52c01d6f4baf9",
+          "geometry_cards/rectangular-v1.json": "03a8d78d7dfeebe9608adcd889941aca171875be65e5095949f7d2f785c94039",
+          "src/propellant_management/__init__.py": "ecf40cfa0d85a2f53b3559366fc6fc4ade1b2cfe78bbc11a5d3a46795482fb79",
+          "src/propellant_management/contracts.py": "3fe93ffaa821be66aab5a181f569d6a80b44de8de0ed183719b44f43ef7bf6fb",
+          "src/propellant_management/model.py": "b5476c36498a9d7346661f0c04d4c7c3a7f30c65ab8dfa02c3b35161e37fe38d",
+          "src/propellant_management/observer.py": "20172d4901e1cef9c85ae7b709b312bb2b86cf17c985a42691060d48133b3380",
+          "src/propellant_management/slosh.py": "42721fdc5026c182075d80ff1e9570e7315e45fd2505256b1591c9af02fa1190"
+        },
+        "supply_status": "infeasible",
+        "supply_status_scope": "delivered mass and consumer constraints at reported interval starts/ends only"
+      },
+      "slot_id": "zero-delivery-comparator"
+    }
+  ],
+  "sampled_supply_status_counts": {
+    "feasible": 1,
+    "indeterminate": 2,
+    "infeasible": 4
+  },
+  "scheduled_slots": 7,
+  "source_sha256": {
+    "examples/case.json": "f197de2ad4d1ec53251f2d85d3e691e347faf0f98787a8b19043b7fcfcaec815",
+    "experiments/main-v2-freeze.json": "d500450c14e0b61c75e49a0f3997387f5496be9da9ef7313fd4e4b8ade6419a5",
+    "successors/consumer-compliance-v2/README.md": "40795f7d78f952a4829e04ff5b754df41bd5faf36ddb470ba65475fc1ef3f600",
+    "successors/consumer-compliance-v2/check_legacy_encoding.py": "5186827360dd89399998753d94d5312b2eac7c7818b51d6b52b3f93691a79537",
+    "successors/consumer-compliance-v2/consumer_compliance.py": "9badc2d7893f6933525b0bca49b222cfa86890bcae5f5c29f22b403da5989a78",
+    "successors/consumer-compliance-v2/fixtures.py": "e92efd61f46ec50215a4af5ff93fef7c214a435a20a1db57991a990e65c37ad3",
+    "successors/consumer-compliance-v2/protocol.json": "374480255ce5c3f8557dea53d3bd601da2e33b4e5ac1ff73fe5ba779b6ed7641",
+    "successors/consumer-compliance-v2/study.py": "273097edf996aed42c95820dd7a4c18c67001a03dbb01910c90463569afb1e1f",
+    "successors/consumer-compliance-v2/tests/test_compliance.py": "c8f11b29590039090af63c738ade1dfde9a4063d3aae78228d35b7798663e0df",
+    "successors/consumer-compliance-v2/verify_source_export.py": "826a6245b5d3feb9314f425510446e2781fc0597370c0e1fa2151ea105f2835e"
+  },
+  "stage": "exploratory_authored_counterexamples"
+}

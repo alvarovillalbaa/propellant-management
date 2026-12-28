@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "capture_and_audit_bodies_identical": true,
+  "added_launcher_global": "json",
+  "physics_kernels_modified": false
+}

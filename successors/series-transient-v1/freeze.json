@@ -1,0 +1,19 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "7fd7988d8c95cffc6bb85546b8cc5d64c2d7227b9a68d7ddf3d97ef1b70e580d",
+    "audit.py": "5c83a66cbd7a10f4b5e8b5e166cc1e62eb72cb6ccd3eaf1ca683ed2dbb15dcfd",
+    "echo.py": "bb606ac9a8d1a10f9c1231004887eb4eb50b5ac3c1ac37f49acaa3afcf0af512",
+    "protocol.json": "2cf40dd0ccec33b1eda77b0efb3dddcb17123d176a22ee833f353b0382493129",
+    "record.py": "cb007c8c069a00529b2d6b29546f0c6713081b9e8d7ee45e11abeff10cf922b7",
+    "reference.md": "86c09607b9a6665dc01b87a735a93894c27ef1f4033213e52886d4dcc758fdcb",
+    "source-binding.json": "19ef7dae6ca3a19611ddaa761e08271c0e914a2aceaf96513ec965bce65220b9",
+    "source-review.json": "1dd38ed125f1047cde2118ef394b14903bd96341344d1b4cf1b513f13623089a",
+    "study.py": "267f03074ce38fbc74b9c04cf5ff677b13a11550d9e3a1ff7563a1d6268598c3",
+    "tests/unit/test_echo.py": "d576c4bacd7347858d0259e1b221731c8c4147958794bae82a543d03d23bb411"
+  },
+  "parent_sources_and_outcomes_already_exposed": true,
+  "recorded_at": "2026-11-19T16:01:55.162829+00:00",
+  "version": "ae08/series-transient/1.0.0"
+}

@@ -1,0 +1,42 @@
+{
+  "artifact_id": "ae08-guarded-feed-v1",
+  "artifact_type": "ConstructivePredictiveFeedGuardAudit",
+  "evidence_class": "derived",
+  "limitations": [
+    "Conditional inherited rigid rectangular-tank, constant-property water-proxy equations, fixed initial slosh frequency and exact parameters/state. No physical delivery or readiness validation.",
+    "Perfect model and held current-interval inputs permit predictive prefix proofs. No qualified observer, sensing delay, closing delay, actuator dynamics, throttling, restart or control optimum.",
+    "Flow executes only over proved closed prefix covers. An unproved leaf triggers conservative latching at its left endpoint; its interval is not a first physical-event enclosure.",
+    "Rejected point witnesses are hypothetical continuation under proposed flow, never executed flow or physical measurements. Interval dependency can produce an early closure.",
+    "Consumer constraints apply while positive flow is proposed. Domain constraints always apply; an unproved zero-flow prefix stops model continuation. All remaining scheduled demand is retained as unmet.",
+    "Two depth variants are different policies. RK4 64/128 controls check the executed switched equations, not physical waveform validity or formal interval correctness.",
+    "Independent rational accounting and floating equation controls coexist with shared directed interval arithmetic, analytic derivation and policy reconstruction. No independent formal checker.",
+    "All thirteen inputs and prior failures are exposed and preserved. No new holdout, measurements, fuel, hydrogen, phase change, ignition, hardware or operating authority.",
+    "No new installation, dependency, copied source export, fresh-install proof, publication or recovered-laptop merge; Storage Guard remains binding.",
+    "FND checks integrity/structure, not mathematical proofs or physical readiness."
+  ],
+  "payload_path": "successors/guarded-feed-v1/results/independent.json",
+  "payload_schema": "ae08/guarded-feed-audit/1.0.0",
+  "payload_sha256": "9eb3b2c798e889f539f4545ea215a0c43949ce8f1fefcae1eccc674bc65af76f",
+  "producer_version": "1.0.0",
+  "project_id": "AE-08",
+  "provenance": {
+    "created_at": "2026-11-18T08:51:08.914366+00:00",
+    "parent_artifact_ids": [
+      "ae08-interval-compliance-v1"
+    ],
+    "producer_revision": "sha256:a47d353d8f6cf85510a50e13e870441f6af1337a8655667ce6f038464d570643",
+    "source_refs": [
+      "urn:sha256:4dd739e6ea4079de1c0422bde6b823688a83285b241770c23f16f1d675cd6e0d",
+      "urn:sha256:abbf50f2db98ee62fed2232b9eda0412644418f9e8a0669d9c6a366d9ea95347"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "energy": "J",
+    "mass": "kg",
+    "pressure": "Pa",
+    "temperature": "K",
+    "time": "s",
+    "wetting": "m"
+  }
+}

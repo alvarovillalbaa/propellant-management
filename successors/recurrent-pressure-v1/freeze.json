@@ -1,0 +1,18 @@
+{
+  "before_first_complete_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "fbeca1a6e1618443066c8ecc925ffed0154b582e63e8ae7f0e8b8e6e199b6ca6",
+    "kernel.py": "8d025e952b0a9c9e6449aa7cb3db9c4b997a38e70f8561e643645be355f0c7b5",
+    "protocol.json": "96cc6026d59bb7f692f256e618ba0ce6b26a61b66850c3919c8af0e0854ee8e5",
+    "record.py": "541b351410aa8d9c7fdde7cdb2160ee9540450f9c66ad09cc7f0e3f772fdb3c3",
+    "reference.md": "12efd4446cab6797af296b9150558bc6f5e31b4977566d634466e1ef841cb6bb",
+    "source-binding.json": "e2c5a7ffcb56c634b4093d8b439eec65c6bf63b70654e2c5c40864a3476e2718",
+    "source.py": "4065e431be49c1cbb4d677a3c5ff4b9351375326ad53f6f82f1b78a9d0c376c1",
+    "study.py": "3bb5e00924cb91d94d5b0379e20cbeaaaaa785bfb025fde00cebea869d53f5ad",
+    "tests/unit/test_recurrence.py": "7a0c43eeb0593591ab5c798e22130b59bedc14e5687230695407d742a4f2401b"
+  },
+  "recorded_at": "2026-11-21T22:16:27.796848+00:00",
+  "source_outcomes_already_exposed": true,
+  "version": "ae08/recurrent-pressure/1.0.0"
+}

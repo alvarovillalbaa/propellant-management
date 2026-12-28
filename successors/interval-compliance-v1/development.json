@@ -1,0 +1,27 @@
+{
+  "current_source_export_executed": false,
+  "earlier_distinct_unit_tests_passed": 28,
+  "fresh_install": false,
+  "new_environments_or_dependencies": 0,
+  "physical_validation": false,
+  "preseal_failures": [],
+  "registered_cases_executed": 0,
+  "results": [
+    "PASS30",
+    "PASS30"
+  ],
+  "runtimes": [
+    "Python 3.12.14",
+    "Python 3.11.16"
+  ],
+  "scope": [
+    "Directed arithmetic and exact rational identities",
+    "Analytic oscillator and thermal identities",
+    "Distinct interior wetting/domain counterexamples",
+    "Independent RK4 oscillator/heating/cooling controls"
+  ],
+  "stage": "before_first_seal",
+  "test_sha256": "e52667a045023c67c5fb9fa98b855a60f4dd735b5099f666365aaf3dd01952e7",
+  "unit_tests_per_runtime": 30,
+  "version": "ae08/interval-compliance/1.0.0"
+}

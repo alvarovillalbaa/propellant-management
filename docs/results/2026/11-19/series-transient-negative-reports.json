@@ -1,0 +1,128 @@
+{
+  "checker_sha256": "775a61b148d532ecf6542758c0e640c16b45852734d251e97f0376ca5a5990cd",
+  "checks": [
+    {
+      "case": "missing-case",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "series_transient_refused",
+          "message": "complete transient reconstruction mismatch: cases"
+        }
+      ]
+    },
+    {
+      "case": "false-orientation-impedance",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "series_transient_refused",
+          "message": "complete transient reconstruction mismatch: cases"
+        }
+      ]
+    },
+    {
+      "case": "false-interface-echo",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "series_transient_refused",
+          "message": "complete transient reconstruction mismatch: cases"
+        }
+      ]
+    },
+    {
+      "case": "missing-affine-cell",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "series_transient_refused",
+          "message": "complete transient reconstruction mismatch: cases"
+        }
+      ]
+    },
+    {
+      "case": "false-open-cell-end",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "series_transient_refused",
+          "message": "complete transient reconstruction mismatch: cases"
+        }
+      ]
+    },
+    {
+      "case": "lost-terminal-right-jump",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "series_transient_refused",
+          "message": "complete transient reconstruction mismatch: cases"
+        }
+      ]
+    },
+    {
+      "case": "understated-peak",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "series_transient_refused",
+          "message": "complete transient reconstruction mismatch: cases"
+        }
+      ]
+    },
+    {
+      "case": "uniform-comparator-promotion",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "series_transient_refused",
+          "message": "complete transient reconstruction mismatch: comparisons"
+        }
+      ]
+    },
+    {
+      "case": "missing-order-pair",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "series_transient_refused",
+          "message": "complete transient reconstruction mismatch: order_pairs"
+        }
+      ]
+    },
+    {
+      "case": "physical-promotion",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "series_transient_refused",
+          "message": "complete transient reconstruction mismatch: limits"
+        }
+      ]
+    },
+    {
+      "case": "all-time-promotion",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "series_transient_refused",
+          "message": "complete transient reconstruction mismatch: limits"
+        }
+      ]
+    },
+    {
+      "case": "reversal-as-observation",
+      "rejected": true,
+      "structured_errors": [
+        {
+          "code": "series_transient_refused",
+          "message": "complete transient reconstruction mismatch: limits"
+        }
+      ]
+    }
+  ],
+  "complete_report_corruptions_refused": 12,
+  "status": "PASS",
+  "study_sha256": "b3b566767f3fb0452ab8a6008875ca7d41a420843a653b7a0deabe2526fec9ab"
+}

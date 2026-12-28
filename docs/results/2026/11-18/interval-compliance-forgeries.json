@@ -1,0 +1,104 @@
+{
+  "checks": [
+    {
+      "denied": true,
+      "forgery": "source_tape_digest_forged",
+      "structured_errors": [
+        "nominal: complete analytic reconstruction",
+        "nominal: original sampled tape and verdict"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "mass_balance_forged",
+      "structured_errors": [
+        "nominal: complete analytic reconstruction",
+        "nominal: exact mass balance"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "time_coverage_forged",
+      "structured_errors": [
+        "nominal: complete analytic reconstruction",
+        "nominal: nominal time coverage",
+        "nominal: complete uniform cell cover",
+        "nominal: complete uniform cell cover",
+        "nominal: complete uniform cell cover"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "energy_zero_excluded",
+      "structured_errors": [
+        "nominal: complete analytic reconstruction",
+        "nominal: directed energy balance"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "proof_budget_erased",
+      "structured_errors": [
+        "nominal: complete analytic reconstruction",
+        "nominal: all proof budgets retained"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "consumer_verdict_forged",
+      "structured_errors": [
+        "nominal: complete analytic reconstruction",
+        "nominal: refinement merge"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "domain_verdict_forged",
+      "structured_errors": [
+        "nominal: complete analytic reconstruction",
+        "nominal: refinement merge"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "positive_failure_witness",
+      "structured_errors": [
+        "nominal: complete analytic reconstruction",
+        "nominal: conservative consumer verdict",
+        "nominal: strict point witness"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "physical_validation_promoted",
+      "structured_errors": [
+        "authority limits"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "readiness_promoted",
+      "structured_errors": [
+        "authority limits"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "new_information_promoted",
+      "structured_errors": [
+        "conditional tape scope"
+      ]
+    },
+    {
+      "denied": true,
+      "forgery": "formal_proof_promoted",
+      "structured_errors": [
+        "authority limits"
+      ]
+    }
+  ],
+  "negative_payloads": 12,
+  "pristine_selected_case_checks": 57,
+  "scope": "One previously exposed nominal slot with its registration provider narrowed in memory. Frozen audit implementation/reconstruction/predicates unchanged;independent RK4 disabled only for these structural negatives. Separate complete13-slot audit includes all controls. Canonical inputs and outputs untouched.",
+  "status": "PASS"
+}

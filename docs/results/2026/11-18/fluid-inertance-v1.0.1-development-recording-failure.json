@@ -1,0 +1,5 @@
+{
+  "type": "TypeError",
+  "reason": "The first AST-equivalence recording called ast.dump on a function-body list. All four test commands had already passed. No study freeze or new source-matrix capture existed.",
+  "correction": "Wrap body lists in ast.Module; do not rerun already passed unit suites."
+}

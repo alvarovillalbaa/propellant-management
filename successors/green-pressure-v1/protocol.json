@@ -1,0 +1,23 @@
+{
+  "version": "ae08/green-pressure/1.0.0",
+  "question": "Do weighted Green point-evaluation bounds improve continuous all-time postclosure pressure caps on the complete retained finite-ramp cohort?",
+  "registration": "Freeze theory,code,inputs and small controls before the first complete Green matrix. Parent outcomes exposed;no empirical holdout or external preregistration.",
+  "parent_report": "successors/gradient-pressure-v1/results/study.json",
+  "field_report": "successors/series-energy-v1/results/study.json",
+  "cases": 85,
+  "finite_ramps": 68,
+  "steps": 17,
+  "geometries": 17,
+  "k_catalogue": ["1/16", "1/8", "1/4", "1/2", "1", "2", "4", "8", "16"],
+  "pressure_caps": ["1/2", "1", "2"],
+  "theorem": "For s=1/k^2,H_s[p]=sum integral(p^2+s*p_r^2)/Zi dr<=2(E+sF). On continuous H1 pressure with reservoir trace p(0)=0,the Green kernel of -(s/Z)u''+u/Z with natural free-end condition and continuous u,(s/Z)u' gives |p(x)|^2<=G_s(x,x)*H_s[p]. Thus every global upper Gbar gives a postclosure pressure-square bound2(E+sF)Gbar. E,F conservation is reused from the written parent PDE theorem,not inferred from snapshots.",
+  "geometry": "Same two positive travel lengths summing1 and positive impedances with sum Zi*ti=1. Natural Neumann at the Green free end describes the variational evaluation norm;no extra physical boundary dynamics or new PDE solution is introduced.",
+  "primary": {"cells_per_section": 128, "hyperbolic_bits": 128, "positive_series_terms": 64, "kernel_bits": 80, "root_bits": 64, "method": "Explicit positive sinh/cosh fundamental solutions. Directed dyadic term recurrence and positive geometric tail. Left fundamental L increases,right H decreases. Every closed cell[a,b] has G(x,x)<=L(b)H(a)/W;all endpoints give lower witnesses. No point grid is used as a continuous upper by itself."},
+  "audit": {"cells_per_section": 256, "exp_bits": 192, "series_terms": 80, "kernel_bits": 112, "method": "No primary kernel/study imports. Independent positive exp series with reciprocal exp(-x),transfer matrices for value/weighted flux and interface Wronskian. A nested finer monotonic spatial cover validates every global kernel enclosure and lower witness. Recompute parent E,F and finite lower evidence from all85old field bodies/340states;preserve step guard. Verify every candidate,selection,cap and contrast."},
+  "selection": "All9fixed k values for every finite ramp,including zero energy. Choose smallest candidate pressure-square upper;ties use catalogue order. Combine with old exact square/fourth-power bounds for cap and order decisions. No claim of an optimized continuous spectral parameter or sharp actual trajectory peak.",
+  "cap_policy": "Keep every old finite-snapshot refutation and old upper certificate. An old inconclusive finite-ramp role becomes ALL_TIME_BOUND_WITHIN_CAP only when the selected Green pressure-square upper<=cap^2. Other roles stay unchanged. All steps remain outside the H1 upper proof. No preclosure bound.",
+  "phase_wall_seconds": 600,
+  "maximum_report_bytes": 8388608,
+  "unit_roles": {"pressure_normalized": "1", "energy_over_JvQ0_squared": "1", "derivative_energy_normalized": "1", "travel_coordinate": "1", "impedance_normalized": "1", "inverse_length_k": "1", "Green_evaluation_norm": "1"},
+  "limits": {"physical_validation": false, "new_measurements": 0, "source_body_authenticated": false, "parent_PDE_invariants_reused": true, "new_PDE_trajectory_generated": false, "actual_all_time_pressure_supremum_identified": false, "continuous_k_optimization": false, "step_H1_upper_bound": false, "preclosure_pressure_bound": false, "dimensional_surge_or_Joules": false, "physical_valve_or_noise_calibrated": false, "native_tank_consumer_admission": false, "formal_proof_checker": false, "operating_authority": "none"}
+}

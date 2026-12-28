@@ -1,0 +1,16 @@
+{
+  "version": "ae08/green-pressure-presentation/1.0.1",
+  "phase": "After the first complete primary and independent-audit outcomes;original frozen source and reports retained unchanged.",
+  "original_freeze_sha256": "04a5d77df829e3a5537e459b75846a556d078381b130af5c2575bddce92c2c7d",
+  "original_study_sha256": "64c02151f8a77252562ff7178d68f84e8dd4d8c389dfd4eb723cbbadb42e8865",
+  "original_audit_sha256": "6217043311cdc265601864be9f89b53671c4b364c6b2fb4cdaa3b1a663718d6d",
+  "affected_document": "../reference.md",
+  "affected_statement": "A nested256cell/section cover contains each primary global kernel interval",
+  "corrected_statement": "The finer audit enclosure is contained in the primary enclosure;both enclose the same exact global Green diagonal supremum.",
+  "inclusion": "primary_lower <= audit_lower <= audit_upper <= primary_upper",
+  "original_code_already_checks_correct_direction": true,
+  "scientific_source_code_or_input_changed": false,
+  "first_outcome_or_decision_changed": false,
+  "new_independent_confirmation": false,
+  "physical_validation": false
+}

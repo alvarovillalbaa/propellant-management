@@ -1,0 +1,130 @@
+{
+  "audit_sha256": "4521b9b27edd3d84cb5fea0bc6c23d135b08ee751d307fbc06153b7e255e96f8",
+  "checks": [
+    {
+      "artifact": "freeze",
+      "codes": [
+        "payload.digest"
+      ],
+      "field": "payload_sha256",
+      "rejected": true
+    },
+    {
+      "artifact": "freeze",
+      "codes": [
+        "path.unauthorized"
+      ],
+      "field": "payload_path",
+      "rejected": true
+    },
+    {
+      "artifact": "freeze",
+      "codes": [
+        "version.mutable"
+      ],
+      "field": "producer_version",
+      "rejected": true
+    },
+    {
+      "artifact": "source-binding",
+      "codes": [
+        "payload.digest"
+      ],
+      "field": "payload_sha256",
+      "rejected": true
+    },
+    {
+      "artifact": "source-binding",
+      "codes": [
+        "path.unauthorized"
+      ],
+      "field": "payload_path",
+      "rejected": true
+    },
+    {
+      "artifact": "source-binding",
+      "codes": [
+        "version.mutable"
+      ],
+      "field": "producer_version",
+      "rejected": true
+    },
+    {
+      "artifact": "study",
+      "codes": [
+        "payload.digest"
+      ],
+      "field": "payload_sha256",
+      "rejected": true
+    },
+    {
+      "artifact": "study",
+      "codes": [
+        "path.unauthorized"
+      ],
+      "field": "payload_path",
+      "rejected": true
+    },
+    {
+      "artifact": "study",
+      "codes": [
+        "version.mutable"
+      ],
+      "field": "producer_version",
+      "rejected": true
+    },
+    {
+      "artifact": "audit",
+      "codes": [
+        "payload.digest"
+      ],
+      "field": "payload_sha256",
+      "rejected": true
+    },
+    {
+      "artifact": "audit",
+      "codes": [
+        "path.unauthorized"
+      ],
+      "field": "payload_path",
+      "rejected": true
+    },
+    {
+      "artifact": "audit",
+      "codes": [
+        "version.mutable"
+      ],
+      "field": "producer_version",
+      "rejected": true
+    },
+    {
+      "artifact": "analysis",
+      "codes": [
+        "payload.digest"
+      ],
+      "field": "payload_sha256",
+      "rejected": true
+    },
+    {
+      "artifact": "analysis",
+      "codes": [
+        "path.unauthorized"
+      ],
+      "field": "payload_path",
+      "rejected": true
+    },
+    {
+      "artifact": "analysis",
+      "codes": [
+        "version.mutable"
+      ],
+      "field": "producer_version",
+      "rejected": true
+    }
+  ],
+  "envelopes": 5,
+  "fresh_installation": false,
+  "scope": "Existing FND-01 0.1.0 schema/semantics/raw integrity only; not physical acceptance.",
+  "status": "PASS",
+  "tamper_rejections": 15
+}

@@ -1,0 +1,59 @@
+{
+  "scope": "Separate reference diagnostic on four already exposed failed-row conditions; not a complete audit or new confirmation.",
+  "rows": [
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 8,
+      "tau": "1/50",
+      "ratio": "1/100",
+      "elapsed_s": 0.001923083997098729,
+      "reference_refinement_failures": {
+        "flow_kg_s": {
+          "maximum_absolute_difference": 3.7593487871301345e-09,
+          "maximum_fraction_of_tolerance": 3.759348787130134,
+          "pass": false
+        }
+      },
+      "reference_against_stored_primary_failures": {}
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 8,
+      "tau": "1/20",
+      "ratio": "1/100",
+      "elapsed_s": 0.0010727500048233196,
+      "reference_refinement_failures": {
+        "flow_kg_s": {
+          "maximum_absolute_difference": 1.1954765510857612e-09,
+          "maximum_fraction_of_tolerance": 1.1954765510857612,
+          "pass": false
+        }
+      },
+      "reference_against_stored_primary_failures": {}
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 12,
+      "tau": "1/50",
+      "ratio": "1/100",
+      "elapsed_s": 0.0017056250071618706,
+      "reference_refinement_failures": {
+        "flow_kg_s": {
+          "maximum_absolute_difference": 2.70127847173951e-09,
+          "maximum_fraction_of_tolerance": 2.70127847173951,
+          "pass": false
+        }
+      },
+      "reference_against_stored_primary_failures": {}
+    },
+    {
+      "slot_id": "last-inventory-domain-exit",
+      "depth": 12,
+      "tau": "1/20",
+      "ratio": "1/100",
+      "elapsed_s": 0.0010414160060463473,
+      "reference_refinement_failures": {},
+      "reference_against_stored_primary_failures": {}
+    }
+  ]
+}

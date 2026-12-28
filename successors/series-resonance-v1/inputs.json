@@ -1,0 +1,10 @@
+{
+  "source_doi": "10.3390/app14167173",
+  "source_url": "https://www.mdpi.com/2076-3417/14/16/7173",
+  "table_lines": {"table1":[890,891,892,893],"table2":[905,906,907,908],"table3":[927,928,929,930]},
+  "geometry_lines": [234,236],
+  "cards": ["method1_passage_and_assumed_ratio","method2_period_calibrated"],
+  "quantity_interpretation": "Printed source tokens are exact numerical inputs for this reconstruction,not exact physical values. Both methods share the source wave-speed-ratio assumption. Method2 used the tabulated period to infer speeds,so agreement with that period is calibration reuse,not an independent validation.",
+  "new_forcing_or_time_series": "None. No valve waveform,pressure-time trace,raw measured frequency fit or native tank/consumer admission is inferred.",
+  "boundary": "Two ideal lossless constant-property sections,common density,pressure and volumetric-flow continuity at interface,zero pressure perturbation at upstream reservoir and zero flow at closed downstream valve. Friction,gas,wall dynamics,finite valve response and metrology remain unmodeled."
+}

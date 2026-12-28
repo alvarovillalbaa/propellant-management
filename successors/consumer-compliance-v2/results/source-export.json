@@ -1,0 +1,33 @@
+{
+  "dns_probe_denied": true,
+  "exported_bytes": 97809,
+  "exported_cli_equals_local_output": true,
+  "exported_file_count": 16,
+  "fresh_installation": false,
+  "gitless": true,
+  "physical_validation": false,
+  "python_version": "3.12.14",
+  "scope": "successor runtime/CLI/tests and pinned solver/card dependencies; no old archive reissued",
+  "socket_construction_probe_denied": true,
+  "source_sha256": {
+    "examples/case.json": "f197de2ad4d1ec53251f2d85d3e691e347faf0f98787a8b19043b7fcfcaec815",
+    "fluid_cards/water-proxy-v1.json": "6b2352670dc16f9eb1a4e851b6059ea52fd9feee61219ecd10e52c01d6f4baf9",
+    "geometry_cards/rectangular-v1.json": "03a8d78d7dfeebe9608adcd889941aca171875be65e5095949f7d2f785c94039",
+    "src/propellant_management/__init__.py": "ecf40cfa0d85a2f53b3559366fc6fc4ade1b2cfe78bbc11a5d3a46795482fb79",
+    "src/propellant_management/contracts.py": "3fe93ffaa821be66aab5a181f569d6a80b44de8de0ed183719b44f43ef7bf6fb",
+    "src/propellant_management/model.py": "b5476c36498a9d7346661f0c04d4c7c3a7f30c65ab8dfa02c3b35161e37fe38d",
+    "src/propellant_management/observer.py": "20172d4901e1cef9c85ae7b709b312bb2b86cf17c985a42691060d48133b3380",
+    "src/propellant_management/slosh.py": "42721fdc5026c182075d80ff1e9570e7315e45fd2505256b1591c9af02fa1190",
+    "successors/consumer-compliance-v2/README.md": "40795f7d78f952a4829e04ff5b754df41bd5faf36ddb470ba65475fc1ef3f600",
+    "successors/consumer-compliance-v2/check_legacy_encoding.py": "5186827360dd89399998753d94d5312b2eac7c7818b51d6b52b3f93691a79537",
+    "successors/consumer-compliance-v2/consumer_compliance.py": "9badc2d7893f6933525b0bca49b222cfa86890bcae5f5c29f22b403da5989a78",
+    "successors/consumer-compliance-v2/fixtures.py": "e92efd61f46ec50215a4af5ff93fef7c214a435a20a1db57991a990e65c37ad3",
+    "successors/consumer-compliance-v2/protocol.json": "374480255ce5c3f8557dea53d3bd601da2e33b4e5ac1ff73fe5ba779b6ed7641",
+    "successors/consumer-compliance-v2/study.py": "273097edf996aed42c95820dd7a4c18c67001a03dbb01910c90463569afb1e1f",
+    "successors/consumer-compliance-v2/tests/test_compliance.py": "c8f11b29590039090af63c738ade1dfde9a4063d3aae78228d35b7798663e0df",
+    "successors/consumer-compliance-v2/verify_source_export.py": "826a6245b5d3feb9314f425510446e2781fc0597370c0e1fa2151ea105f2835e"
+  },
+  "status": "PASS",
+  "temporary_resources_removed": true,
+  "unit_test_methods": 11
+}

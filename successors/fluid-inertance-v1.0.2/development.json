@@ -1,0 +1,10 @@
+{
+  "evidence_receipts": {
+    "docs/results/2026/11-18/fluid-inertance-v1.0.2-launcher-controls.json": "b8435b81c6414f639ed991f326cbbd14f51bad97a5c603bd1734327c3209fc50",
+    "docs/results/2026/11-18/fluid-inertance-v1.0.2-structural-equivalence.json": "8e39df3731ddf6eb75f9fae429b445a23942d9df1a56daab94994efeed724130"
+  },
+  "full_successor_capture_executed": false,
+  "production_data_mocked": false,
+  "total_reused_and_new_controls_per_runtime": 23,
+  "version": "ae08/fluid-inertance/1.0.2"
+}

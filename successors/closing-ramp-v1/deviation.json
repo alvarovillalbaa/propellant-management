@@ -1,0 +1,8 @@
+{
+  "version": "ae08/closing-ramp/1.0.0",
+  "parent": "ae08/guarded-feed/1.0.0",
+  "reason": "The parent proves a trajectory with instantaneous closing. Finite response changes actual mass,pressure and thermal evolution after the same command.",
+  "changed": ["Authored linear closing response", "Quadratic mass and reciprocal-mass thermal integral", "Actual-flow consumer predicates and separate requested-service credit", "Known-horizon censoring"],
+  "preserved": ["All exposed source inputs and commands", "Every original outcome and freeze", "Original slosh frequency,geometry,fluid assumptions and property limits", "No new fitted or physical parameters"],
+  "not_claimed": ["Calibrated valve", "Optimized control timing", "Independent new sample", "Admitted continuation after domain exit", "Physical delivery or operating authority"]
+}

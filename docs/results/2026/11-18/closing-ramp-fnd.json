@@ -1,0 +1,51 @@
+{
+  "base_python311_FND_executed": false,
+  "envelopes": [
+    {
+      "path": "closing-ramp-study.artifact.json",
+      "sha256": "4a93b9ce23a0b4e9a85b971ea69fe2e79d1aa1845d3c0f3ba7ab24db4172bc49"
+    },
+    {
+      "path": "closing-ramp-audit.artifact.json",
+      "sha256": "54c2e404f65eb87e9dde6f87dd75472a52be50cdf98c8fa9905c54301fabdc88"
+    }
+  ],
+  "new_dependencies_or_environments": 0,
+  "runtime": "3.12.14 (main, Aug 12 2026, 13:57:54) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "status": "PASS",
+  "tamper_denials": [
+    {
+      "denied": true,
+      "errors": [
+        {
+          "code": "payload.digest",
+          "message": "SHA-256 differs from the referenced raw bytes",
+          "path": "/payload_path"
+        }
+      ],
+      "field": "payload_sha256"
+    },
+    {
+      "denied": true,
+      "errors": [
+        {
+          "code": "path.unauthorized",
+          "message": "Only plain relative paths without traversal or URI syntax are allowed",
+          "path": "/payload_path"
+        }
+      ],
+      "field": "payload_path"
+    },
+    {
+      "denied": true,
+      "errors": [
+        {
+          "code": "schema.const",
+          "message": "'0.1.0' was expected",
+          "path": "/schema_version"
+        }
+      ],
+      "field": "schema_version"
+    }
+  ]
+}

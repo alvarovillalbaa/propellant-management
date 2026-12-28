@@ -1,0 +1,7 @@
+{
+  "fresh_installation": false,
+  "new_derived_envelopes": 6,
+  "status": "PASS",
+  "tamper_refusals": 3,
+  "validator": "Existing FND-01 environment read-only"
+}

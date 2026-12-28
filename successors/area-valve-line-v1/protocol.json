@@ -1,0 +1,23 @@
+{
+  "version": "ae08/area-valve-line/1.0.0",
+  "question": "Does the zero residual wave energy at four transits for prescribed linear flow survive when linear effective area instead controls a pressure-dependent valve coupled to the same ideal acoustic line?",
+  "registration": "Local freeze before first complete20case matrix. Prior acoustic/valve models and outcomes are exposed;no external preregistration or new empirical holdout.",
+  "cases": 20,
+  "meshes_per_case": 3,
+  "model": "Same lossless linear1Dline pi_u+q_x=0,q_u+pi_x=0,initial pi0,q1 and reservoir pi0. At valve R=pi+q=-S(u-2),S=pi-q,with S=-1 before0. Effective area a=max(1-u/gamma,0);gamma0 means shut at0. For a>0,forward orifice q=a*sqrt(1+pi/h),h>0;downstream pressure and reservoir baseline are fixed. Thus h*q^2+a^2*q-a^2*(h+R)=0. No measured parameters or baseline absolute pressure are supplied.",
+  "domain": "h>0,0<=a<=1,q>=0. An open-valve cell requires its complete incoming enclosure R+h>=0. Otherwise retain FORWARD_HEAD_NOT_CERTIFIED and its first cell,without clipping,reverse-flow modeling,cavitation label or full-time pressure/energy claim. A fully closed valve has q0,S=R regardless of head;no open-orifice equation is applied to it.",
+  "primary": "Outward dyadic fixed-point intervals with40fraction bits. Integer discriminant square root brackets the unique nonnegative quadratic root exactly,with width<=1unit. Method-of-steps propagates complete boundary time cells. Monotonic p and q plus convexity of S in incoming R give whole-cell bounds,including its interior minimum. No sampled peak is presented as an exact maximum.",
+  "continuous_outputs": "All-time valve absolute-perturbation peak enclosure:lower bound from certified node witnesses,upper from every full cell through gamma+4. Closed boundary reverses S after2transits,so4postclosure transits cover a complete period. Closure line-energy enclosure is onehalf integral(gamma-2,gamma)S^2du;boundary-work interval independently integrates2*pi*q. Their sum must contain initial energy1. No physical pipe-pressure envelope or consumer verdict.",
+  "refinement": "Run all N8/16/32 meshes and retain each status and bounds;serialize all finest cells and compact coarse outcomes. Report enclosure widths and actual tightening,without an outcome-tuned accuracy gate. Broad or unproved cases stay broad/unproved;do not replace uncertainty with a midpoint. These are interval refinements,not a generic solver convergence order or physical error bound.",
+  "four_transit_certificate": "For gamma4 and every finite h>0,at u2 incoming R1 and a1/2. Substituting q1/2 gives negative quadratic residual -1/8,so q(2)>1/2. At closure S(4)=2q(2)-1>0. Continuity therefore implies positive residual energy. A declared local interval-halving cover of the last <=1transit supplies an explicit positive energy lower bound,or retains unresolved after24halvings. This analytic comparison does not depend on fine-grid energy midpoint selection.",
+  "independent": "No primary model/study import. Independently regenerate schedules and solve every corner root by exact integer bisection,checking polynomial signs and unit width. Rebuild method-of-steps interval bounds,all finest cells and all coarse summaries. Independently verify all node witnesses and local positive-tail covers. Decimal90 evaluates peak/closure node paths as a separate arithmetic diagnostic with fixed1e-70 normalized quadratic residual gate. Shared written equations and extrema logic are explicit;not a formal proof assistant or independent physics.",
+  "failure_policy": "Exclusive first capture,all20cases and60mesh slots. Preserve first domain refusals,numerical failures and broad enclosures. No post-outcome h,closure,mesh,root precision or boundary tuning. Scientific corrections need a successor/deviation. Old sources,ledgers,negative observer finding and compressed-byte replay refusal stay unchanged.",
+  "phase_wall_seconds": 300,
+  "maximum_report_bytes": 4194304,
+  "new_measurements": 0,
+  "new_untouched_empirical_holdout": false,
+  "physical_validation": false,
+  "coupled_old_tank_or_consumer_requalified": false,
+  "operating_authority": "none",
+  "limits": "The nonlinear boundary is a declared quasi-steady forward orifice coupled to a linear lossless line,not the old tank/series-resistance transient. Effective area is not actuator angle. Friction,convection,wall dynamics,reverse flow,cavitation,thermal/phase response,valve inertia,parameter uncertainty and calibration remain unmodeled. No ignition,cryogenic property,hardware or operating authority. Offline stdlib,no installs/source-tree copies;archived-source replay and fresh export/install remain storage-gated."
+}

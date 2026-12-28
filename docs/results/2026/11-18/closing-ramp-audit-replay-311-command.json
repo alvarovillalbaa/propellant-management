@@ -1,0 +1,20 @@
+{
+  "command": [
+    "/opt/homebrew/bin/python3.11",
+    "-B",
+    "successors/closing-ramp-v1/study.py",
+    "audit-replay",
+    "--freeze-sha256",
+    "e4d252b53abe81fafa4f4d2821c5a85f0c80c498a2cb0c8ee9c38c5cfc4f5419",
+    "--study-sha256",
+    "c05e37cc806b45707555849e59776048b1b363da12c152299ea6e6ebacf9a855",
+    "--audit-sha256",
+    "b28614f182289b3ebe9fc3aba92143dd2b9efcad6dd3741e2299892b894427c6"
+  ],
+  "elapsed_s": 13.119930541011854,
+  "exit_code": 0,
+  "stderr_path": "docs/results/2026/11-18/closing-ramp-audit-replay-311.stderr.txt",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stdout_path": "docs/results/2026/11-18/closing-ramp-audit-replay-311.stdout.txt",
+  "stdout_sha256": "f5eda691ad21253e469ab0564058fbd9f4806cde5ae9cbf4dc28b46b4e518cd4"
+}

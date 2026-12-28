@@ -1,0 +1,12 @@
+{
+  "complete_source_capture_created": false,
+  "first_failure": {
+    "phase": "capture",
+    "reason": "name 'json' is not defined",
+    "type": "NameError"
+  },
+  "fix": "Import json in the versioned launcher. Capture and audit function bodies, physical kernels, all258scheduled rows, resolution and error budgets unchanged.",
+  "new_control": "In-memory orchestration fixture executes capture through its progress serialization and both success/retained-error paths. No scientific source outputs are mocked in production.",
+  "prior_launcher_freeze_sha256": "b8f45087990871e13266b12ad49034fcd90353a8f4a83499988c1c7104c61928",
+  "version": "ae08/fluid-inertance/1.0.2"
+}

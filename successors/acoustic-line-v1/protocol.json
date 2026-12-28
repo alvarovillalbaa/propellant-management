@@ -1,0 +1,27 @@
+{
+  "version": "ae08/acoustic-line/1.0.0",
+  "question": "What does finite acoustic transit add to a lumped mass-flow inertance, and how do reflections change peak pressure and retained line energy under an explicitly prescribed closure flow?",
+  "model": "Lossless uniform1Dlinear acoustic line: pi_u+q_x=0,q_u+pi_x=0 on0<=x<=1. Initial pi=0,q=1;reservoir pi(0,u)=0;valve q(1,u)=max(1-u/gamma,0). gamma0 is instantaneous closure. q is normalized mass flow;pi is gauge perturbation normalized by Z_m*q0. No convective,frictional,thermal,gas,wall-structure or nonlinear valve term.",
+  "dimensional_scaling": "J=length/area in1/m as inherited mass-flow inertance. T=length/wave_speed,Z_m=wave_speed/area=J/T. Pressure scaleZ_m*q0;energy scaleJ*q0^2/(2*rho). Acoustic compliance adds information not supplied by J. gamma=closing_time/T.",
+  "closure_ratios_exact": ["0","1/4","1","2","3","4","5","8","16"],
+  "scheduled_dimensionless_cases": 9,
+  "horizon": "gamma+4 transits;after closure the ideal boundary-pressure history repeats with period4 and reverses sign after2,so this includes a complete post-closure period. Actual old forcing horizons are not extended.",
+  "primary": "Exact rational reflection series for the backward characteristic;complete piecewise-affine boundary and spatial fields;exact integrals of pressure/flow squares and boundary work. Right-continuous wavefront values with one-sided open-cell limits retained.",
+  "snapshot_rule": "Every boundary-cell endpoint and all quarter subdivisions,plus exact closure time. These are verification points;continuous extrema follow complete affine-cell certificates rather than time sampling.",
+  "independent": "Separate recurrence b(u)=-b(u-2)-2f(u),piecewise-affine cell reconstruction,sliding-window energy integralE=onehalf integral(u-2,u)b(v)^2dv,and exact boundary-flux polynomial identity. Separate Courant1characteristic-shift meshesN8/16/32 check every node/time without primary imports. Private Decimal80 balances verify serialized energy/work values.",
+  "mesh_cells": [8,16,32],
+  "shared_inertance_witness": {"transit_over_reference_exact": ["1/4","1","4"], "fixed_closing_time_over_reference_exact": "1", "fixed_quantities": ["J","q0","rho"], "pressure_normalizer": "J*q0/reference_time", "case_reuse": "gamma4,1,1/4 respectively;also retain instantaneous-closure scales1/(T/reference_time). These are symbolic scale witnesses,not identified line geometry or wave speeds."},
+  "gates": {"rational_field_and_ledger_equalities": "exact", "characteristic_mesh_node_equality": "exact", "Decimal80_balance_absolute": "1e-70"},
+  "stopping": "All9cases and3same-J witnesses;retain echoes,negative gauge pressure and nonzero residual energy. No outcome-dependent closure,time,mesh or gate tuning. Scientific corrections after capture need a successor version and deviation.",
+  "resources": {"max_phase_seconds": 120, "max_report_bytes": 2097152, "max_new_evidence_bytes": 8388608, "provider_calls": 0, "new_environments": 0, "source_copies": 0},
+  "limits": [
+    "New authored ideal acoustic benchmark,not the old area-closing nonlinear valve/tank trajectory or a consumer-pressure correction.",
+    "Prescribed flow closure is not prescribed area closure;pressure histories cannot be transferred to the old128inertial tails without a coupled valve boundary and identified acoustic parameters.",
+    "No measured geometry,wave speed,compressibility,cavitation boundary,absolute pressure,component rating,thermal response or physical readiness.",
+    "Negative perturbation pressure is retained without declaring cavitation;no absolute baseline or vapor-pressure model is supplied.",
+    "Exact cancellation at selected closure times is a lossless linear model effect,not a robust valve-control recommendation.",
+    "Courant1exact mesh-node parity verifies the stated characteristic transport;it does not measure arbitrary-grid error or validate a physical pipe.",
+    "Old studies,source horizons,failures and negative outcomes remain unchanged. No hardware,ignition,cryogenic properties,operating authority or new empirical holdout.",
+    "Local freeze is not external preregistration. Source-copy export and fresh install remain separate storage-gated checks."
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "checks": [
+    {
+      "control": "missing_case",
+      "error_type": "AssertionError",
+      "reason": "all nine cases",
+      "rejected": true
+    },
+    {
+      "control": "missing_cell",
+      "error_type": "AssertionError",
+      "reason": "complete time partition",
+      "rejected": true
+    },
+    {
+      "control": "pressure",
+      "error_type": "AssertionError",
+      "reason": "boundary affine certificate",
+      "rejected": true
+    },
+    {
+      "control": "flow",
+      "error_type": "AssertionError",
+      "reason": "boundary affine certificate",
+      "rejected": true
+    },
+    {
+      "control": "backward",
+      "error_type": "AssertionError",
+      "reason": "boundary affine certificate",
+      "rejected": true
+    },
+    {
+      "control": "spatial",
+      "error_type": "AssertionError",
+      "reason": "complete spatial affine fields",
+      "rejected": true
+    },
+    {
+      "control": "energy",
+      "error_type": "AssertionError",
+      "reason": "independent distributed energy/work",
+      "rejected": true
+    },
+    {
+      "control": "work",
+      "error_type": "AssertionError",
+      "reason": "independent distributed energy/work",
+      "rejected": true
+    },
+    {
+      "control": "negative_echo",
+      "error_type": "AssertionError",
+      "reason": "boundary affine certificate",
+      "rejected": true
+    },
+    {
+      "control": "terminal_front",
+      "error_type": "AssertionError",
+      "reason": "terminal right-continuous characteristic",
+      "rejected": true
+    },
+    {
+      "control": "residual",
+      "error_type": "AssertionError",
+      "reason": "retained line energy",
+      "rejected": true
+    },
+    {
+      "control": "same_J_witness",
+      "error_type": "AssertionError",
+      "reason": "same-inertance dimensional witnesses",
+      "rejected": true
+    }
+  ],
+  "complete_report_tamper_rejections": 12,
+  "control_source_sha256": "e26e3704cc89d59d6768b95ce148f2eb6a4e9d095c2fb39c9d3ec4d4f96f4056",
+  "primary_modules_imported": false,
+  "status": "PASS"
+}

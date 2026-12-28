@@ -1,0 +1,10 @@
+{
+  "documentation_only": true,
+  "files_sha256": {
+    "README.md": "ffa745be6212b37eed765f1e623830dcc2bc2ca7f5b1ed27aee5e5908d5a49a2",
+    "deviation.json": "924903b8aebff7a46c334a7e6ed02d781388a199f6aa4796f4c624869815f484"
+  },
+  "original_complete_outcomes_exposed": true,
+  "recorded_at": "2026-11-20T19:37:05.152383+00:00",
+  "version": "ae08/green-pressure-presentation/1.0.1"
+}

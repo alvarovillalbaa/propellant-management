@@ -1,0 +1,8 @@
+{
+  "status": "PREFREEZE_DRIVER_FAILURE",
+  "error": "FileNotFoundError writing series-energy-development.json: owner docs/results/2026/11-20 directory did not exist",
+  "scientific_capture_started": false,
+  "scientific_freeze_created": false,
+  "numerical_control_failure": false,
+  "correction": "Create the task-owned dated output directory before writing development evidence;rerun the prefreeze controls. No frozen scientific code,input or outcome changed."
+}

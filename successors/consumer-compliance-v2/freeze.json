@@ -1,0 +1,17 @@
+{
+  "first_outcomes_not_yet_recorded": true,
+  "physical_validation": false,
+  "protocol_id": "ae08-consumer-compliance-v2-exploratory",
+  "source_sha256": {
+    "examples/case.json": "f197de2ad4d1ec53251f2d85d3e691e347faf0f98787a8b19043b7fcfcaec815",
+    "experiments/main-v2-freeze.json": "d500450c14e0b61c75e49a0f3997387f5496be9da9ef7313fd4e4b8ade6419a5",
+    "successors/consumer-compliance-v2/README.md": "40795f7d78f952a4829e04ff5b754df41bd5faf36ddb470ba65475fc1ef3f600",
+    "successors/consumer-compliance-v2/check_legacy_encoding.py": "5186827360dd89399998753d94d5312b2eac7c7818b51d6b52b3f93691a79537",
+    "successors/consumer-compliance-v2/consumer_compliance.py": "9badc2d7893f6933525b0bca49b222cfa86890bcae5f5c29f22b403da5989a78",
+    "successors/consumer-compliance-v2/fixtures.py": "e92efd61f46ec50215a4af5ff93fef7c214a435a20a1db57991a990e65c37ad3",
+    "successors/consumer-compliance-v2/protocol.json": "374480255ce5c3f8557dea53d3bd601da2e33b4e5ac1ff73fe5ba779b6ed7641",
+    "successors/consumer-compliance-v2/study.py": "273097edf996aed42c95820dd7a4c18c67001a03dbb01910c90463569afb1e1f",
+    "successors/consumer-compliance-v2/tests/test_compliance.py": "c8f11b29590039090af63c738ade1dfde9a4063d3aae78228d35b7798663e0df",
+    "successors/consumer-compliance-v2/verify_source_export.py": "826a6245b5d3feb9314f425510446e2781fc0597370c0e1fa2151ea105f2835e"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "artifact_id": "ae08-closing-ramp-v1-study",
+  "artifact_type": "FiniteClosingResponseStudy",
+  "evidence_class": "derived",
+  "limitations": [
+    "Same exposed source inputs and commands;only32finite response tails are newly calculated,98rows inherit scalar outcomes. No new observation or held-out validation.",
+    "Linear outflow ramp is an authored response assumption,not an identified hydraulic valve. Inputs beyond source horizon are unknown;positive final flow is right censored.",
+    "Mathematical continuation after domain failure is unadmitted. Service credit,actual outflow and excess outflow are distinct.",
+    "Shared slosh/interval/trajectory reconstruction coexists with exact rational integral/accounting and separate RK4 controls. No independent formal checker or physical qualification.",
+    "No hardware,controller optimization,operating authority,new installation,source export,fresh-install proof,publication or recovered-data merge.",
+    "FND verifies structure/integrity,not source authenticity,physical truth or readiness."
+  ],
+  "payload_path": "successors/closing-ramp-v1/results/study.json",
+  "payload_schema": "ae08/closing-ramp-study/1.0.0",
+  "payload_sha256": "c05e37cc806b45707555849e59776048b1b363da12c152299ea6e6ebacf9a855",
+  "producer_version": "1.0.0",
+  "project_id": "AE-08",
+  "provenance": {
+    "created_at": "2026-11-18T13:47:41.579541+00:00",
+    "parent_artifact_ids": [
+      "ae08-guarded-feed-v1"
+    ],
+    "producer_revision": "sha256:e8ebeac96edebeec70c113213129887e84cdcd7df6c1636a6c92bf3f6ad6704f",
+    "source_refs": [
+      "urn:sha256:e4d252b53abe81fafa4f4d2821c5a85f0c80c498a2cb0c8ee9c38c5cfc4f5419",
+      "urn:sha256:5dab64bc207c38252512754f1b44033c68bd88f712cae04a1f09d99184af9ae7"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "closing_rate": "kg/s2",
+    "energy": "J",
+    "flow": "kg/s",
+    "mass": "kg",
+    "pressure": "Pa",
+    "temperature": "K",
+    "time": "s"
+  }
+}

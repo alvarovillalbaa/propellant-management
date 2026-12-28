@@ -1,0 +1,87 @@
+{
+  "bounded_historical_replay_bytes": {
+    "main": 25696913,
+    "pilot": 962747
+  },
+  "checks": [
+    {
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/unit"
+      ],
+      "exit_code": 0,
+      "runtime": "3.14.7",
+      "stderr": ".................\n----------------------------------------------------------------------\nRan 17 tests in 0.090s\n\nOK\n",
+      "stdout": ""
+    },
+    {
+      "command": [
+        "scripts/replay_pilot.py"
+      ],
+      "exit_code": 0,
+      "runtime": "3.14.7",
+      "stderr": "",
+      "stdout": "Original pilot ledger, analysis and failed coarse-step convergence reproduced; temporary source removed\n"
+    },
+    {
+      "command": [
+        "scripts/replay_main_v1.py"
+      ],
+      "exit_code": 0,
+      "runtime": "3.14.7",
+      "stderr": "",
+      "stdout": "Original main v1 source, ledger and analysis reproduced; superseded for 12 numerical tolerance failures\n"
+    },
+    {
+      "command": [
+        "scripts/study.py",
+        "replay",
+        "main-v2"
+      ],
+      "exit_code": 0,
+      "runtime": "3.14.7",
+      "stderr": "",
+      "stdout": "main-v2: 1296 scheduled runs recomputed; 5 deliberate domain/sensor probes\n"
+    },
+    {
+      "command": [
+        "scripts/analyze.py",
+        "main-v2",
+        "--check"
+      ],
+      "exit_code": 0,
+      "runtime": "3.14.7",
+      "stderr": "",
+      "stdout": "Useful observer improvement not demonstrated under the preregistered joint threshold\n"
+    },
+    {
+      "command": [
+        "scripts/export.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "runtime": "3.14.7",
+      "stderr": "",
+      "stdout": "FND-01 envelopes reproduced\n"
+    },
+    {
+      "command": [
+        "successors/consumer-compliance-v2/study.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "runtime": "3.14.7",
+      "stderr": "",
+      "stdout": "{\n  \"physical_validation\": false,\n  \"sampled_supply_status_counts\": {\n    \"feasible\": 1,\n    \"indeterminate\": 2,\n    \"infeasible\": 4\n  },\n  \"slots\": 7,\n  \"status\": \"PASS\"\n}\n"
+    }
+  ],
+  "current_gitless_network_denied_source_export": "NOT_EXECUTED_storage_guard_failed",
+  "fresh_installation": false,
+  "historical_replay_cap_bytes": 33554432,
+  "new_dependencies_or_environments": 0,
+  "new_temporary_residue": [],
+  "status": "PASS"
+}

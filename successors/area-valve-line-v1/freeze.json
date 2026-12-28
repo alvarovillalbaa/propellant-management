@@ -1,0 +1,19 @@
+{
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "71fea4fb0ebd32dd0506ab54607812249bc6d88d3df450f02bdbc695ac71ed23",
+    "audit.py": "23f6f6c85eaca7db99210f4b70186fb9b108ac49b5b7a751685fb2676ed4a9ac",
+    "inputs.json": "a1185bd24cd61a60007c5c022bdf74b51df7e71c4f5e1d644531c5b517c8c079",
+    "model.py": "d7a0701bdfa2a3af5fb5a2e01e0d2659ba768b504764508a29a4e86ed0dc2ac2",
+    "protocol.json": "e9cbcd0d3e8cc8d425be74afa4d8cdf6bfe990ca0ab126d65f9b6d5a0e0ee0de",
+    "records.py": "033286521d61049692d474d4b9c9a24963638ea7ddd29624077af9be51adabc6",
+    "reference.md": "b649e657d88db68ad327f09066b9aec29c320eaeadaaf074002bc603531ccbd3",
+    "source-binding.json": "d0c71e50db1b03d745859d9e71dd6603324e6e02852310b53bc95a1e98a68f3d",
+    "source-review.json": "a6fdaff6d6d797afa0a5fd095dcc6e2dfa182449fc2d035c36e76a82c395305e",
+    "study.py": "efcdf6dc02dc8ae39231d406e8e9c6393dcf26814ae240aa20a8358af2a02118",
+    "tests/test_valve.py": "d89443692ee7d7106ba60a80dce0d3d6d33bbb6dcb5dba1f2f18f9807b8da48e"
+  },
+  "local_freeze_before_first_new_matrix": true,
+  "recorded_at": "2026-11-19T03:43:52.031601+00:00",
+  "version": "ae08/area-valve-line/1.0.0"
+}

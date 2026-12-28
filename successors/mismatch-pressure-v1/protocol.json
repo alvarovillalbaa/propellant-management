@@ -1,0 +1,21 @@
+{
+  "version": "ae08/mismatch-pressure/1.0.0",
+  "question": "What pressure bounds hold at every position and every time after each accepted fixed-command mismatch closure, using derivative energy and exact spatial Green extrema?",
+  "parent_report": "successors/wave-mismatch-v1/results/study.json",
+  "parent_report_sha256": "fb5ff1d798650edd78c71220030471b9098fc3b7adf72066c316eb4b4e4de688",
+  "parent_audit": "successors/wave-mismatch-v1/results/audit.json",
+  "parent_audit_sha256": "77f3b9a3a48a86bc7de9de3c31ea4a1173cd50d1b4fb3696d428a0ef9e393f25",
+  "cohort": "All850accepted closure fields,425paired BOX/TRIANGLE roles,34fixed nominal profiles and85old roles. Preserve all4250old continuous energy boxes/17000energy-budget decisions as parent evidence. New pressure caps apply only to the850exact point geometries,not continuously to these error boxes.",
+  "exposure": "All old fields,outcomes and geometry inputs exposed. Freeze before complete new pressure matrix. No new physical source body,measurement,protected holdout or external preregistration.",
+  "model": "Same positive two-section lossless linear wave system in travel coordinates. Reservoir p=0,closed valve Q=0 after nominal command end;continuous pressure and total flow at the junction. Reconstruct closure E and F=(1/2)integral(p_x^2/Z+Z Q_x^2). H1state admission plus the earlier written homogeneous evolution theorem conserves both for all later time. No future wave history is numerically regenerated.",
+  "units": "Existing source fields choose actual inertance J=sumZi*ti=1 and initial Q=1;time is in nominal total-transit units. Pressure unit is actual inertance times initial flow divided by nominal total transit. All reported numbers are normalized model quantities. No dimensional pressure tolerance or metrology transfer is admitted.",
+  "kappa_catalogue": ["1/16","1/8","1/4","1/2","1","2","4","8","16"],
+  "kernel": "For each distinct actual geometry and kappa,use k=kappa/(t1+t2). For H_s with s=1/k^2,obtain the exact spatial Green diagonal maximum from valve and possible first-section interior critical point. Branch derivative sign must be separated by certified intervals;otherwise preserve a phase refusal. No spatial mesh maximum substitutes for a continuous upper.",
+  "pressure_caps": ["0","1/1000","1/100","1/10"],
+  "decisions": "Compare exact fourth powers: CERTIFIED_ALL_TIME_AFTER_CLOSURE if upper4<=cap^4;else REFUTED_AT_CLOSURE if exact spatial closure lower>cap;otherwise UNRESOLVED. The lower is only a closure snapshot,not the all-time trajectory maximum. The minimum of two earlier invariant bounds and nine Green bounds cannot weaken the invariant certificate.",
+  "pairs": "At the same actual geometry,the longer TRIANGLE command averages the BOX response over a positive uniform delay. Both E and F strictly decrease for nonzero BOX residuals;the common-catalogue pressure upper strictly decreases. Actual postclosure space-time pressure supremum is nonincreasing by averaging,without claiming strict actual peak reduction or equality classification. Nominal command duration rises from4to6;no same-duration or physical valve superiority claim.",
+  "arithmetic": {"primary_hyperbolic_terms":96,"primary_dyadic_bits":192,"kernel_output_bits":96,"pressure_root_bits":64,"audit_exp_terms":100,"audit_dyadic_bits":256,"maximum_kernel_width":"1/1000000000000000000000000"},
+  "resources": {"phase_wall_seconds":1800,"maximum_report_bytes":12582912,"maximum_new_evidence_bytes":25165824},
+  "failure_policy": "Exclusive first capture;retain all failures and negative/indeterminate roles. Frozen code,inputs and outcomes immutable. A correction requires a successor/deviation. No tolerance tuning after full outcome exposure.",
+  "limits": {"physical_validation":false,"new_measurements":0,"new_source_bodies":0,"physical_geometry_or_valve_calibrated":false,"pressure_guarantee_over_continuous_error_boxes":false,"pressure_during_command_bounded":false,"sharp_positive_trajectory_peak":false,"continuous_k_optimum":false,"dimensional_pressure_or_Joules":false,"native_consumer_admission":false,"hardware_or_operating_authority":false,"old_wave_solvers_regenerated":false,"formal_proof_checker":false,"old_written_invariant_and_Green_theory_reused":true,"operating_authority":"none"}
+}

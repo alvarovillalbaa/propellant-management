@@ -1,0 +1,116 @@
+{
+  "bounded_legacy_replay_cap_bytes": 33554432,
+  "checks": [
+    {
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/unit"
+      ],
+      "exit_code": 0,
+      "runtime": "3.14.7",
+      "seconds": 0.246,
+      "stderr": ".................\n----------------------------------------------------------------------\nRan 17 tests in 0.144s\n\nOK\n",
+      "stdout": ""
+    },
+    {
+      "command": [
+        "scripts/verify.py",
+        "main-v2"
+      ],
+      "exit_code": 0,
+      "runtime": "3.14.7",
+      "seconds": 32.826,
+      "stderr": "",
+      "stdout": "{'scheduled_runs': 1296, 'intervals_independently_accounted': 207360, 'maximum_normalized_mass_residual': 1.2781751920900975e-15, 'maximum_normalized_energy_residual': 1.3755697074060759e-15, 'domain_probes': 5, 'input_freeze_verified': True, 'split_verified': True, 'physical_validation': False}\n"
+    },
+    {
+      "command": [
+        "scripts/replay_pilot.py"
+      ],
+      "exit_code": 0,
+      "runtime": "3.14.7",
+      "seconds": 1.43,
+      "stderr": "",
+      "stdout": "Original pilot ledger, analysis and failed coarse-step convergence reproduced; temporary source removed\n"
+    },
+    {
+      "command": [
+        "scripts/replay_main_v1.py"
+      ],
+      "exit_code": 0,
+      "runtime": "3.14.7",
+      "seconds": 37.92,
+      "stderr": "",
+      "stdout": "Original main v1 source, ledger and analysis reproduced; superseded for 12 numerical tolerance failures\n"
+    },
+    {
+      "command": [
+        "scripts/study.py",
+        "replay",
+        "main-v2"
+      ],
+      "exit_code": 0,
+      "runtime": "3.14.7",
+      "seconds": 37.864,
+      "stderr": "",
+      "stdout": "main-v2: 1296 scheduled runs recomputed; 5 deliberate domain/sensor probes\n"
+    },
+    {
+      "command": [
+        "scripts/analyze.py",
+        "main-v2",
+        "--check"
+      ],
+      "exit_code": 0,
+      "runtime": "3.14.7",
+      "seconds": 3.018,
+      "stderr": "",
+      "stdout": "Useful observer improvement not demonstrated under the preregistered joint threshold\n"
+    },
+    {
+      "command": [
+        "scripts/export.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "runtime": "3.14.7",
+      "seconds": 0.174,
+      "stderr": "",
+      "stdout": "FND-01 envelopes reproduced\n"
+    },
+    {
+      "command": [
+        "successors/consumer-compliance-v2/study.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "runtime": "3.14.7",
+      "seconds": 0.092,
+      "stderr": "",
+      "stdout": "{\n  \"physical_validation\": false,\n  \"sampled_supply_status_counts\": {\n    \"feasible\": 1,\n    \"indeterminate\": 2,\n    \"infeasible\": 4\n  },\n  \"slots\": 7,\n  \"status\": \"PASS\"\n}\n"
+    },
+    {
+      "command": [
+        "scripts/check_contracts.py",
+        "--contracts-repo",
+        "../research-contracts"
+      ],
+      "exit_code": 0,
+      "runtime": "existing3.12.14",
+      "stderr": "",
+      "stdout": "{'envelopes': 16, 'linked_bundle': 'PASS', 'tamper_rejections': 3, 'validator': 'FND-01 0.1.0 existing environment; read only', 'fresh_installation': False}\n"
+    }
+  ],
+  "current_gitless_network_denied_source_export": "NOT_EXECUTED_storage_guard_failed",
+  "fresh_installation": false,
+  "new_dependencies_or_environments": 0,
+  "old_archive_replay_temporary_source_bytes_measured": {
+    "main_v1": 25696913,
+    "pilot": 962747
+  },
+  "old_archive_replays_create_no_new_export_or_environment": true,
+  "status": "PASS"
+}

@@ -1,0 +1,21 @@
+{
+  "protocol_id": "ae08-consumer-compliance-v2-exploratory",
+  "model_version": "ae08-consumer-compliance/2.0.0",
+  "evidence_class": "synthetic_fixture",
+  "selection": "Authored defect counterexamples and boundary/domain/comparator checks; selected after inspecting the legacy bug, not a new independent study.",
+  "unchanged": "All solver trajectories, control actions, old H1 outcomes and original archives.",
+  "scope": "Delivered requested mass plus full-request constraints at each reported interval start and end; repeated shared times use each interval's demand.",
+  "continuous_interval_readiness": "not_established",
+  "slots": [
+    {"slot_id": "nominal", "case": "nominal", "policy": "always", "expected_sampled_supply_status": "feasible"},
+    {"slot_id": "warm-consumer", "case": "consumer_temperature", "policy": "always", "expected_sampled_supply_status": "infeasible"},
+    {"slot_id": "last-temperature-crossing", "case": "last_temperature_crossing", "policy": "always", "expected_sampled_supply_status": "infeasible"},
+    {"slot_id": "insufficient-pressure", "case": "insufficient_pressure", "policy": "always", "expected_sampled_supply_status": "infeasible"},
+    {"slot_id": "outside-fluid-domain", "case": "outside_fluid_domain", "policy": "always", "expected_sampled_supply_status": "indeterminate"},
+    {"slot_id": "last-inventory-domain-exit", "case": "last_inventory_domain_exit", "policy": "always", "expected_sampled_supply_status": "indeterminate"},
+    {"slot_id": "zero-delivery-comparator", "case": "nominal", "policy": "never", "expected_sampled_supply_status": "infeasible"}
+  ],
+  "physical_validation": false,
+  "new_measurements": 0,
+  "hardware_or_operating_authority": "none"
+}

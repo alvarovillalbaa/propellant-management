@@ -1,0 +1,68 @@
+{
+  "CSV_rows": {
+    "interval-compliance-cases.csv": 13,
+    "interval-compliance-intervals.csv": 59,
+    "interval-compliance-witnesses.csv": 21
+  },
+  "CSV_sha256": {
+    "interval-compliance-cases.csv": "b871ab8bf6c182fff29d30ba33cf57369e11db54dd85606036d80939a61d7e30",
+    "interval-compliance-intervals.csv": "b80f66f293b4f6608d61258d332f9662ab8de1f1a542d6c39dc610cd005ac55c",
+    "interval-compliance-witnesses.csv": "d065b939ce2b85e43c22cb7745b6c6b4629adce29f24cf9e440e7feade8aa42a"
+  },
+  "conditional_outcomes": {
+    "FAIL": 6,
+    "INDETERMINATE": 3,
+    "PASS": 4
+  },
+  "examples": [
+    {
+      "conditional_supply_status": "FAIL",
+      "continuous_exact_endpoint_status": "PASS",
+      "illustrative_margin_upper": "-0.00070911196",
+      "illustrative_time_s": "0.58046875",
+      "margin": "pressure",
+      "margin_interval_exact": [
+        "-0.00070911195654230552088041417596290255395872704942668892721132474710149523",
+        "-0.00070911195654230552088041417596290255395872704942668892721132474710149522"
+      ],
+      "slot_id": "pressure-interior",
+      "source_sampled_status": "feasible",
+      "time_s_exact": "743/1280",
+      "unit": "Pa"
+    },
+    {
+      "conditional_supply_status": "FAIL",
+      "continuous_exact_endpoint_status": "PASS",
+      "illustrative_margin_upper": "-7.2526877e-08",
+      "illustrative_time_s": "0.58046875",
+      "margin": "wetting",
+      "margin_interval_exact": [
+        "-7.252687741501701848371811359423853936613949770228521187463771982142275868E-8",
+        "-7.252687741501701848371811359423853936613949770228521187463771982142275863E-8"
+      ],
+      "slot_id": "wetting-interior",
+      "source_sampled_status": "feasible",
+      "time_s_exact": "743/1280",
+      "unit": "m"
+    },
+    {
+      "conditional_supply_status": "INDETERMINATE",
+      "continuous_exact_endpoint_status": "PASS",
+      "illustrative_margin_upper": "-5.0032752e-08",
+      "illustrative_time_s": "1.10390625",
+      "margin": "linear_slosh",
+      "margin_interval_exact": [
+        "-5.00327520881309680563611467454673805987580332247200735196539260177978436126E-8",
+        "-5.00327520881309680563611467454673805987580332247200735196539260177978435058E-8"
+      ],
+      "slot_id": "linear_slosh-interior",
+      "source_sampled_status": "feasible",
+      "time_s_exact": "1413/1280",
+      "unit": "m"
+    }
+  ],
+  "new_observations": 0,
+  "operational_readiness": "not_established",
+  "status": "PASS",
+  "units_are_model_units": true
+}

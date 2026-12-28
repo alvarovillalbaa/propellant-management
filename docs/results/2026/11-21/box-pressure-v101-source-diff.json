@@ -1,0 +1,10 @@
+{
+  "changed_function_outputs": [
+    "kernel.py:bound:component_delay_errors_only",
+    "audit.py:bound:component_delay_errors_only"
+  ],
+  "mathematical_bounds_unchanged": true,
+  "record_VERSION_only": true,
+  "status": "PASS",
+  "study_byte_identical": true
+}

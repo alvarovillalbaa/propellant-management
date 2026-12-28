@@ -1,0 +1,208 @@
+{
+  "CSV_rows": {
+    "guarded-feed-cases.csv": 26,
+    "guarded-feed-segments.csv": 125
+  },
+  "CSV_sha256": {
+    "guarded-feed-cases.csv": "fe004c7637d14f8c487a483236860908054348d8ea530862074b45a72a2fa213",
+    "guarded-feed-segments.csv": "279ff20ca1b67cff0a1a3a54f17a1cc344ffbfa76d59f01f5c7702814e9e7adf"
+  },
+  "display_rows": [
+    {
+      "closure_time_exact": null,
+      "delivered_mg_down": "350.000000",
+      "domain_halt_time_exact": null,
+      "guarded_supply_status": "PASS",
+      "parent_conditional_supply_status": "PASS",
+      "slot_id": "nominal",
+      "unmet_mg_up": "0.000000"
+    },
+    {
+      "closure_time_exact": "0",
+      "delivered_mg_down": "0.000000",
+      "domain_halt_time_exact": null,
+      "guarded_supply_status": "FAIL",
+      "parent_conditional_supply_status": "FAIL",
+      "slot_id": "warm-consumer",
+      "unmet_mg_up": "350.000000"
+    },
+    {
+      "closure_time_exact": "2337/40960",
+      "delivered_mg_down": "199.694824",
+      "domain_halt_time_exact": null,
+      "guarded_supply_status": "FAIL",
+      "parent_conditional_supply_status": "FAIL",
+      "slot_id": "last-temperature-crossing",
+      "unmet_mg_up": "150.305176"
+    },
+    {
+      "closure_time_exact": "0",
+      "delivered_mg_down": "0.000000",
+      "domain_halt_time_exact": null,
+      "guarded_supply_status": "FAIL",
+      "parent_conditional_supply_status": "FAIL",
+      "slot_id": "insufficient-pressure",
+      "unmet_mg_up": "350.000000"
+    },
+    {
+      "closure_time_exact": null,
+      "delivered_mg_down": "0.000000",
+      "domain_halt_time_exact": "0",
+      "guarded_supply_status": "INDETERMINATE",
+      "parent_conditional_supply_status": "INDETERMINATE",
+      "slot_id": "outside-fluid-domain",
+      "unmet_mg_up": "350.000000"
+    },
+    {
+      "closure_time_exact": "12251/20480",
+      "delivered_mg_down": "11963.867187",
+      "domain_halt_time_exact": null,
+      "guarded_supply_status": "FAIL",
+      "parent_conditional_supply_status": "INDETERMINATE",
+      "slot_id": "last-inventory-domain-exit",
+      "unmet_mg_up": "36.132813"
+    },
+    {
+      "closure_time_exact": null,
+      "delivered_mg_down": "0.000000",
+      "domain_halt_time_exact": null,
+      "guarded_supply_status": "FAIL",
+      "parent_conditional_supply_status": "FAIL",
+      "slot_id": "zero-delivery-comparator",
+      "unmet_mg_up": "350.000000"
+    },
+    {
+      "closure_time_exact": "4751/8192",
+      "delivered_mg_down": "79.956054",
+      "domain_halt_time_exact": null,
+      "guarded_supply_status": "FAIL",
+      "parent_conditional_supply_status": "FAIL",
+      "slot_id": "pressure-interior",
+      "unmet_mg_up": "20.043946"
+    },
+    {
+      "closure_time_exact": null,
+      "delivered_mg_down": "100.000000",
+      "domain_halt_time_exact": null,
+      "guarded_supply_status": "PASS",
+      "parent_conditional_supply_status": "PASS",
+      "slot_id": "pressure-relaxed",
+      "unmet_mg_up": "0.000000"
+    },
+    {
+      "closure_time_exact": "4751/8192",
+      "delivered_mg_down": "79.956054",
+      "domain_halt_time_exact": null,
+      "guarded_supply_status": "FAIL",
+      "parent_conditional_supply_status": "FAIL",
+      "slot_id": "wetting-interior",
+      "unmet_mg_up": "20.043946"
+    },
+    {
+      "closure_time_exact": null,
+      "delivered_mg_down": "100.000000",
+      "domain_halt_time_exact": null,
+      "guarded_supply_status": "PASS",
+      "parent_conditional_supply_status": "PASS",
+      "slot_id": "wetting-relaxed",
+      "unmet_mg_up": "0.000000"
+    },
+    {
+      "closure_time_exact": null,
+      "delivered_mg_down": "0.000000",
+      "domain_halt_time_exact": "22599/20480",
+      "guarded_supply_status": "INDETERMINATE",
+      "parent_conditional_supply_status": "INDETERMINATE",
+      "slot_id": "linear_slosh-interior",
+      "unmet_mg_up": "0.000000"
+    },
+    {
+      "closure_time_exact": null,
+      "delivered_mg_down": "0.000000",
+      "domain_halt_time_exact": null,
+      "guarded_supply_status": "PASS",
+      "parent_conditional_supply_status": "PASS",
+      "slot_id": "linear_slosh-relaxed",
+      "unmet_mg_up": "0.000000"
+    }
+  ],
+  "fine_outcomes": {
+    "FAIL": 7,
+    "INDETERMINATE": 2,
+    "PASS": 4
+  },
+  "parent_outcomes": {
+    "FAIL": 6,
+    "INDETERMINATE": 3,
+    "PASS": 4
+  },
+  "physical_uncertainty_bounds": false,
+  "resolution_pairs": [
+    {
+      "delivered_change_kg_exact": "0",
+      "slot_id": "nominal",
+      "supply_label_equal": true
+    },
+    {
+      "delivered_change_kg_exact": "0",
+      "slot_id": "warm-consumer",
+      "supply_label_equal": true
+    },
+    {
+      "delivered_change_kg_exact": "7/81920000",
+      "slot_id": "last-temperature-crossing",
+      "supply_label_equal": true
+    },
+    {
+      "delivered_change_kg_exact": "0",
+      "slot_id": "insufficient-pressure",
+      "supply_label_equal": true
+    },
+    {
+      "delivered_change_kg_exact": "0",
+      "slot_id": "outside-fluid-domain",
+      "supply_label_equal": true
+    },
+    {
+      "delivered_change_kg_exact": "3/1024000",
+      "slot_id": "last-inventory-domain-exit",
+      "supply_label_equal": true
+    },
+    {
+      "delivered_change_kg_exact": "0",
+      "slot_id": "zero-delivery-comparator",
+      "supply_label_equal": true
+    },
+    {
+      "delivered_change_kg_exact": "139/40960000",
+      "slot_id": "pressure-interior",
+      "supply_label_equal": true
+    },
+    {
+      "delivered_change_kg_exact": "0",
+      "slot_id": "pressure-relaxed",
+      "supply_label_equal": true
+    },
+    {
+      "delivered_change_kg_exact": "139/40960000",
+      "slot_id": "wetting-interior",
+      "supply_label_equal": true
+    },
+    {
+      "delivered_change_kg_exact": "0",
+      "slot_id": "wetting-relaxed",
+      "supply_label_equal": true
+    },
+    {
+      "delivered_change_kg_exact": "0",
+      "slot_id": "linear_slosh-interior",
+      "supply_label_equal": true
+    },
+    {
+      "delivered_change_kg_exact": "0",
+      "slot_id": "linear_slosh-relaxed",
+      "supply_label_equal": true
+    }
+  ],
+  "status": "PASS"
+}
