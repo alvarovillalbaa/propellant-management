@@ -7,7 +7,7 @@
 
 ## Hypotheses
 
-Working interpretation of the [study scope](../../../docs/sources/AE-08-propellant-management.md). A static summary may miss short intervals of model disagreement.
+Working interpretation of the [study scope](../../../docs/provenance/AE-08-propellant-management.md). A static summary may miss short intervals of model disagreement.
 
 ## Reasoning
 
