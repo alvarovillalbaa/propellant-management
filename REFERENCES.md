@@ -1,6 +1,6 @@
 # Model agreement under transients references
 
-- [Study definition](docs/provenance/AE-08-propellant-management.md)
+- [Study definition](docs/sources/AE-08-propellant-management.md)
 - [Research questions](docs/research/propellant-management/README.md)
 - [docs/references/acceptance.md](docs/references/acceptance.md)
 - [docs/references/method.md](docs/references/method.md)
