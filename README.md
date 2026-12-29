@@ -242,3 +242,5 @@ fixtures are T2 and all outcomes remain conditional on declared assumptions.
 Reproduction reuses a frozen source/input version and includes every failed and
 indeterminate slot. Do not run prepare/freeze against an existing study version.
 No redistribution license is assigned to this private research release.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
