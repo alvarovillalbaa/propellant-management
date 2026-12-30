@@ -1,46 +1,30 @@
 # Replay frozen studies
 
-Use the [current source register](../../SOURCES.md) for new work. A frozen verifier may also check old documentation paths, instructions or report hashes. The [pre-migration revision](https://github.com/alvarovillalbaa/propellant-management/tree/446032739c9feb826a23fc246ce45f94cba4c80f) preserves those names and bytes together. The original source references in JSON are relative to that revision.
-
 ## Current checkout
 
-Keep the 7 files below byte-identical at their registered paths. For example, [this study record](../../successors/box-pressure-v1.0.1/source-binding.json) pins [docs/sources/AE-08-propellant-management.md](../../docs/sources/AE-08-propellant-management.md). Only [SOURCES.md](../../SOURCES.md) tracks new sources. Treat the paths below as study inputs. A change to a bound file requires a separately versioned study.
-
-- [docs/sources/00-portfolio-architecture.md](../../docs/sources/00-portfolio-architecture.md)
-- [docs/sources/01-research-method.md](../../docs/sources/01-research-method.md)
-- [docs/sources/02-interface-contracts.md](../../docs/sources/02-interface-contracts.md)
-- [docs/sources/03-execution-plan.md](../../docs/sources/03-execution-plan.md)
-- [docs/sources/04-decisions-and-assumptions.md](../../docs/sources/04-decisions-and-assumptions.md)
-- [docs/sources/AE-08-propellant-management.md](../../docs/sources/AE-08-propellant-management.md)
-- [docs/sources/source-register.json](../../docs/sources/source-register.json)
-
-The archive is useful for comparisons with the original publication. It cannot supply any owner files that were omitted from publication.
-
-## Export the historical layout
-
-From a clone containing the revision below, run this in a shell with pipeline error checking. Use a fresh directory with room for the export. For a shallow clone, fetch the revision first or use the [matching source archive](https://github.com/alvarovillalbaa/propellant-management/archive/446032739c9feb826a23fc246ce45f94cba4c80f.tar.gz).
+From the repository root, use Python 3.11 or later with the standard library. The [v2 study](../../successors/source-layout-v2/README.md) checks the full published inventory. The stage command verifies it again while writing a new directory. No Git history, credentials or network access are needed for this step.
 
 ~~~sh
-set -eo pipefail
-revision=446032739c9feb826a23fc246ce45f94cba4c80f
-test "$(git rev-parse "$revision^{tree}")" = "cb3cea84c31172760e97d94700d5e12d0df40b9e"
-stage=$(mktemp -d)
-git archive --format=tar --prefix=propellant-management/ "$revision" | tar -xf - -C "$stage"
-cd "$stage/propellant-management"
+python3 -B successors/source-layout-v2/study.py replay
+python3 -B successors/source-layout-v2/test_controls.py
+work=$(mktemp -d)
+python3 -B successors/source-layout-v2/study.py stage "$work/propellant-management" && cd "$work/propellant-management"
 ~~~
 
-Use the [commands at that revision](https://github.com/alvarovillalbaa/propellant-management/blob/446032739c9feb826a23fc246ce45f94cba4c80f/README.md) inside the export. For commands requiring Git history, use a separate clone at the same revision. Supply only authorized sibling inputs at the revisions specified by the study. A published derivative cannot replace a required original. Stop on any missing input or digest mismatch. Keep new output separate from the archived receipts.
+Use the [original commands](https://github.com/alvarovillalbaa/propellant-management/blob/446032739c9feb826a23fc246ce45f94cba4c80f/README.md) inside the export. Stop on any error. Keep outputs separate from archived results. A frozen command that reads Git history needs a separate clone at [the original revision](https://github.com/alvarovillalbaa/propellant-management/tree/446032739c9feb826a23fc246ce45f94cba4c80f) with tree `cb3cea84c31172760e97d94700d5e12d0df40b9e`. Supply any authorized sibling repositories or original owner records at their specified revisions. A public projection cannot replace an original.
 
-## Input locations
+For the AE-08 numerical replay, use Python 3.14 as recorded in the [original export receipt](../results/2026/11-06/source-export-v2.json). Python 3.12 failed the compressed pilot ledger comparison in the [replay check](../results/2026/12-30/source-layout-v2.md).
 
-Each row identifies the original path, the current file and its SHA-256. The full Git archive was checked against all 1,830 tracked entries in the revision. The check covers the published tree only.
+## Bound inputs
 
-| Original | Current | SHA-256 |
-| --- | --- | --- |
-| [docs/sources/00-portfolio-architecture.md](https://github.com/alvarovillalbaa/propellant-management/blob/446032739c9feb826a23fc246ce45f94cba4c80f/docs/sources/00-portfolio-architecture.md) | [docs/sources/00-portfolio-architecture.md](../../docs/sources/00-portfolio-architecture.md) | 3c79b0a4d580bace246c7db63966c065fb0a7d6c00088673fd5c8b7f83bfe9d8 |
-| [docs/sources/01-research-method.md](https://github.com/alvarovillalbaa/propellant-management/blob/446032739c9feb826a23fc246ce45f94cba4c80f/docs/sources/01-research-method.md) | [docs/sources/01-research-method.md](../../docs/sources/01-research-method.md) | 4b81599ed7548e9200e8efd3319737c00a8a6ad8f9478b28cfb0787c1cd59d8e |
-| [docs/sources/02-interface-contracts.md](https://github.com/alvarovillalbaa/propellant-management/blob/446032739c9feb826a23fc246ce45f94cba4c80f/docs/sources/02-interface-contracts.md) | [docs/sources/02-interface-contracts.md](../../docs/sources/02-interface-contracts.md) | 0f63455ea2dc622dcb3ea37f90b3dc419acb79120f09c9a920577dc908d68499 |
-| [docs/sources/03-execution-plan.md](https://github.com/alvarovillalbaa/propellant-management/blob/446032739c9feb826a23fc246ce45f94cba4c80f/docs/sources/03-execution-plan.md) | [docs/sources/03-execution-plan.md](../../docs/sources/03-execution-plan.md) | 53847ec5dfab0ce285f18b45ec6d4ddf0dfa150ff4a448a9abf910d7a1d08945 |
-| [docs/sources/04-decisions-and-assumptions.md](https://github.com/alvarovillalbaa/propellant-management/blob/446032739c9feb826a23fc246ce45f94cba4c80f/docs/sources/04-decisions-and-assumptions.md) | [docs/sources/04-decisions-and-assumptions.md](../../docs/sources/04-decisions-and-assumptions.md) | c5c77633caeb37dd08b634dbc6995ed200e6d2405234691d02e07e5b97c2ec55 |
-| [docs/sources/AE-08-propellant-management.md](https://github.com/alvarovillalbaa/propellant-management/blob/446032739c9feb826a23fc246ce45f94cba4c80f/docs/sources/AE-08-propellant-management.md) | [docs/sources/AE-08-propellant-management.md](../../docs/sources/AE-08-propellant-management.md) | ed27ff82be53b7881b1daf6b517f8affd7a9487c0d8010806feed91436c1eaad |
-| [docs/sources/source-register.json](https://github.com/alvarovillalbaa/propellant-management/blob/446032739c9feb826a23fc246ce45f94cba4c80f/docs/sources/source-register.json) | [docs/sources/source-register.json](../../docs/sources/source-register.json) | 8fadaf6bf276dd2cf8a18df2bf4d1cf155944ce7cbd0c8714172dec5ee078bd7 |
+The [complete mapping](../../successors/source-layout-v2/bindings.json) also covers earlier publication moves and exact snapshots of edited files. Each row below opens the original and the corresponding input in this revision. Update the [live source register](../../SOURCES.md) separately.
+
+| Published name | Current input |
+| --- | --- |
+| [docs/sources/00-portfolio-architecture.md](https://github.com/alvarovillalbaa/propellant-management/blob/446032739c9feb826a23fc246ce45f94cba4c80f/docs/sources/00-portfolio-architecture.md) | [docs/provenance/00-portfolio-architecture.md](../../docs/provenance/00-portfolio-architecture.md) |
+| [docs/sources/01-research-method.md](https://github.com/alvarovillalbaa/propellant-management/blob/446032739c9feb826a23fc246ce45f94cba4c80f/docs/sources/01-research-method.md) | [docs/provenance/01-research-method.md](../../docs/provenance/01-research-method.md) |
+| [docs/sources/02-interface-contracts.md](https://github.com/alvarovillalbaa/propellant-management/blob/446032739c9feb826a23fc246ce45f94cba4c80f/docs/sources/02-interface-contracts.md) | [docs/provenance/02-interface-contracts.md](../../docs/provenance/02-interface-contracts.md) |
+| [docs/sources/03-execution-plan.md](https://github.com/alvarovillalbaa/propellant-management/blob/446032739c9feb826a23fc246ce45f94cba4c80f/docs/sources/03-execution-plan.md) | [docs/provenance/03-execution-plan.md](../../docs/provenance/03-execution-plan.md) |
+| [docs/sources/04-decisions-and-assumptions.md](https://github.com/alvarovillalbaa/propellant-management/blob/446032739c9feb826a23fc246ce45f94cba4c80f/docs/sources/04-decisions-and-assumptions.md) | [docs/provenance/04-decisions-and-assumptions.md](../../docs/provenance/04-decisions-and-assumptions.md) |
+| [docs/sources/AE-08-propellant-management.md](https://github.com/alvarovillalbaa/propellant-management/blob/446032739c9feb826a23fc246ce45f94cba4c80f/docs/sources/AE-08-propellant-management.md) | [docs/provenance/AE-08-propellant-management.md](../../docs/provenance/AE-08-propellant-management.md) |
+| [docs/sources/source-register.json](https://github.com/alvarovillalbaa/propellant-management/blob/446032739c9feb826a23fc246ce45f94cba4c80f/docs/sources/source-register.json) | [docs/provenance/source-register.json](../../docs/provenance/source-register.json) |
