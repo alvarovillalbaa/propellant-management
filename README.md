@@ -4,6 +4,8 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Aerospace
 <!-- project-family:end -->
 
+Use the [source register](SOURCES.md) for new work. Run `python3 -B successors/source-layout-v2/study.py replay` to check the [version 2 study](successors/source-layout-v2/README.md). Before running historical commands below, [stage the published layout](docs/runbooks/frozen-replay.md). Commands that need Git use the pinned revision in the guide.
+
 Last updated: 2026-11-22
 
 AE-08 v0.1.1: offline liquid storage/feed transient and readiness research.
@@ -242,3 +244,5 @@ fixtures are T2 and all outcomes remain conditional on declared assumptions.
 Reproduction reuses a frozen source/input version and includes every failed and
 indeterminate slot. Do not run prepare/freeze against an existing study version.
 No redistribution license is assigned to this private research release.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
